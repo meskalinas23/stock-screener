@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mean-Reversion Screener</title>
+    <style>
+        body { font-family: -apple-system, Arial, sans-serif; max-width: 1100px; margin: 20px auto; padding: 0 15px; }
+        table { border-collapse: collapse; width: 100%; margin-top: 15px; font-size: 0.9em; }
+        th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; }
+        th { background: #f5f5f5; }
+        .long { color: #0a7d2c; font-weight: bold; }
+        .short { color: #c0392b; font-weight: bold; }
+        .updated { color: #666; font-size: 0.9em; }
+        .warning { background: #fff8e1; border: 1px solid #f0d060; padding: 10px 15px; border-radius: 4px; margin: 15px 0; }
+        .track-record { background: #eef7ee; border: 1px solid #b7d9b7; padding: 10px 15px; border-radius: 4px; }
+        .notes { color: #555; font-size: 0.85em; margin-top: 15px; }
+        .archive { columns: 3; column-gap: 20px; list-style: none; padding: 0; }
+        .archive li { margin-bottom: 4px; }
+        .flags { color: #a05a00; font-size: 0.9em; margin: 4px 0; }
+        .flags.ok { color: #0a7d2c; }
+        .chip { background: #f0f0f0; border-radius: 10px; padding: 2px 8px; font-size: 0.85em; }
+    </style>
+</head>
+<body>
+    <h1>Mean-Reversion Screener</h1>
+    <p class="updated">Last updated: 2026-12-01</p>
+    <div class='warning'><strong>This week's high-impact events:</strong><ul><li>Average Hourly Earnings m/m on 2026-12-04 at 13:30 UTC</li><li>Non-Farm Employment Change on 2026-12-04 at 13:30 UTC</li><li>Unemployment Rate on 2026-12-04 at 13:30 UTC</li></ul></div>
+    
+        <p class="track-record"><strong>Live track record:</strong>
+        1250 closed picks, 33% win rate.
+        Average predicted probability 42% vs actual 34%
+        (68 decided). 76 still open.
+        <a href="../track.html">Full track record &rarr;</a></p>
+        
+    
+    <h2>Setups (1)</h2>
+    
+        <table>
+            <thead>
+                <tr>
+                    <th>Ticker</th><th>Sector</th><th>Dir</th><th>Price</th><th>RSI(7)</th>
+                    <th>% vs 20D</th><th>Volume</th><th>Entry</th><th>Stop</th><th>Target</th>
+                    <th>R:R</th><th>Avg Hold</th><th>Probability</th><th>Hist. win rate</th><th>Sample</th><th>Earnings</th>
+                </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>CHTR</td>
+                <td>Communication Services</td>
+                <td class="short">SHORT</td>
+                <td>$150.23</td>
+                <td>70.1</td>
+                <td>13.4%</td>
+                <td>3.05x &#128293;</td>
+                <td>$150.23</td>
+                <td>$157.74</td>
+                <td>$132.49</td>
+                <td>2.36:1</td>
+                <td>7.0</td>
+                <td title="higher highs and higher lows (-7)"><b>64%</b></td>
+                <td>71%</td>
+                <td>14</td>
+                <td>60d</td>
+            </tr>
+            </tbody>
+        </table>
+        
+    <p class="notes">
+        LONG = oversold, expected to bounce back up toward the 20-day average.
+        SHORT = overbought, expected to pull back down toward the 20-day average.
+        Stop-loss = 5% against the position. Probability = this ticker's historical win rate minus penalties when the chart structure is broken (hover for reasons). &#128293; means volume was 1.5x+ the 20-day average.
+        Tickers with earnings due within 3 days are excluded.
+        Macro events pulled live from a public economic calendar feed (high-impact USD events only).
+        Mechanical screen only &mdash; check news before acting. Not financial advice.
+    </p>
+    <h2>Charts &amp; news</h2><h3>CHTR <span class='short'>SHORT</span> &mdash; 64%</h3><p class='flags'>Probability 71% &rarr; <b>64%</b>: higher highs and higher lows (-7)</p><p>Earlier signals on CHTR: <span class='chip'>2026-11-27: &#9203; still open</span> <span class='chip'>2026-11-25: &#10060; hit stop -5.0%</span> <span class='chip'>2026-11-17: &#10060; hit stop -5.0%</span> </p><img src='../charts/CHTR_2026-12-01.png' alt='CHTR chart' style='max-width:100%;'><ul><li><a href='https://www.wsj.com/real-estate/luxury-homes/palm-beach-teardown-75-milion-sale-e51a4e95?siteid=yhoof2&amp;yptr=yahoo'>Potential Palm Beach Teardown Fetches Full $75 Million Asking Price</a></li><li><a href='https://www.trefis.com/stock/chtr/articles/629616/is-charter-stock-at-12-9-times-earnings-a-trap/2026-11-30'>Is Charter Stock At 12.9 Times Earnings A Trap?</a></li><li><a href='https://www.trefis.com/stock/chtr/articles/629350/is-charter-stock-worth-more-than-its-competitors/2026-11-27'>Is Charter Stock Worth More Than Its Competitors?</a></li></ul>
+</body>
+</html>
