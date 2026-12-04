@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mean-Reversion Screener</title>
+    <style>
+        body { font-family: -apple-system, Arial, sans-serif; max-width: 1100px; margin: 20px auto; padding: 0 15px; }
+        table { border-collapse: collapse; width: 100%; margin-top: 15px; font-size: 0.9em; }
+        th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; }
+        th { background: #f5f5f5; }
+        .long { color: #0a7d2c; font-weight: bold; }
+        .short { color: #c0392b; font-weight: bold; }
+        .updated { color: #666; font-size: 0.9em; }
+        .warning { background: #fff8e1; border: 1px solid #f0d060; padding: 10px 15px; border-radius: 4px; margin: 15px 0; }
+        .track-record { background: #eef7ee; border: 1px solid #b7d9b7; padding: 10px 15px; border-radius: 4px; }
+        .notes { color: #555; font-size: 0.85em; margin-top: 15px; }
+        .archive { columns: 3; column-gap: 20px; list-style: none; padding: 0; }
+        .archive li { margin-bottom: 4px; }
+        .flags { color: #a05a00; font-size: 0.9em; margin: 4px 0; }
+        .flags.ok { color: #0a7d2c; }
+        .chip { background: #f0f0f0; border-radius: 10px; padding: 2px 8px; font-size: 0.85em; }
+    </style>
+</head>
+<body>
+    <h1>Mean-Reversion Screener</h1>
+    <p class="updated">Last updated: 2026-12-04</p>
+    <div class='warning'><strong>📅 Today's high-impact events:</strong><ul><li>Average Hourly Earnings m/m on 2026-12-04 at 13:30 UTC</li><li>Non-Farm Employment Change on 2026-12-04 at 13:30 UTC</li><li>Unemployment Rate on 2026-12-04 at 13:30 UTC</li></ul><strong>This week's high-impact events:</strong><ul><li>Average Hourly Earnings m/m on 2026-12-04 at 13:30 UTC</li><li>Non-Farm Employment Change on 2026-12-04 at 13:30 UTC</li><li>Unemployment Rate on 2026-12-04 at 13:30 UTC</li></ul></div>
+    
+        <p class="track-record"><strong>Live track record:</strong>
+        1306 closed picks, 34% win rate.
+        Average predicted probability 42% vs actual 44%
+        (85 decided). 25 still open.
+        <a href="../track.html">Full track record &rarr;</a></p>
+        
+    
+    <h2>Setups (3)</h2>
+    
+        <table>
+            <thead>
+                <tr>
+                    <th>Ticker</th><th>Sector</th><th>Dir</th><th>Price</th><th>RSI(7)</th>
+                    <th>% vs 20D</th><th>Volume</th><th>Entry</th><th>Stop</th><th>Target</th>
+                    <th>R:R</th><th>Avg Hold</th><th>Probability</th><th>Hist. win rate</th><th>Sample</th><th>Earnings</th>
+                </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>BIIB</td>
+                <td>Health Care</td>
+                <td class="short">SHORT</td>
+                <td>$301.54</td>
+                <td>75.8</td>
+                <td>15.9%</td>
+                <td>1.45x</td>
+                <td>$301.54</td>
+                <td>$316.62</td>
+                <td>$260.09</td>
+                <td>2.75:1</td>
+                <td>7.6</td>
+                <td title="broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)"><b>37%</b></td>
+                <td>67%</td>
+                <td>15</td>
+                <td>63d</td>
+            </tr>
+            
+            <tr>
+                <td>NVDA</td>
+                <td>Information Technology</td>
+                <td class="long">LONG</td>
+                <td>$138.81</td>
+                <td>33.1</td>
+                <td>-11.5%</td>
+                <td>0.86x</td>
+                <td>$138.81</td>
+                <td>$131.87</td>
+                <td>$156.86</td>
+                <td>2.6:1</td>
+                <td>7.8</td>
+                <td title="below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>41%</b></td>
+                <td>56%</td>
+                <td>16</td>
+                <td>82d</td>
+            </tr>
+            
+            <tr>
+                <td>DXCM</td>
+                <td>Health Care</td>
+                <td class="long">LONG</td>
+                <td>$72.52</td>
+                <td>27.4</td>
+                <td>-10.7%</td>
+                <td>1.43x</td>
+                <td>$72.52</td>
+                <td>$68.89</td>
+                <td>$81.23</td>
+                <td>2.4:1</td>
+                <td>6.6</td>
+                <td title="broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>26%</b></td>
+                <td>56%</td>
+                <td>18</td>
+                <td>69d</td>
+            </tr>
+            </tbody>
+        </table>
+        
+    <p class="notes">
+        LONG = oversold, expected to bounce back up toward the 20-day average.
+        SHORT = overbought, expected to pull back down toward the 20-day average.
+        Stop-loss = 5% against the position. Probability = this ticker's historical win rate minus penalties when the chart structure is broken (hover for reasons). &#128293; means volume was 1.5x+ the 20-day average.
+        Tickers with earnings due within 3 days are excluded.
+        Macro events pulled live from a public economic calendar feed (high-impact USD events only).
+        Mechanical screen only &mdash; check news before acting. Not financial advice.
+    </p>
+    <h2>Charts &amp; news</h2><h3>BIIB <span class='short'>SHORT</span> &mdash; 37%</h3><p class='flags'>Probability 67% &rarr; <b>37%</b>: broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)</p><p>Earlier signals on BIIB: <span class='chip'>2026-12-03: &#10060; hit stop -5.0%</span> </p><img src='../charts/BIIB_2026-12-04.png' alt='BIIB chart' style='max-width:100%;'><ul><li><a href='https://www.trefis.com/stock/biib/articles/631356/should-i-buy-biogen-stock-at-its-past-year-high/2026-12-04'>Should I Buy Biogen Stock At Its Past-Year High?</a></li><li><a href='https://www.clinicaltrialsarena.com/news/biogen-lupus-litifilimab-mixed-results-phase-iii/'>Biogen’s lupus hopeful posts mixed results in Phase III</a></li><li><a href='https://finance.yahoo.com/healthcare/articles/biogen-stock-hits-52-week-151200366.html'>Biogen Stock Hits 52-Week High Despite Mixed Lupus Drug Results</a></li></ul><h3>NVDA <span class='long'>LONG</span> &mdash; 41%</h3><p class='flags'>Probability 56% &rarr; <b>41%</b>: below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on NVDA: <span class='chip'>2026-11-20: &#9203; still open</span> <span class='chip'>2026-11-19: &#10060; hit stop -5.0%</span> <span class='chip'>2026-11-17: &#10060; hit stop -5.0%</span> </p><img src='../charts/NVDA_2026-12-04.png' alt='NVDA chart' style='max-width:100%;'><ul><li><a href='https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html'>Nvidia is 2026&#x27;s worst chip stock as Micron races ahead</a></li><li><a href='https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html'>Three money managers who won&#x27;t touch crypto, and one who will</a></li><li><a href='https://finance.yahoo.com/video/why-jensen-huang-will-always-be-a-lingering-threat-to-nvidia-184242463.html'>Why Jensen Huang will always be a &#x27;lingering threat&#x27; to Nvidia</a></li></ul><h3>DXCM <span class='long'>LONG</span> &mdash; 26%</h3><p class='flags'>Probability 56% &rarr; <b>26%</b>: broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on DXCM: <span class='chip'>2026-12-03: &#9203; still open</span> <span class='chip'>2026-08-24: &#9989; hit target +7.6%</span> </p><img src='../charts/DXCM_2026-12-04.png' alt='DXCM chart' style='max-width:100%;'><ul><li><a href='https://247wallst.com/investing/2026/12/04/dexcom-stock-crashed-16-is-it-time-to-buy-the-dip/'>DexCom Stock Crashed 16%. Is It Time to Buy the Dip?</a></li><li><a href='https://finance.yahoo.com/news/qualcomm-downgraded-rivian-upgraded-wall-133405953.html'>Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street&#x27;s top analyst calls</a></li><li><a href='https://www.trefis.com/stock/dxcm/articles/631457/why-did-dexcom-stock-fall-so-hard/2026-12-04'>Why Did DexCom Stock Fall So Hard?</a></li></ul>
+</body>
+</html>
