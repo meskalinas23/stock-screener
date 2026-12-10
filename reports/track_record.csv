@@ -1331,4 +1331,5 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1330,2026-12-03,ARE,LONG,39.1,37.14,43.02,42,50.0,8,"below 200-day avg, downtrend (-8)",open,,,,
 1331,2026-12-04,BIIB,SHORT,301.54,316.62,260.09,37,67.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",open,,,,
 1332,2026-12-08,ROST,LONG,196.77,186.93,221.34,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",open,,,,
-1333,2026-12-08,CHTR,SHORT,160.02,168.02,140.84,52,67.0,15,"above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",open,,,,
+1333,2026-12-08,CHTR,SHORT,160.02,168.02,140.84,52,67.0,15,"above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2026-12-09,1,176.55,-10.33
+1334,2026-12-10,CHTR,SHORT,182.07,191.17,146.1,37,67.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",open,,,,
