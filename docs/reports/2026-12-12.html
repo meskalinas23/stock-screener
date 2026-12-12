@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mean-Reversion Screener</title>
+    <style>
+        body { font-family: -apple-system, Arial, sans-serif; max-width: 1100px; margin: 20px auto; padding: 0 15px; }
+        table { border-collapse: collapse; width: 100%; margin-top: 15px; font-size: 0.9em; }
+        th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; }
+        th { background: #f5f5f5; }
+        .long { color: #0a7d2c; font-weight: bold; }
+        .short { color: #c0392b; font-weight: bold; }
+        .updated { color: #666; font-size: 0.9em; }
+        .warning { background: #fff8e1; border: 1px solid #f0d060; padding: 10px 15px; border-radius: 4px; margin: 15px 0; }
+        .track-record { background: #eef7ee; border: 1px solid #b7d9b7; padding: 10px 15px; border-radius: 4px; }
+        .notes { color: #555; font-size: 0.85em; margin-top: 15px; }
+        .archive { columns: 3; column-gap: 20px; list-style: none; padding: 0; }
+        .archive li { margin-bottom: 4px; }
+        .flags { color: #a05a00; font-size: 0.9em; margin: 4px 0; }
+        .flags.ok { color: #0a7d2c; }
+        .chip { background: #f0f0f0; border-radius: 10px; padding: 2px 8px; font-size: 0.85em; }
+    </style>
+</head>
+<body>
+    <h1>Mean-Reversion Screener</h1>
+    <p class="updated">Last updated: 2026-12-12</p>
+    <div class='warning'><em>No high-impact USD events found this week.</em></div>
+    
+        <p class="track-record"><strong>Live track record:</strong>
+        1314 closed picks, 34% win rate.
+        Average predicted probability 42% vs actual 43%
+        (89 decided). 26 still open.
+        <a href="../track.html">Full track record &rarr;</a></p>
+        
+    <div class='warning'><strong>Sector concentration warning:</strong><ul><li>4 of today's picks are in Financials &mdash; likely one shared sector move, not 4 independent opportunities</li></ul></div>
+    <h2>Setups (8)</h2>
+    
+        <table>
+            <thead>
+                <tr>
+                    <th>Ticker</th><th>Sector</th><th>Dir</th><th>Price</th><th>RSI(7)</th>
+                    <th>% vs 20D</th><th>Volume</th><th>Entry</th><th>Stop</th><th>Target</th>
+                    <th>R:R</th><th>Avg Hold</th><th>Probability</th><th>Hist. win rate</th><th>Sample</th><th>Earnings</th>
+                </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>PFG</td>
+                <td>Financials</td>
+                <td class="long">LONG</td>
+                <td>$89.64</td>
+                <td>10.8</td>
+                <td>-16.4%</td>
+                <td>3.92x &#128293;</td>
+                <td>$89.64</td>
+                <td>$85.16</td>
+                <td>$107.21</td>
+                <td>3.92:1</td>
+                <td>11.1</td>
+                <td title="broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>61%</b></td>
+                <td>91%</td>
+                <td>11</td>
+                <td>58d</td>
+            </tr>
+            
+            <tr>
+                <td>CHTR</td>
+                <td>Communication Services</td>
+                <td class="short">SHORT</td>
+                <td>$175.76</td>
+                <td>72.5</td>
+                <td>17.0%</td>
+                <td>0.95x</td>
+                <td>$175.76</td>
+                <td>$184.55</td>
+                <td>$150.17</td>
+                <td>2.91:1</td>
+                <td>7.0</td>
+                <td title="broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)"><b>32%</b></td>
+                <td>62%</td>
+                <td>16</td>
+                <td>48d</td>
+            </tr>
+            
+            <tr>
+                <td>NVDA</td>
+                <td>Information Technology</td>
+                <td class="long">LONG</td>
+                <td>$127.53</td>
+                <td>30.7</td>
+                <td>-12.4%</td>
+                <td>0.8x</td>
+                <td>$127.53</td>
+                <td>$121.15</td>
+                <td>$145.56</td>
+                <td>2.83:1</td>
+                <td>7.8</td>
+                <td title="below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>41%</b></td>
+                <td>56%</td>
+                <td>16</td>
+                <td>74d</td>
+            </tr>
+            
+            <tr>
+                <td>APA</td>
+                <td>Energy</td>
+                <td class="long">LONG</td>
+                <td>$39.98</td>
+                <td>19.0</td>
+                <td>-12.0%</td>
+                <td>1.86x &#128293;</td>
+                <td>$39.98</td>
+                <td>$37.98</td>
+                <td>$45.44</td>
+                <td>2.73:1</td>
+                <td>10.2</td>
+                <td title="broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>32%</b></td>
+                <td>62%</td>
+                <td>8</td>
+                <td>74d</td>
+            </tr>
+            
+            <tr>
+                <td>PRU</td>
+                <td>Financials</td>
+                <td class="long">LONG</td>
+                <td>$105.94</td>
+                <td>10.5</td>
+                <td>-10.6%</td>
+                <td>1.57x &#128293;</td>
+                <td>$105.94</td>
+                <td>$100.64</td>
+                <td>$118.46</td>
+                <td>2.36:1</td>
+                <td>7.1</td>
+                <td title="broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>40%</b></td>
+                <td>70%</td>
+                <td>10</td>
+                <td>52d</td>
+            </tr>
+            
+            <tr>
+                <td>MET</td>
+                <td>Financials</td>
+                <td class="long">LONG</td>
+                <td>$88.72</td>
+                <td>12.1</td>
+                <td>-10.2%</td>
+                <td>1.67x &#128293;</td>
+                <td>$88.72</td>
+                <td>$84.28</td>
+                <td>$98.85</td>
+                <td>2.28:1</td>
+                <td>6.5</td>
+                <td title="broke below 60d swing low (-15); lower highs and lower lows (-7)"><b>65%</b></td>
+                <td>87%</td>
+                <td>15</td>
+                <td>60d</td>
+            </tr>
+            
+            <tr>
+                <td>ROST</td>
+                <td>Consumer Discretionary</td>
+                <td class="long">LONG</td>
+                <td>$190.33</td>
+                <td>17.4</td>
+                <td>-10.1%</td>
+                <td>1.07x</td>
+                <td>$190.33</td>
+                <td>$180.81</td>
+                <td>$211.72</td>
+                <td>2.25:1</td>
+                <td>6.9</td>
+                <td title="broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>37%</b></td>
+                <td>67%</td>
+                <td>15</td>
+                <td>82d</td>
+            </tr>
+            
+            <tr>
+                <td>KEY</td>
+                <td>Financials</td>
+                <td class="long">LONG</td>
+                <td>$17.91</td>
+                <td>16.4</td>
+                <td>-9.1%</td>
+                <td>1.02x</td>
+                <td>$17.91</td>
+                <td>$17.01</td>
+                <td>$19.7</td>
+                <td>2.0:1</td>
+                <td>8.8</td>
+                <td title="broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>23%</b></td>
+                <td>53%</td>
+                <td>15</td>
+                <td>39d</td>
+            </tr>
+            </tbody>
+        </table>
+        
+    <p class="notes">
+        LONG = oversold, expected to bounce back up toward the 20-day average.
+        SHORT = overbought, expected to pull back down toward the 20-day average.
+        Stop-loss = 5% against the position. Probability = this ticker's historical win rate minus penalties when the chart structure is broken (hover for reasons). &#128293; means volume was 1.5x+ the 20-day average.
+        Tickers with earnings due within 3 days are excluded.
+        Macro events pulled live from a public economic calendar feed (high-impact USD events only).
+        Mechanical screen only &mdash; check news before acting. Not financial advice.
+    </p>
+    <h2>Charts &amp; news</h2><h3>PFG <span class='long'>LONG</span> &mdash; 61%</h3><p class='flags'>Probability 91% &rarr; <b>61%</b>: broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on PFG: <span class='chip'>2026-12-11: &#9203; still open</span> </p><img src='../charts/PFG_2026-12-12.png' alt='PFG chart' style='max-width:100%;'><ul><li><a href='https://finance.yahoo.com/video/principal-financial-locked-out-11m-retirement-savers-and-nobody-knows-why-170708592.html'>Principal Financial locked out 11M retirement savers, and nobody knows why</a></li><li><a href='https://finance.yahoo.com/video/bitcoin-flashes-historic-bottom-signals-165858567.html'>Bitcoin flashes historic bottom signals</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/american-express-axp-says-401-031417221.html'>American Express (AXP) Says 401(k) Cybersecurity Incident Disrupted Employee Account Access</a></li></ul><h3>CHTR <span class='short'>SHORT</span> &mdash; 32%</h3><p class='flags'>Probability 62% &rarr; <b>32%</b>: broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)</p><p>Earlier signals on CHTR: <span class='chip'>2026-12-10: &#9203; still open</span> <span class='chip'>2026-12-08: &#10060; hit stop -10.3%</span> <span class='chip'>2026-11-27: &#10060; hit stop -5.0%</span> </p><img src='../charts/CHTR_2026-12-12.png' alt='CHTR chart' style='max-width:100%;'><ul><li><a href='https://www.trefis.com/stock/chtr/articles/634012/can-charter-s-19-cash-yield-lift-its-stock-40/2026-12-11'>Can Charter&#x27;s 14% Cash Yield Lift Its Stock 40%?</a></li><li><a href='https://www.tikr.com/blog/verizons-frontier-deal-has-a-problem-att-says-cable-is-doing-a-little-bit-better?ref=yahoofinance&amp;tlnk=yf-261210-v94w79hw'>Verizon’s Frontier Deal Has a Problem: AT&amp;T Says Cable Is “Doing a Little Bit Better”</a></li><li><a href='https://www.trefis.com/stock/t/articles/632964/are-you-overpaying-for-at-t-versus-its-rivals/2026-12-10'>Are You Overpaying For AT&amp;T Versus Its Rivals?</a></li></ul><h3>NVDA <span class='long'>LONG</span> &mdash; 41%</h3><p class='flags'>Probability 56% &rarr; <b>41%</b>: below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on NVDA: <span class='chip'>2026-11-20: &#9203; still open</span> <span class='chip'>2026-11-19: &#10060; hit stop -5.0%</span> <span class='chip'>2026-11-17: &#10060; hit stop -5.0%</span> </p><img src='../charts/NVDA_2026-12-12.png' alt='NVDA chart' style='max-width:100%;'><ul><li><a href='https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html'>Anthropic is winning as cracks emerge in the AI boom</a></li><li><a href='https://finance.yahoo.com/video/ai-leaders-are-failing-and-the-build-out-is-slow-nvidias-role-in-the-ai-game-184630606.html'>AI leaders are failing, and the build-out is slow, Nvidia&#x27;s role in the AI game</a></li><li><a href='https://finance.yahoo.com/video/ai-leaders-are-running-the-worst-pr-campaign-i-have-ever-seen-analyst-says-183656227.html'>AI leaders are running the &#x27;worst PR campaign I have ever seen,&#x27; analyst says</a></li></ul><h3>APA <span class='long'>LONG</span> &mdash; 32%</h3><p class='flags'>Probability 62% &rarr; <b>32%</b>: broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on APA: <span class='chip'>2026-11-05: &#9989; hit target +10.1%</span> <span class='chip'>2026-08-24: &#10060; hit stop -5.7%</span> <span class='chip'>2026-08-24: &#10060; hit stop -6.8%</span> </p><img src='../charts/APA_2026-12-12.png' alt='APA chart' style='max-width:100%;'><ul><li><a href='https://finance.yahoo.com/markets/stocks/articles/best-momentum-stocks-buy-december-140000517.html'>Best Momentum Stocks to Buy for December 11th</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/seanergy-maritime-dutch-bros-highlighted-131900198.html'>Seanergy Maritime and Dutch Bros have been highlighted as Zacks Bull and Bear of the Day</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/strong-buy-stocks-december-11th-084000276.html'>New Strong Buy Stocks for December 11th</a></li></ul><h3>PRU <span class='long'>LONG</span> &mdash; 40%</h3><p class='flags'>Probability 70% &rarr; <b>40%</b>: broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><img src='../charts/PRU_2026-12-12.png' alt='PRU chart' style='max-width:100%;'><ul><li><a href='https://www.trefis.com/stock/pru/articles/634234/what-moved-prudential-stock/2026-12-11'>What Moved Prudential Stock?</a></li><li><a href='https://247wallst.com/investing/2026/12/10/20-years-on-wall-street-taught-me-5-large-cap-high-yield-dividend-giants-you-never-sell-2/'>20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Dividend Giants You Never Sell</a></li><li><a href='https://247wallst.com/investing/2026/12/10/prudential-now-yields-nearly-5-these-3-insurance-stocks-offer-growing-income/'>Prudential Now Yields Nearly 5%. These 3 Insurance Stocks Offer Growing Income</a></li></ul><h3>MET <span class='long'>LONG</span> &mdash; 65%</h3><p class='flags'>Probability 87% &rarr; <b>65%</b>: broke below 60d swing low (-15); lower highs and lower lows (-7)</p><img src='../charts/MET_2026-12-12.png' alt='MET chart' style='max-width:100%;'><ul><li><a href='https://finance.yahoo.com/markets/stocks/articles/3-non-bank-financial-stocks-182049542.html'>3 Non Bank Financial Stocks To Watch As Big Bank Shares Slide</a></li><li><a href='https://www.trefis.com/stock/met/articles/634223/why-did-metlife-stock-fall/2026-12-11'>Why Did MetLife Stock Fall?</a></li><li><a href='https://www.tikr.com/blog/how-many-shares-of-aflac-unum-or-metlife-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&amp;tlnk=yf-261210-8cv78cpq'>How Many Shares of Aflac, Unum or MetLife Pay $1,000 a Month in Dividends?</a></li></ul><h3>ROST <span class='long'>LONG</span> &mdash; 37%</h3><p class='flags'>Probability 67% &rarr; <b>37%</b>: broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on ROST: <span class='chip'>2026-12-08: &#9203; still open</span> </p><img src='../charts/ROST_2026-12-12.png' alt='ROST chart' style='max-width:100%;'><ul><li><a href='https://finance.yahoo.com/markets/stocks/articles/tjx-companies-trades-discount-industry-141100321.html'>The TJX Companies Trades at a Discount to the Industry: Buy or Hold?</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/tjx-raises-sales-outlook-freight-145900397.html'>TJX Raises Its Sales Outlook as Freight Costs Test Holiday Margins</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/tjx-worth-buying-growth-improves-145600769.html'>Is TJX Worth Buying as Growth Improves but Valuation Stays Elevated?</a></li></ul><h3>KEY <span class='long'>LONG</span> &mdash; 23%</h3><p class='flags'>Probability 53% &rarr; <b>23%</b>: broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on KEY: <span class='chip'>2026-08-25: &#10060; hit stop -5.0%</span> <span class='chip'>2026-08-24: &#10060; hit stop -5.0%</span> <span class='chip'>2026-08-24: &#10060; hit stop -5.0%</span> </p><img src='../charts/KEY_2026-12-12.png' alt='KEY chart' style='max-width:100%;'><ul><li><a href='https://finance.yahoo.com/markets/stocks/articles/key-vs-ntrs-stock-value-154003086.html'>KEY vs. NTRS: Which Stock Should Value Investors Buy Now?</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/keycorp-raises-2027-rotce-target-150500048.html'>KeyCorp Raises 2027 ROTCE Target: Can It Deliver Stronger Returns?</a></li><li><a href='https://www.tikr.com/blog/a-1200000-portfolio-in-clorox-camden-property-trust-and-keycorp-pays-52064-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&amp;tlnk=yf-261209-8m6q268f'>A $1,200,000 Portfolio in Clorox, Camden Property Trust and KeyCorp Pays $52,179 a Year in Dividends. Here’s What Happens if One Cuts</a></li></ul>
+</body>
+</html>
