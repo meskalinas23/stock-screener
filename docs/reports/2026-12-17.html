@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mean-Reversion Screener</title>
+    <style>
+        body { font-family: -apple-system, Arial, sans-serif; max-width: 1100px; margin: 20px auto; padding: 0 15px; }
+        table { border-collapse: collapse; width: 100%; margin-top: 15px; font-size: 0.9em; }
+        th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; }
+        th { background: #f5f5f5; }
+        .long { color: #0a7d2c; font-weight: bold; }
+        .short { color: #c0392b; font-weight: bold; }
+        .updated { color: #666; font-size: 0.9em; }
+        .warning { background: #fff8e1; border: 1px solid #f0d060; padding: 10px 15px; border-radius: 4px; margin: 15px 0; }
+        .track-record { background: #eef7ee; border: 1px solid #b7d9b7; padding: 10px 15px; border-radius: 4px; }
+        .notes { color: #555; font-size: 0.85em; margin-top: 15px; }
+        .archive { columns: 3; column-gap: 20px; list-style: none; padding: 0; }
+        .archive li { margin-bottom: 4px; }
+        .flags { color: #a05a00; font-size: 0.9em; margin: 4px 0; }
+        .flags.ok { color: #0a7d2c; }
+        .chip { background: #f0f0f0; border-radius: 10px; padding: 2px 8px; font-size: 0.85em; }
+    </style>
+</head>
+<body>
+    <h1>Mean-Reversion Screener</h1>
+    <p class="updated">Last updated: 2026-12-17</p>
+    <div class='warning'><em>No high-impact USD events found this week.</em></div>
+    
+        <p class="track-record"><strong>Live track record:</strong>
+        1328 closed picks, 34% win rate.
+        Average predicted probability 43% vs actual 40%
+        (101 decided). 107 still open.
+        <a href="../track.html">Full track record &rarr;</a></p>
+        
+    
+    <h2>Setups (5)</h2>
+    
+        <table>
+            <thead>
+                <tr>
+                    <th>Ticker</th><th>Sector</th><th>Dir</th><th>Price</th><th>RSI(7)</th>
+                    <th>% vs 20D</th><th>Volume</th><th>Entry</th><th>Stop</th><th>Target</th>
+                    <th>R:R</th><th>Avg Hold</th><th>Probability</th><th>Hist. win rate</th><th>Sample</th><th>Earnings</th>
+                </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>JBL</td>
+                <td>Information Technology</td>
+                <td class="short">SHORT</td>
+                <td>$301.3</td>
+                <td>82.8</td>
+                <td>22.8%</td>
+                <td>1.1x</td>
+                <td>$301.3</td>
+                <td>$316.37</td>
+                <td>$245.28</td>
+                <td>3.72:1</td>
+                <td>6.2</td>
+                <td title="no structure penalty"><b>52%</b></td>
+                <td>52%</td>
+                <td>23</td>
+                <td>90d</td>
+            </tr>
+            
+            <tr>
+                <td>LEN</td>
+                <td>Consumer Discretionary</td>
+                <td class="long">LONG</td>
+                <td>$68.32</td>
+                <td>17.6</td>
+                <td>-12.9%</td>
+                <td>2.08x &#128293;</td>
+                <td>$68.32</td>
+                <td>$64.9</td>
+                <td>$78.47</td>
+                <td>2.97:1</td>
+                <td>5.4</td>
+                <td title="broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>23%</b></td>
+                <td>53%</td>
+                <td>19</td>
+                <td>84d</td>
+            </tr>
+            
+            <tr>
+                <td>APA</td>
+                <td>Energy</td>
+                <td class="long">LONG</td>
+                <td>$39.26</td>
+                <td>28.9</td>
+                <td>-10.3%</td>
+                <td>0.57x</td>
+                <td>$39.26</td>
+                <td>$37.3</td>
+                <td>$43.78</td>
+                <td>2.3:1</td>
+                <td>10.2</td>
+                <td title="broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>32%</b></td>
+                <td>62%</td>
+                <td>8</td>
+                <td>69d</td>
+            </tr>
+            
+            <tr>
+                <td>KEYS</td>
+                <td>Information Technology</td>
+                <td class="short">SHORT</td>
+                <td>$329.61</td>
+                <td>75.7</td>
+                <td>12.6%</td>
+                <td>0.33x</td>
+                <td>$329.61</td>
+                <td>$346.09</td>
+                <td>$292.64</td>
+                <td>2.24:1</td>
+                <td>7.9</td>
+                <td title="above 200-day avg, uptrend (-8)"><b>42%</b></td>
+                <td>50%</td>
+                <td>22</td>
+                <td>68d</td>
+            </tr>
+            
+            <tr>
+                <td>BMY</td>
+                <td>Health Care</td>
+                <td class="long">LONG</td>
+                <td>$54.11</td>
+                <td>22.6</td>
+                <td>-10.0%</td>
+                <td>0.49x</td>
+                <td>$54.11</td>
+                <td>$51.4</td>
+                <td>$60.13</td>
+                <td>2.22:1</td>
+                <td>7.7</td>
+                <td title="broke below 60d swing low (-15); below 200-day avg, downtrend (-8)"><b>46%</b></td>
+                <td>69%</td>
+                <td>16</td>
+                <td>47d</td>
+            </tr>
+            </tbody>
+        </table>
+        
+    <p class="notes">
+        LONG = oversold, expected to bounce back up toward the 20-day average.
+        SHORT = overbought, expected to pull back down toward the 20-day average.
+        Stop-loss = 5% against the position. Probability = this ticker's historical win rate minus penalties when the chart structure is broken (hover for reasons). &#128293; means volume was 1.5x+ the 20-day average.
+        Tickers with earnings due within 3 days are excluded.
+        Macro events pulled live from a public economic calendar feed (high-impact USD events only).
+        Mechanical screen only &mdash; check news before acting. Not financial advice.
+    </p>
+    <h2>Charts &amp; news</h2><h3>JBL <span class='short'>SHORT</span> &mdash; 52%</h3><p class='flags ok'>Probability 52%: no structure warnings.</p><p>Earlier signals on JBL: <span class='chip'>2026-12-16: &#10060; hit stop -5.0%</span> <span class='chip'>2026-11-20: &#9989; hit target +15.6%</span> <span class='chip'>2026-11-05: &#10060; hit stop -5.0%</span> </p><img src='../charts/JBL_2026-12-17.png' alt='JBL chart' style='max-width:100%;'><ul><li><a href='https://finance.yahoo.com/markets/stocks/articles/jabil-stocks-climb-6-8-175556283.html'>Jabil Stocks Climb 6.8% as Raised $50.4 Billion Outlook Keeps Buyers Coming</a></li><li><a href='https://www.fool.com/earnings/takeaways/2026/12/17/jabil-3-key-takeaways-for-long-term-investors/'>3 Things Investors Should Know About Jabil&#x27;s Q1</a></li><li><a href='https://finance.yahoo.com/technology/ai/articles/jabil-raises-ai-revenue-outlook-154100780.html'>Jabil Raises AI Revenue Outlook to $27.6 Billion: Can Capacity Keep Up?</a></li></ul><h3>LEN <span class='long'>LONG</span> &mdash; 23%</h3><p class='flags'>Probability 53% &rarr; <b>23%</b>: broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on LEN: <span class='chip'>2026-12-16: &#10060; hit stop -7.5%</span> <span class='chip'>2026-11-04: &#9989; hit target +12.1%</span> <span class='chip'>2026-11-02: &#9989; hit target +12.0%</span> </p><img src='../charts/LEN_2026-12-17.png' alt='LEN chart' style='max-width:100%;'><ul><li><a href='https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/'>Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism</a></li><li><a href='https://finance.yahoo.com/news/wall-st-set-rise-open-135625127.html'>S&amp;P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/lennar-len-could-8-undervalued-151247829.html'>Lennar (LEN) Could Be 8% Undervalued On Weak Earnings And Softer Outlook</a></li></ul><h3>APA <span class='long'>LONG</span> &mdash; 32%</h3><p class='flags'>Probability 62% &rarr; <b>32%</b>: broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on APA: <span class='chip'>2026-12-16: &#9203; still open</span> <span class='chip'>2026-12-12: &#10060; hit stop -5.0%</span> <span class='chip'>2026-11-05: &#9989; hit target +10.1%</span> </p><img src='../charts/APA_2026-12-17.png' alt='APA chart' style='max-width:100%;'><ul><li><a href='https://finance.yahoo.com/energy/articles/slb-onesubsea-wins-6th-exxonmobil-155300101.html'>SLB OneSubsea Wins 6th ExxonMobil Guyana Umbilical Supply Contract</a></li><li><a href='https://finance.yahoo.com/energy/articles/apa-vs-fang-energy-stock-141000378.html'>APA vs. FANG: Which Energy Stock Offers More Value Heading Into 2027?</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/heres-why-apa-apa-poised-194325843.html'>Here&#x27;s Why APA (APA) is Poised for a Turnaround After Losing 18.8% in 4 Weeks</a></li></ul><h3>KEYS <span class='short'>SHORT</span> &mdash; 42%</h3><p class='flags'>Probability 50% &rarr; <b>42%</b>: above 200-day avg, uptrend (-8)</p><p>Earlier signals on KEYS: <span class='chip'>2026-11-05: &#8987; expired +11.8%</span> <span class='chip'>2026-11-04: &#10060; hit stop -5.0%</span> <span class='chip'>2026-11-03: &#10060; hit stop -5.0%</span> </p><img src='../charts/KEYS_2026-12-17.png' alt='KEYS chart' style='max-width:100%;'><ul><li><a href='https://finance.yahoo.com/technology/articles/keys-testing-solutions-drive-growth-143000268.html'>Can KEYS&#x27; Testing Solutions Drive Growth in Automotive Connectivity?</a></li><li><a href='https://finance.yahoo.com/technology/ai/articles/viavi-rides-ai-data-center-160400333.html'>VIAVI Rides on AI Data Center Demand: Can Growth Momentum Continue?</a></li><li><a href='https://finance.yahoo.com/technology/ai/articles/salesforce-stock-leads-3-us-051320493.html'>Salesforce Stock Leads 3 US Tech Names Shaping The Next Phase Of AI</a></li></ul><h3>BMY <span class='long'>LONG</span> &mdash; 46%</h3><p class='flags'>Probability 69% &rarr; <b>46%</b>: broke below 60d swing low (-15); below 200-day avg, downtrend (-8)</p><p>Earlier signals on BMY: <span class='chip'>2026-12-15: &#9203; still open</span> </p><img src='../charts/BMY_2026-12-17.png' alt='BMY chart' style='max-width:100%;'><ul><li><a href='https://www.fool.com/investing/2026/12/17/warren-buffett-s-berkshire-once-owned-abbvie-bristol-myers-squibb-and-unitedhealth-here-s-the-one-most-worth-buying-today/'>Warren Buffett&#x27;s Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here&#x27;s the One Most Worth Buying Today.</a></li><li><a href='https://www.fool.com/coverage/charts/2026/12/17/abbvie-vs-amgen-which-pharma-giant-is-a-steady-revenue-wiinner/'>AbbVie vs. Amgen: Which Pharma Giant Is a Steady Revenue Wiinner?</a></li><li><a href='https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/'>Airfield, backed by J&amp;J, starts up with $285M and a lung drug from China</a></li></ul>
+</body>
+</html>
