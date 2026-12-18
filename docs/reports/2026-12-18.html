@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mean-Reversion Screener</title>
+    <style>
+        body { font-family: -apple-system, Arial, sans-serif; max-width: 1100px; margin: 20px auto; padding: 0 15px; }
+        table { border-collapse: collapse; width: 100%; margin-top: 15px; font-size: 0.9em; }
+        th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; }
+        th { background: #f5f5f5; }
+        .long { color: #0a7d2c; font-weight: bold; }
+        .short { color: #c0392b; font-weight: bold; }
+        .updated { color: #666; font-size: 0.9em; }
+        .warning { background: #fff8e1; border: 1px solid #f0d060; padding: 10px 15px; border-radius: 4px; margin: 15px 0; }
+        .track-record { background: #eef7ee; border: 1px solid #b7d9b7; padding: 10px 15px; border-radius: 4px; }
+        .notes { color: #555; font-size: 0.85em; margin-top: 15px; }
+        .archive { columns: 3; column-gap: 20px; list-style: none; padding: 0; }
+        .archive li { margin-bottom: 4px; }
+        .flags { color: #a05a00; font-size: 0.9em; margin: 4px 0; }
+        .flags.ok { color: #0a7d2c; }
+        .chip { background: #f0f0f0; border-radius: 10px; padding: 2px 8px; font-size: 0.85em; }
+    </style>
+</head>
+<body>
+    <h1>Mean-Reversion Screener</h1>
+    <p class="updated">Last updated: 2026-12-18</p>
+    <div class='warning'><em>No high-impact USD events found this week.</em></div>
+    
+        <p class="track-record"><strong>Live track record:</strong>
+        1332 closed picks, 34% win rate.
+        Average predicted probability 43% vs actual 39%
+        (103 decided). 106 still open.
+        <a href="../track.html">Full track record &rarr;</a></p>
+        
+    
+    <h2>Setups (6)</h2>
+    
+        <table>
+            <thead>
+                <tr>
+                    <th>Ticker</th><th>Sector</th><th>Dir</th><th>Price</th><th>RSI(7)</th>
+                    <th>% vs 20D</th><th>Volume</th><th>Entry</th><th>Stop</th><th>Target</th>
+                    <th>R:R</th><th>Avg Hold</th><th>Probability</th><th>Hist. win rate</th><th>Sample</th><th>Earnings</th>
+                </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>LEN</td>
+                <td>Consumer Discretionary</td>
+                <td class="long">LONG</td>
+                <td>$63.67</td>
+                <td>12.5</td>
+                <td>-17.9%</td>
+                <td>0.91x</td>
+                <td>$63.67</td>
+                <td>$60.48</td>
+                <td>$77.55</td>
+                <td>4.36:1</td>
+                <td>5.4</td>
+                <td title="broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>23%</b></td>
+                <td>53%</td>
+                <td>19</td>
+                <td>83d</td>
+            </tr>
+            
+            <tr>
+                <td>JBL</td>
+                <td>Information Technology</td>
+                <td class="short">SHORT</td>
+                <td>$315.64</td>
+                <td>85.5</td>
+                <td>26.7%</td>
+                <td>0.37x</td>
+                <td>$315.64</td>
+                <td>$331.42</td>
+                <td>$249.07</td>
+                <td>4.22:1</td>
+                <td>6.2</td>
+                <td title="above 200-day avg, uptrend (-8)"><b>44%</b></td>
+                <td>52%</td>
+                <td>23</td>
+                <td>89d</td>
+            </tr>
+            
+            <tr>
+                <td>CHTR</td>
+                <td>Communication Services</td>
+                <td class="short">SHORT</td>
+                <td>$184.51</td>
+                <td>77.9</td>
+                <td>15.6%</td>
+                <td>0.42x</td>
+                <td>$184.51</td>
+                <td>$193.73</td>
+                <td>$159.66</td>
+                <td>2.69:1</td>
+                <td>7.1</td>
+                <td title="broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)"><b>29%</b></td>
+                <td>59%</td>
+                <td>17</td>
+                <td>42d</td>
+            </tr>
+            
+            <tr>
+                <td>KEYS</td>
+                <td>Information Technology</td>
+                <td class="short">SHORT</td>
+                <td>$333.87</td>
+                <td>77.5</td>
+                <td>13.1%</td>
+                <td>0.21x</td>
+                <td>$333.87</td>
+                <td>$350.56</td>
+                <td>$295.31</td>
+                <td>2.31:1</td>
+                <td>7.9</td>
+                <td title="above 200-day avg, uptrend (-8)"><b>42%</b></td>
+                <td>50%</td>
+                <td>22</td>
+                <td>67d</td>
+            </tr>
+            
+            <tr>
+                <td>DHI</td>
+                <td>Consumer Discretionary</td>
+                <td class="long">LONG</td>
+                <td>$131.08</td>
+                <td>19.4</td>
+                <td>-9.7%</td>
+                <td>0.56x</td>
+                <td>$131.08</td>
+                <td>$124.53</td>
+                <td>$145.08</td>
+                <td>2.14:1</td>
+                <td>10.0</td>
+                <td title="below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>56%</b></td>
+                <td>71%</td>
+                <td>14</td>
+                <td>32d</td>
+            </tr>
+            
+            <tr>
+                <td>CEG</td>
+                <td>Utilities</td>
+                <td class="short">SHORT</td>
+                <td>$274.23</td>
+                <td>72.8</td>
+                <td>11.2%</td>
+                <td>0.65x</td>
+                <td>$274.23</td>
+                <td>$287.95</td>
+                <td>$246.51</td>
+                <td>2.02:1</td>
+                <td>7.7</td>
+                <td title="above 200-day avg, uptrend (-8)"><b>45%</b></td>
+                <td>53%</td>
+                <td>19</td>
+                <td>68d</td>
+            </tr>
+            </tbody>
+        </table>
+        
+    <p class="notes">
+        LONG = oversold, expected to bounce back up toward the 20-day average.
+        SHORT = overbought, expected to pull back down toward the 20-day average.
+        Stop-loss = 5% against the position. Probability = this ticker's historical win rate minus penalties when the chart structure is broken (hover for reasons). &#128293; means volume was 1.5x+ the 20-day average.
+        Tickers with earnings due within 3 days are excluded.
+        Macro events pulled live from a public economic calendar feed (high-impact USD events only).
+        Mechanical screen only &mdash; check news before acting. Not financial advice.
+    </p>
+    <h2>Charts &amp; news</h2><h3>LEN <span class='long'>LONG</span> &mdash; 23%</h3><p class='flags'>Probability 53% &rarr; <b>23%</b>: broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on LEN: <span class='chip'>2026-12-17: &#10060; hit stop -5.0%</span> <span class='chip'>2026-12-16: &#10060; hit stop -7.5%</span> <span class='chip'>2026-11-04: &#9989; hit target +12.1%</span> </p><img src='../charts/LEN_2026-12-18.png' alt='LEN chart' style='max-width:100%;'><ul><li><a href='https://247wallst.com/investing/2026/12/18/d-r-horton-raised-its-dividend-11-despite-falling-orders-and-these-3-homebuilder-stocks-deserve-a-look/'>D.R. Horton Raised Its Dividend 11% Despite Falling Orders and These 3 Homebuilder Stocks Deserve a Look</a></li><li><a href='https://finance.yahoo.com/real-estate/articles/lennar-len-acquires-50-acre-171234741.html'>Lennar (LEN) Acquires 50 Acre Cashman Center For 1,000 Unit Las Vegas Housing</a></li><li><a href='https://www.marketbeat.com/articles/lennar-stock-looks-cheap-but-is-it-worth-the-wait/?utm_source=yahoofinance&amp;utm_medium=yahoofinance'>Lennar Stock Looks Cheap, But Is It Worth the Wait?</a></li></ul><h3>JBL <span class='short'>SHORT</span> &mdash; 44%</h3><p class='flags'>Probability 52% &rarr; <b>44%</b>: above 200-day avg, uptrend (-8)</p><p>Earlier signals on JBL: <span class='chip'>2026-12-17: &#10060; hit stop -5.0%</span> <span class='chip'>2026-12-16: &#10060; hit stop -5.0%</span> <span class='chip'>2026-11-20: &#9989; hit target +15.6%</span> </p><img src='../charts/JBL_2026-12-18.png' alt='JBL chart' style='max-width:100%;'><ul><li><a href='https://www.trefis.com/stock/stm/articles/635450/amazon-gets-to-buy-stmicro-stock-at-40-80/2026-12-18'>Amazon&#x27;s STMicro Deal: 11 Of 19 Past Suppliers Fell</a></li><li><a href='https://www.tikr.com/blog/astera-labs-just-gained-32-in-a-week-take-profits-or-buy-more?ref=yahoofinance&amp;tlnk=yf-261218-39pfc2q5'>Astera Labs Just Gained 32% in a Week. Take Profits, or Buy More?</a></li><li><a href='https://www.marketbeat.com/instant-alerts/event-nvidia-executive-sees-robotics-training-budgets-rising-as-much-as-10-fold-in-a-year-2026-12-17/?utm_source=yahoofinance&amp;utm_medium=yahoofinance'>NVIDIA Executive Sees Robotics Training Budgets Rising as Much as 10-Fold in a Year</a></li></ul><h3>CHTR <span class='short'>SHORT</span> &mdash; 29%</h3><p class='flags'>Probability 59% &rarr; <b>29%</b>: broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)</p><p>Earlier signals on CHTR: <span class='chip'>2026-12-10: &#9203; still open</span> <span class='chip'>2026-12-08: &#10060; hit stop -10.3%</span> <span class='chip'>2026-11-27: &#10060; hit stop -5.0%</span> </p><img src='../charts/CHTR_2026-12-18.png' alt='CHTR chart' style='max-width:100%;'><ul><li><a href='https://finance.yahoo.com/markets/stocks/articles/charter-communications-chtr-stock-gets-011500940.html'>Charter Communications (CHTR) Stock Gets Fair Value Bump As Analysts Weigh Cost Cuts And Competition</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/charter-communications-chtr-stock-still-211050986.html'>Charter Communications (CHTR) Stock Still Looks Undervalued After A 73% Fall</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/positive-short-term-earnings-guidance-144838348.html'>Positive Short-Term Earnings Guidance Signals Potential Cyclical Rebound for Robert Half (RHI)</a></li></ul><h3>KEYS <span class='short'>SHORT</span> &mdash; 42%</h3><p class='flags'>Probability 50% &rarr; <b>42%</b>: above 200-day avg, uptrend (-8)</p><p>Earlier signals on KEYS: <span class='chip'>2026-12-17: &#9203; still open</span> <span class='chip'>2026-11-05: &#8987; expired +11.8%</span> <span class='chip'>2026-11-04: &#10060; hit stop -5.0%</span> </p><img src='../charts/KEYS_2026-12-18.png' alt='KEYS chart' style='max-width:100%;'><ul><li><a href='https://www.trefis.com/stock/keys/articles/636724/is-keysight-s-record-sales-growth-still-improving/2026-12-18'>Is Keysight&#x27;s Record Sales Growth Still Improving?</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/tech-stocks-rebound-5-top-214700838.html'>Tech Stocks Rebound: Here Are 5 Top-Ranked Names to Watch</a></li><li><a href='https://www.barchart.com/story/news/9329970/is-keysight-stock-outperforming-the-nasdaq'>Is Keysight Stock Outperforming the Nasdaq?</a></li></ul><h3>DHI <span class='long'>LONG</span> &mdash; 56%</h3><p class='flags'>Probability 71% &rarr; <b>56%</b>: below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on DHI: <span class='chip'>2026-12-16: &#9203; still open</span> </p><img src='../charts/DHI_2026-12-18.png' alt='DHI chart' style='max-width:100%;'><ul><li><a href='https://247wallst.com/investing/2026/12/18/d-r-horton-raised-its-dividend-11-despite-falling-orders-and-these-3-homebuilder-stocks-deserve-a-look/'>D.R. Horton Raised Its Dividend 11% Despite Falling Orders and These 3 Homebuilder Stocks Deserve a Look</a></li><li><a href='https://www.trefis.com/stock/itb/articles/636208/jobless-claims-at-a-1969-low-home-sales-down-15-in-a-year-which-breaks-first-not-jobs-in-6/2026-12-18'>Jobless Claims At 1969 Low: The Risk For ITB</a></li><li><a href='https://www.trefis.com/stock/dhi/articles/635998/should-you-give-your-kids-156-000-for-a-house/2026-12-18'>Should You Give Your Kids $156,000 For A House?</a></li></ul><h3>CEG <span class='short'>SHORT</span> &mdash; 45%</h3><p class='flags'>Probability 53% &rarr; <b>45%</b>: above 200-day avg, uptrend (-8)</p><p>Earlier signals on CEG: <span class='chip'>2026-11-05: &#9989; hit target +11.3%</span> </p><img src='../charts/CEG_2026-12-18.png' alt='CEG chart' style='max-width:100%;'><ul><li><a href='https://www.trefis.com/stock/vst/articles/636856/what-could-go-wrong-with-vistra-stock/2026-12-18'>What Could Go Wrong With Vistra Stock?</a></li><li><a href='https://www.trefis.com/stock/ceg/articles/636804/what-moved-constellation-energy-stock/2026-12-18'>What Moved Constellation Energy Stock?</a></li><li><a href='https://finance.yahoo.com/energy/articles/faster-nuclear-power-sales-aws-123900939.html'>Will Faster Nuclear Power Sales to AWS Boost Talen Energy&#x27;s FCF?</a></li></ul>
+</body>
+</html>

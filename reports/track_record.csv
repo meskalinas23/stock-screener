@@ -1287,11 +1287,11 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1286,2026-11-18,CMG,SHORT,36.93,38.78,33.13,59,67.0,8,"above 200-day avg, uptrend (-8)",loss,2026-12-02,9,38.78,-5.01
 1287,2026-11-18,HUM,LONG,385.55,366.27,424.82,53,53.0,0,,win,2026-12-02,9,424.82,10.19
 1288,2026-11-19,NVDA,LONG,145.98,138.68,185.73,34,64.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-11-20,1,138.68,-5.0
-1289,2026-11-19,UNH,LONG,330.48,313.96,398.43,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",open,,,,
+1289,2026-11-19,UNH,LONG,330.48,313.96,398.43,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2026-12-18,20,348.6501,5.5
 1290,2026-11-19,VEEV,LONG,262.92,249.77,303.95,48,55.0,7,lower highs and lower lows (-7),loss,2026-12-04,10,243.77,-7.28
 1291,2026-11-19,MRNA,LONG,199.33,189.36,225.51,56,56.0,0,,win,2026-11-24,3,225.51,13.13
 1292,2026-11-19,MPC,LONG,367.9,349.5,410.54,73,80.0,7,lower highs and lower lows (-7),loss,2026-11-24,3,349.5,-5.0
-1293,2026-11-19,NWSA,LONG,25.31,24.04,27.97,46,69.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",open,,,,
+1293,2026-11-19,NWSA,LONG,25.31,24.04,27.97,46,69.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2026-12-18,20,25.835,2.07
 1294,2026-11-20,NVDA,LONG,126.2,119.89,181.49,34,64.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-12-15,16,119.89,-5.0
 1295,2026-11-20,MU,LONG,591.03,561.48,786.48,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-11-25,3,561.48,-5.0
 1296,2026-11-20,P,LONG,91.84,87.25,111.96,43,50.0,7,lower highs and lower lows (-7),loss,2026-11-25,3,86.17,-6.17
@@ -1431,6 +1431,9 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1430,2026-12-16,TTWO,LONG,201.58,191.5,224.49,59,67.0,8,"below 200-day avg, downtrend (-8)",open,,,,
 1431,2026-12-16,HAL,LONG,27.68,26.3,30.62,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",open,,,,
 1432,2026-12-16,LVS,LONG,34.24,32.53,37.8,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",open,,,,
-1433,2026-12-17,JBL,SHORT,301.3,316.37,245.28,52,52.0,0,,open,,,,
-1434,2026-12-17,LEN,LONG,68.32,64.9,78.47,23,53.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",open,,,,
+1433,2026-12-17,JBL,SHORT,301.3,316.37,245.28,52,52.0,0,,loss,2026-12-18,1,316.37,-5.0
+1434,2026-12-17,LEN,LONG,68.32,64.9,78.47,23,53.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-12-18,1,64.9,-5.01
 1435,2026-12-17,KEYS,SHORT,329.61,346.09,292.64,42,50.0,8,"above 200-day avg, uptrend (-8)",open,,,,
+1436,2026-12-18,LEN,LONG,63.67,60.48,77.55,23,53.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",open,,,,
+1437,2026-12-18,JBL,SHORT,315.64,331.42,249.07,44,52.0,8,"above 200-day avg, uptrend (-8)",open,,,,
+1438,2026-12-18,CEG,SHORT,274.23,287.95,246.51,45,53.0,8,"above 200-day avg, uptrend (-8)",open,,,,
