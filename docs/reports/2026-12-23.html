@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mean-Reversion Screener</title>
+    <style>
+        body { font-family: -apple-system, Arial, sans-serif; max-width: 1100px; margin: 20px auto; padding: 0 15px; }
+        table { border-collapse: collapse; width: 100%; margin-top: 15px; font-size: 0.9em; }
+        th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; }
+        th { background: #f5f5f5; }
+        .long { color: #0a7d2c; font-weight: bold; }
+        .short { color: #c0392b; font-weight: bold; }
+        .updated { color: #666; font-size: 0.9em; }
+        .warning { background: #fff8e1; border: 1px solid #f0d060; padding: 10px 15px; border-radius: 4px; margin: 15px 0; }
+        .track-record { background: #eef7ee; border: 1px solid #b7d9b7; padding: 10px 15px; border-radius: 4px; }
+        .notes { color: #555; font-size: 0.85em; margin-top: 15px; }
+        .archive { columns: 3; column-gap: 20px; list-style: none; padding: 0; }
+        .archive li { margin-bottom: 4px; }
+        .flags { color: #a05a00; font-size: 0.9em; margin: 4px 0; }
+        .flags.ok { color: #0a7d2c; }
+        .chip { background: #f0f0f0; border-radius: 10px; padding: 2px 8px; font-size: 0.85em; }
+    </style>
+</head>
+<body>
+    <h1>Mean-Reversion Screener</h1>
+    <p class="updated">Last updated: 2026-12-23</p>
+    <div class='warning'><strong>📅 Today's high-impact events:</strong><ul><li>Core PCE Price Index m/m on 2026-12-23 at 13:30 UTC</li><li>Final GDP q/q on 2026-12-23 at 13:30 UTC</li></ul><strong>This week's high-impact events:</strong><ul><li>Core PCE Price Index m/m on 2026-12-23 at 13:30 UTC</li><li>Final GDP q/q on 2026-12-23 at 13:30 UTC</li></ul></div>
+    
+        <p class="track-record"><strong>Live track record:</strong>
+        1334 closed picks, 34% win rate.
+        Average predicted probability 43% vs actual 40%
+        (105 decided). 107 still open.
+        <a href="../track.html">Full track record &rarr;</a></p>
+        
+    
+    <h2>Setups (5)</h2>
+    
+        <table>
+            <thead>
+                <tr>
+                    <th>Ticker</th><th>Sector</th><th>Dir</th><th>Price</th><th>RSI(7)</th>
+                    <th>% vs 20D</th><th>Volume</th><th>Entry</th><th>Stop</th><th>Target</th>
+                    <th>R:R</th><th>Avg Hold</th><th>Probability</th><th>Hist. win rate</th><th>Sample</th><th>Earnings</th>
+                </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>LEN</td>
+                <td>Consumer Discretionary</td>
+                <td class="long">LONG</td>
+                <td>$62.74</td>
+                <td>11.6</td>
+                <td>-17.1%</td>
+                <td>0.45x</td>
+                <td>$62.74</td>
+                <td>$59.6</td>
+                <td>$75.72</td>
+                <td>4.14:1</td>
+                <td>5.4</td>
+                <td title="broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>23%</b></td>
+                <td>53%</td>
+                <td>19</td>
+                <td>78d</td>
+            </tr>
+            
+            <tr>
+                <td>JBL</td>
+                <td>Information Technology</td>
+                <td class="short">SHORT</td>
+                <td>$300.47</td>
+                <td>70.7</td>
+                <td>17.3%</td>
+                <td>0.2x</td>
+                <td>$300.47</td>
+                <td>$315.49</td>
+                <td>$256.13</td>
+                <td>2.95:1</td>
+                <td>6.3</td>
+                <td title="no structure penalty"><b>50%</b></td>
+                <td>50%</td>
+                <td>22</td>
+                <td>84d</td>
+            </tr>
+            
+            <tr>
+                <td>VST</td>
+                <td>Utilities</td>
+                <td class="short">SHORT</td>
+                <td>$149.0</td>
+                <td>78.7</td>
+                <td>13.1%</td>
+                <td>0.43x</td>
+                <td>$149.0</td>
+                <td>$156.45</td>
+                <td>$131.72</td>
+                <td>2.32:1</td>
+                <td>6.5</td>
+                <td title="above 200-day avg, uptrend (-8); higher highs and higher lows (-7)"><b>44%</b></td>
+                <td>59%</td>
+                <td>17</td>
+                <td>64d</td>
+            </tr>
+            
+            <tr>
+                <td>CEG</td>
+                <td>Utilities</td>
+                <td class="short">SHORT</td>
+                <td>$281.61</td>
+                <td>76.3</td>
+                <td>12.6%</td>
+                <td>0.32x</td>
+                <td>$281.61</td>
+                <td>$295.69</td>
+                <td>$250.14</td>
+                <td>2.23:1</td>
+                <td>7.7</td>
+                <td title="above 200-day avg, uptrend (-8)"><b>45%</b></td>
+                <td>53%</td>
+                <td>19</td>
+                <td>63d</td>
+            </tr>
+            
+            <tr>
+                <td>CDNS</td>
+                <td>Information Technology</td>
+                <td class="long">LONG</td>
+                <td>$275.41</td>
+                <td>29.0</td>
+                <td>-9.5%</td>
+                <td>0.52x</td>
+                <td>$275.41</td>
+                <td>$261.64</td>
+                <td>$304.33</td>
+                <td>2.1:1</td>
+                <td>9.1</td>
+                <td title="broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>28%</b></td>
+                <td>58%</td>
+                <td>12</td>
+                <td>57d</td>
+            </tr>
+            </tbody>
+        </table>
+        
+    <p class="notes">
+        LONG = oversold, expected to bounce back up toward the 20-day average.
+        SHORT = overbought, expected to pull back down toward the 20-day average.
+        Stop-loss = 5% against the position. Probability = this ticker's historical win rate minus penalties when the chart structure is broken (hover for reasons). &#128293; means volume was 1.5x+ the 20-day average.
+        Tickers with earnings due within 3 days are excluded.
+        Macro events pulled live from a public economic calendar feed (high-impact USD events only).
+        Mechanical screen only &mdash; check news before acting. Not financial advice.
+    </p>
+    <h2>Charts &amp; news</h2><h3>LEN <span class='long'>LONG</span> &mdash; 23%</h3><p class='flags'>Probability 53% &rarr; <b>23%</b>: broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on LEN: <span class='chip'>2026-12-18: &#9203; still open</span> <span class='chip'>2026-12-17: &#10060; hit stop -5.0%</span> <span class='chip'>2026-12-16: &#10060; hit stop -7.5%</span> </p><img src='../charts/LEN_2026-12-23.png' alt='LEN chart' style='max-width:100%;'><ul><li><a href='https://www.marketbeat.com/articles/worthington-is-building-a-rally-on-shaky-housing-market-foundations/?utm_source=yahoofinance&amp;utm_medium=yahoofinance'>Worthington Is Building a Rally on Shaky Housing Market Foundations</a></li><li><a href='https://www.trefis.com/stock/kbh/articles/637880/how-much-could-you-lose-in-kb-home-stock/2026-12-23'>How Much Could You Lose In KB Home Stock?</a></li><li><a href='https://finance.yahoo.com/real-estate/articles/lennar-profit-outlook-cut-weaker-163514958.html'>Lennar Profit Outlook Cut on Weaker 2027 Prices, Deliveries, Morgan Stanley Says</a></li></ul><h3>JBL <span class='short'>SHORT</span> &mdash; 50%</h3><p class='flags ok'>Probability 50%: no structure warnings.</p><p>Earlier signals on JBL: <span class='chip'>2026-12-18: &#9203; still open</span> <span class='chip'>2026-12-17: &#10060; hit stop -5.0%</span> <span class='chip'>2026-12-16: &#10060; hit stop -5.0%</span> </p><img src='../charts/JBL_2026-12-23.png' alt='JBL chart' style='max-width:100%;'><ul><li><a href='https://www.tikr.com/blog/arista-networks-soars-19-in-a-week-on-jabils-ai-outlook-and-nvidias-rebound-take-profits-or-buy-more?ref=yahoofinance&amp;tlnk=yf-261223-6hr7m933'>Arista Networks Soars 19% in a Week on Jabil’s AI Outlook and Nvidia’s Rebound. Take Profits, or Buy More?</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/3-momentum-stocks-2027-earnings-132800662.html'>3 Momentum Stocks for 2027 With Earnings Growth Behind the Price Gains</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-happen-2026-132200417.html'>Will the Santa Claus Rally Happen in 2026? 4 Momentum Stocks to Watch</a></li></ul><h3>VST <span class='short'>SHORT</span> &mdash; 44%</h3><p class='flags'>Probability 59% &rarr; <b>44%</b>: above 200-day avg, uptrend (-8); higher highs and higher lows (-7)</p><p>Earlier signals on VST: <span class='chip'>2026-12-21: &#9203; still open</span> <span class='chip'>2026-11-20: &#9989; hit target +14.2%</span> <span class='chip'>2026-11-06: &#10060; hit stop -5.0%</span> </p><img src='../charts/VST_2026-12-23.png' alt='VST chart' style='max-width:100%;'><ul><li><a href='https://www.marketbeat.com/articles/amazon-goes-nuclear-what-its-power-deal-means-for-vistra-and-x-energy/?utm_source=yahoofinance&amp;utm_medium=yahoofinance'>Amazon Goes Nuclear: What Its Power Deal Means for Vistra and X-Energy</a></li><li><a href='https://finance.yahoo.com/energy/articles/5-2-billion-reason-why-162551024.html'>A $5.2 Billion Reason Why New Era Energy Stock Is Jumping Today</a></li><li><a href='https://stocktwits.com/news-articles/markets/equity/nuai-stock-rallies-in-premarket-after-new-era-energy-signs-5-2-b-ai-data-center-lease-tenant-is-likely-anthropic-says-analyst/cNdKrEARaer'>NUAI Stock Rallies After New Era Energy Signs $5.2B AI Data Center Lease – Tenant Is ‘Likely Anthropic,’ Says Analyst</a></li></ul><h3>CEG <span class='short'>SHORT</span> &mdash; 45%</h3><p class='flags'>Probability 53% &rarr; <b>45%</b>: above 200-day avg, uptrend (-8)</p><p>Earlier signals on CEG: <span class='chip'>2026-12-18: &#9203; still open</span> <span class='chip'>2026-11-05: &#9989; hit target +11.3%</span> </p><img src='../charts/CEG_2026-12-23.png' alt='CEG chart' style='max-width:100%;'><ul><li><a href='https://247wallst.com/investing/2026/12/23/americas-largest-power-grid-is-short-the-equivalent-of-16-nuclear-reactors-rolling-blackouts-could-begin-in-2027/'>America’s Largest Power Grid Is Short the Equivalent of 16 Nuclear Reactors. Rolling Blackouts Could Begin in 2027.</a></li><li><a href='https://www.tikr.com/blog/constellation-energy-just-gained-15-in-a-week-take-profits-or-buy-more?ref=yahoofinance&amp;tlnk=yf-261223-6vj5v9hw'>Constellation Energy Just Gained 15% in a Week: Take Profits, or Buy More?</a></li><li><a href='https://www.tikr.com/blog/bmo-raises-its-vistra-target-to-201-is-it-still-too-low?ref=yahoofinance&amp;tlnk=yf-261223-ccm66fjp'>BMO Raises Its Vistra Target to $201. Is It Still Too Low?</a></li></ul><h3>CDNS <span class='long'>LONG</span> &mdash; 28%</h3><p class='flags'>Probability 58% &rarr; <b>28%</b>: broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on CDNS: <span class='chip'>2026-11-20: &#9989; hit target +15.5%</span> <span class='chip'>2026-09-16: &#9989; hit target +12.9%</span> <span class='chip'>2026-09-15: &#9989; hit target +11.7%</span> </p><img src='../charts/CDNS_2026-12-23.png' alt='CDNS chart' style='max-width:100%;'><ul><li><a href='https://247wallst.com/investing/2026/12/23/cadence-stock-just-had-its-worst-day-since-december-2008/'>Cadence Stock Just Had Its Worst Day Since December 2008</a></li><li><a href='https://www.trefis.com/stock/cdns/articles/637873/cadence-cdns-stock-down-14-overreaction-after-chip-bill/2026-12-23'>Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131042716.html'>US Stock Market Today: S&amp;P 500 Futures Edge Higher On Core PCE Inflation Test</a></li></ul>
+</body>
+</html>

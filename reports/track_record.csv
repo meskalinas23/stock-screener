@@ -1439,3 +1439,4 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1438,2026-12-18,CEG,SHORT,274.23,287.95,246.51,45,53.0,8,"above 200-day avg, uptrend (-8)",open,,,,
 1439,2026-12-21,VST,SHORT,148.9,156.34,130.46,44,59.0,15,"above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",open,,,,
 1440,2026-12-21,PHM,LONG,112.0,106.4,124.01,66,81.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",open,,,,
+1441,2026-12-23,CDNS,LONG,275.41,261.64,304.33,28,58.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",open,,,,
