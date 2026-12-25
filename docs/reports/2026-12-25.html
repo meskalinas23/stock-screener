@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mean-Reversion Screener</title>
+    <style>
+        body { font-family: -apple-system, Arial, sans-serif; max-width: 1100px; margin: 20px auto; padding: 0 15px; }
+        table { border-collapse: collapse; width: 100%; margin-top: 15px; font-size: 0.9em; }
+        th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; }
+        th { background: #f5f5f5; }
+        .long { color: #0a7d2c; font-weight: bold; }
+        .short { color: #c0392b; font-weight: bold; }
+        .updated { color: #666; font-size: 0.9em; }
+        .warning { background: #fff8e1; border: 1px solid #f0d060; padding: 10px 15px; border-radius: 4px; margin: 15px 0; }
+        .track-record { background: #eef7ee; border: 1px solid #b7d9b7; padding: 10px 15px; border-radius: 4px; }
+        .notes { color: #555; font-size: 0.85em; margin-top: 15px; }
+        .archive { columns: 3; column-gap: 20px; list-style: none; padding: 0; }
+        .archive li { margin-bottom: 4px; }
+        .flags { color: #a05a00; font-size: 0.9em; margin: 4px 0; }
+        .flags.ok { color: #0a7d2c; }
+        .chip { background: #f0f0f0; border-radius: 10px; padding: 2px 8px; font-size: 0.85em; }
+    </style>
+</head>
+<body>
+    <h1>Mean-Reversion Screener</h1>
+    <p class="updated">Last updated: 2026-12-25</p>
+    <div class='warning'><em>No high-impact USD events found this week.</em></div>
+    
+        <p class="track-record"><strong>Live track record:</strong>
+        1338 closed picks, 34% win rate.
+        Average predicted probability 42% vs actual 41%
+        (107 decided). 103 still open.
+        <a href="../track.html">Full track record &rarr;</a></p>
+        
+    
+    <h2>Setups (2)</h2>
+    
+        <table>
+            <thead>
+                <tr>
+                    <th>Ticker</th><th>Sector</th><th>Dir</th><th>Price</th><th>RSI(7)</th>
+                    <th>% vs 20D</th><th>Volume</th><th>Entry</th><th>Stop</th><th>Target</th>
+                    <th>R:R</th><th>Avg Hold</th><th>Probability</th><th>Hist. win rate</th><th>Sample</th><th>Earnings</th>
+                </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>LEN</td>
+                <td>Consumer Discretionary</td>
+                <td class="long">LONG</td>
+                <td>$63.16</td>
+                <td>15.9</td>
+                <td>-14.0%</td>
+                <td>0.43x</td>
+                <td>$63.16</td>
+                <td>$60.0</td>
+                <td>$73.45</td>
+                <td>3.26:1</td>
+                <td>5.4</td>
+                <td title="broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>23%</b></td>
+                <td>53%</td>
+                <td>19</td>
+                <td>76d</td>
+            </tr>
+            
+            <tr>
+                <td>JBL</td>
+                <td>Information Technology</td>
+                <td class="short">SHORT</td>
+                <td>$300.94</td>
+                <td>68.7</td>
+                <td>14.2%</td>
+                <td>0.17x</td>
+                <td>$300.94</td>
+                <td>$315.99</td>
+                <td>$263.47</td>
+                <td>2.49:1</td>
+                <td>6.2</td>
+                <td title="higher highs and higher lows (-7)"><b>45%</b></td>
+                <td>52%</td>
+                <td>23</td>
+                <td>82d</td>
+            </tr>
+            </tbody>
+        </table>
+        
+    <p class="notes">
+        LONG = oversold, expected to bounce back up toward the 20-day average.
+        SHORT = overbought, expected to pull back down toward the 20-day average.
+        Stop-loss = 5% against the position. Probability = this ticker's historical win rate minus penalties when the chart structure is broken (hover for reasons). &#128293; means volume was 1.5x+ the 20-day average.
+        Tickers with earnings due within 3 days are excluded.
+        Macro events pulled live from a public economic calendar feed (high-impact USD events only).
+        Mechanical screen only &mdash; check news before acting. Not financial advice.
+    </p>
+    <h2>Charts &amp; news</h2><h3>LEN <span class='long'>LONG</span> &mdash; 23%</h3><p class='flags'>Probability 53% &rarr; <b>23%</b>: broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on LEN: <span class='chip'>2026-12-18: &#9203; still open</span> <span class='chip'>2026-12-17: &#10060; hit stop -5.0%</span> <span class='chip'>2026-12-16: &#10060; hit stop -7.5%</span> </p><img src='../charts/LEN_2026-12-25.png' alt='LEN chart' style='max-width:100%;'><ul><li><a href='https://247wallst.com/investing/2026/12/25/salesforce-stock-is-having-its-worst-december-ever-weeks-after-record-revenue/'>Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue</a></li><li><a href='https://247wallst.com/investing/2026/12/25/michael-burry-found-a-homebuilder-at-0-6-times-book-its-not-lennar/'>Michael Burry Found a Homebuilder at 0.6 Times Book. It’s Not Lennar</a></li><li><a href='https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks'>Earnings Calendar and Analysis for This Week</a></li></ul><h3>JBL <span class='short'>SHORT</span> &mdash; 45%</h3><p class='flags'>Probability 52% &rarr; <b>45%</b>: higher highs and higher lows (-7)</p><p>Earlier signals on JBL: <span class='chip'>2026-12-18: &#9203; still open</span> <span class='chip'>2026-12-17: &#10060; hit stop -5.0%</span> <span class='chip'>2026-12-16: &#10060; hit stop -5.0%</span> </p><img src='../charts/JBL_2026-12-25.png' alt='JBL chart' style='max-width:100%;'><ul><li><a href='https://www.tikr.com/blog/dell-is-up-25-in-a-month-and-super-micro-is-up-22-take-profits-or-hold-on?ref=yahoofinance&amp;tlnk=yf-261225-j7jr47v5'>Dell Is Up 25% in a Month and Super Micro Is Up 22%: Take Profits, or Hold On?</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/jabil-jbl-stock-still-looks-160827333.html'>Jabil (JBL) Stock Still Looks Undervalued Following Its 329% Five Year Run</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/jabil-jbl-34-31-one-160004016.html'>Jabil (JBL) Is Up 34.31% in One Week: What You Should Know</a></li></ul>
+</body>
+</html>
