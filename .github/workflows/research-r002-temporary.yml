@@ -1,0 +1,21 @@
+name: R-002 bounded historical replay
+on:
+  push:
+    branches: ['research/R-002']
+    paths: ['research/R-002/study.py']
+permissions: {}
+jobs:
+  replay:
+    if: github.repository == 'meskalinas23/stock-screener' && github.ref == 'refs/heads/research/R-002' && !github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Replay only the R-002 research script
+        run: |
+          set -eu
+          git init -q
+          git fetch -q --depth=1 https://github.com/meskalinas23/stock-screener.git "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD -- research/R-002 reports/backtest_stops.csv
+          python3 -m venv /tmp/study
+          /tmp/study/bin/pip install -q yfinance pandas exchange-calendars lxml
+          /tmp/study/bin/python research/R-002/study.py
