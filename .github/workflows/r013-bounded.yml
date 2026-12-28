@@ -1,0 +1,21 @@
+name: R013 bounded OHLC
+on:
+  push:
+    branches: ['research/R-013']
+    paths: ['.github/workflows/r013-bounded.yml']
+permissions: {}
+jobs:
+  snapshot:
+    if: github.ref == 'refs/heads/research/R-013' && github.repository == 'meskalinas23/stock-screener' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Single public snapshot
+        run: |
+          set -eu
+          git init -q
+          git fetch --depth=1 https://github.com/meskalinas23/stock-screener.git "$GITHUB_SHA"
+          git checkout FETCH_HEAD -- research/R-013/replay.py research/R-013/frozen.json
+          python3 -m venv /tmp/r013env
+          /tmp/r013env/bin/pip install -q yfinance==1.9.0 pandas==3.1.2
+          /tmp/r013env/bin/python -u research/R-013/replay.py
