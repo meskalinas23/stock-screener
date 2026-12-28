@@ -1,0 +1,21 @@
+name: R-010 frozen stock replay
+on:
+  push:
+    branches: ['research/R-010']
+    paths: ['.github/workflows/temporary-r010-replay.yml']
+permissions: {}
+jobs:
+  replay:
+    if: github.repository == 'meskalinas23/stock-screener' && github.ref == 'refs/heads/research/R-010' && !github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Stock-specific SMA200 audit
+        run: |
+          set -eu
+          git init -q
+          git fetch -q --depth=1 https://github.com/meskalinas23/stock-screener.git "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD -- research/R-010/replay.py research/R-010/frozen.json
+          python3 -m venv /tmp/r010
+          /tmp/r010/bin/pip install -q yfinance==1.9.0 pandas==3.1.2
+          /tmp/r010/bin/python research/R-010/replay.py
