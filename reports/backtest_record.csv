@@ -15,8 +15,8 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 14,2024-12-20,NDSN,LONG,203.52,193.34,236.77,33,56.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-01-10,12,193.342,-5.0
 15,2024-12-20,ODFL,LONG,179.03,170.08,205.1,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-01-23,20,189.0715,5.61
 16,2024-12-20,PSX,LONG,103.66,98.48,118.37,39,62.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-01-23,20,115.1706,11.1
-17,2024-12-20,PHM,LONG,108.69,103.26,123.06,44,67.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-01-23,20,114.5957,5.43
-18,2024-12-20,SLB,LONG,34.91,33.17,39.1,27,50.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",win,2025-01-17,17,39.1009,11.99
+17,2024-12-20,PHM,LONG,108.69,103.26,123.06,44,67.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-01-23,20,114.5956,5.43
+18,2024-12-20,SLB,LONG,34.91,33.17,39.1,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-01-17,17,39.1009,11.99
 19,2024-12-20,STX,LONG,85.26,81.0,94.47,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-01-17,17,94.4698,10.8
 20,2024-12-20,SBUX,LONG,83.67,79.49,92.98,35,50.0,15,broke below 60d swing low (-15),win,2025-01-21,18,92.9777,11.12
 21,2024-12-20,STLD,LONG,112.7,107.06,130.08,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-01-23,20,119.6904,6.2
@@ -38,26 +38,26 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 37,2025-01-08,PLTR,LONG,68.23,64.82,75.77,50,50.0,0,,loss,2025-01-13,2,64.29,-5.77
 38,2025-01-10,ADBE,LONG,405.92,385.62,448.28,43,73.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-01-30,13,448.278,10.44
 39,2025-01-10,COHR,LONG,89.87,85.38,99.53,35,57.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),win,2025-01-21,6,99.5295,10.75
-40,2025-01-10,STZ,LONG,172.25,163.64,212.91,50,80.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-02-03,15,159.4075,-7.46
+40,2025-01-10,STZ,LONG,172.25,163.64,212.91,50,80.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-02-03,15,159.4076,-7.46
 41,2025-01-10,PCG,LONG,16.87,16.02,19.37,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-01-13,1,16.0218,-5.0
 42,2025-01-10,ROIV,LONG,10.63,10.1,11.72,56,86.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-02-10,20,10.79,1.51
 43,2025-01-13,DVN,SHORT,34.83,36.57,31.16,62,62.0,0,,loss,2025-01-15,2,36.5726,-5.0
 44,2025-01-13,EIX,LONG,51.76,49.18,69.33,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-01-30,12,49.1758,-5.0
 45,2025-01-13,HUM,SHORT,280.14,294.14,251.3,50,50.0,0,,loss,2025-01-23,7,294.1429,-5.0
 46,2025-01-13,PANW,LONG,167.82,159.43,185.85,77,100.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",win,2025-01-21,5,185.8472,10.74
-47,2025-01-13,SRE,LONG,72.27,68.65,80.68,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-01-21,5,80.679,11.64
+47,2025-01-13,SRE,LONG,72.27,68.65,80.68,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-01-21,5,80.6789,11.64
 48,2025-01-14,LNG,SHORT,238.62,250.55,212.9,50,73.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",loss,2025-01-17,3,250.5479,-5.0
-49,2025-01-14,LVS,LONG,42.95,40.8,48.34,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-02-06,16,40.7978,-5.0
+49,2025-01-14,LVS,LONG,42.95,40.8,48.34,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-02-06,16,40.7979,-5.0
 50,2025-01-14,PCG,LONG,15.93,15.14,19.02,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-01-31,12,15.1354,-5.0
 51,2025-01-15,APA,SHORT,23.5,24.67,20.98,75,75.0,0,,win,2025-01-31,11,20.9798,10.72
 52,2025-01-15,HSY,LONG,142.53,135.41,156.94,24,54.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-02-04,13,135.4056,-5.0
 53,2025-01-15,VLO,SHORT,131.27,137.83,118.0,75,75.0,0,,loss,2025-01-30,10,138.0796,-5.19
 54,2025-01-16,CRL,LONG,165.8,157.51,184.13,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-02-10,16,157.51,-5.0
-55,2025-01-16,FIX,SHORT,502.22,527.33,444.31,42,50.0,8,"above 200-day avg, uptrend (-8)",loss,2025-01-22,3,537.8875,-7.1
+55,2025-01-16,FIX,SHORT,502.22,527.33,444.31,42,50.0,8,"above 200-day avg, uptrend (-8)",loss,2025-01-22,3,537.8876,-7.1
 56,2025-01-16,DVN,SHORT,36.39,38.21,31.8,62,62.0,0,,win,2025-02-03,11,31.8046,12.61
-57,2025-01-21,SLB,SHORT,41.46,43.54,37.05,78,78.0,0,,expired,2025-02-19,20,40.2643,2.9
+57,2025-01-21,SLB,SHORT,41.46,43.54,37.05,78,78.0,0,,expired,2025-02-19,20,40.2642,2.9
 58,2025-01-21,STX,SHORT,98.87,103.82,87.93,42,50.0,8,"above 200-day avg, uptrend (-8)",loss,2025-01-22,1,106.0786,-7.29
-59,2025-01-23,FIX,SHORT,544.13,571.34,462.67,27,50.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",win,2025-01-27,2,462.6689,14.97
+59,2025-01-23,FIX,SHORT,544.13,571.34,462.67,27,50.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",win,2025-01-27,2,462.669,14.97
 60,2025-01-23,STX,SHORT,105.87,111.17,89.96,42,50.0,8,"above 200-day avg, uptrend (-8)",expired,2025-02-21,20,98.4813,6.98
 61,2025-01-24,CVS,SHORT,51.4,53.97,45.3,55,55.0,0,,loss,2025-01-28,2,53.9693,-5.0
 62,2025-01-27,ABT,SHORT,124.59,130.82,111.0,25,55.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-02-24,19,130.8226,-5.0
@@ -69,9 +69,9 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 68,2025-01-27,EME,LONG,428.45,407.02,482.96,88,88.0,0,,loss,2025-02-21,18,407.0232,-5.0
 69,2025-01-27,FSLR,LONG,164.31,156.09,183.23,41,71.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-02-21,18,156.0945,-5.0
 70,2025-01-27,NVDA,LONG,117.92,112.03,137.71,77,100.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",win,2025-02-14,14,137.7073,16.78
-71,2025-01-27,PWR,LONG,291.94,277.35,327.54,85,100.0,15,broke below 60d swing low (-15),loss,2025-02-20,17,277.3464,-5.0
+71,2025-01-27,PWR,LONG,291.94,277.35,327.54,85,100.0,15,broke below 60d swing low (-15),loss,2025-02-20,17,277.3463,-5.0
 72,2025-01-27,SMCI,LONG,29.07,27.62,32.15,40,55.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-01-28,1,27.6165,-5.0
-73,2025-01-27,VRT,LONG,102.33,97.21,128.57,42,57.0,15,broke below 60d swing low (-15),loss,2025-02-21,18,97.2118,-5.0
+73,2025-01-27,VRT,LONG,102.33,97.21,128.57,42,57.0,15,broke below 60d swing low (-15),loss,2025-02-21,18,97.2119,-5.0
 74,2025-01-27,VST,LONG,135.52,128.75,161.53,75,75.0,0,,win,2025-01-30,3,161.5253,19.19
 75,2025-01-28,FIX,LONG,413.76,393.07,465.35,95,100.0,0,,win,2025-02-06,7,465.3483,12.47
 76,2025-01-28,IVZ,SHORT,17.97,18.87,16.14,30,53.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",win,2025-02-26,20,16.1416,10.18
@@ -85,7 +85,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 84,2025-01-31,EIX,LONG,48.81,46.37,57.07,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-02-06,4,46.368,-5.0
 85,2025-01-31,BEN,SHORT,20.27,21.29,18.19,65,73.0,8,"above 200-day avg, uptrend (-8)",win,2025-02-12,8,18.187,10.3
 86,2025-01-31,TER,LONG,115.08,109.32,129.68,42,50.0,8,"below 200-day avg, downtrend (-8)",loss,2025-02-03,1,109.3249,-5.0
-87,2025-02-03,DHR,LONG,211.3,200.73,233.87,33,56.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-02-10,5,200.733,-5.0
+87,2025-02-03,DHR,LONG,211.3,200.73,233.87,33,56.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-02-10,5,200.7331,-5.0
 88,2025-02-03,FDX,LONG,192.43,182.81,212.25,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-03-04,20,192.7446,0.16
 89,2025-02-03,HPE,LONG,19.62,18.64,21.63,60,60.0,0,,loss,2025-02-28,18,18.636,-5.0
 90,2025-02-03,PCG,LONG,14.89,14.15,16.75,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-03-04,20,15.8534,6.46
@@ -115,7 +115,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 114,2025-02-12,FIX,LONG,396.01,376.21,463.11,85,100.0,15,broke below 60d swing low (-15),loss,2025-02-21,6,376.2061,-5.0
 115,2025-02-12,FIS,LONG,67.45,64.08,74.23,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-02-14,2,64.0798,-5.0
 116,2025-02-12,TSLA,LONG,336.51,319.68,391.08,43,50.0,7,lower highs and lower lows (-7),loss,2025-02-25,8,319.6845,-5.0
-117,2025-02-13,CVS,SHORT,62.54,65.66,52.54,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-03-14,20,61.8866,1.04
+117,2025-02-13,CVS,SHORT,62.54,65.66,52.54,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-03-14,20,61.8865,1.04
 118,2025-02-13,IRM,LONG,89.0,84.55,98.02,41,71.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-02-24,6,84.5475,-5.0
 119,2025-02-13,LDOS,LONG,127.73,121.34,141.6,27,50.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-02-28,10,121.3426,-5.0
 120,2025-02-13,SMCI,SHORT,42.28,44.39,32.9,50,50.0,0,,loss,2025-02-14,1,44.394,-5.0
@@ -123,9 +123,9 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 122,2025-02-14,GDDY,LONG,182.19,173.08,208.01,95,100.0,0,,loss,2025-02-21,4,173.0805,-5.0
 123,2025-02-14,ZBRA,LONG,318.36,302.44,383.83,77,100.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-03-04,11,302.442,-5.0
 124,2025-02-18,DVA,LONG,155.05,147.3,171.98,95,100.0,0,,loss,2025-02-20,2,147.2975,-5.0
-125,2025-02-18,FIS,LONG,64.75,61.51,73.01,37,60.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-03-18,20,68.4967,5.79
+125,2025-02-18,FIS,LONG,64.75,61.51,73.01,37,60.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-03-18,20,68.4966,5.79
 126,2025-02-18,MRK,LONG,78.15,74.24,86.34,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-02-25,5,86.3423,10.48
-127,2025-02-18,MSI,LONG,416.92,396.07,458.75,77,100.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-03-13,17,396.0734,-5.0
+127,2025-02-18,MSI,LONG,416.92,396.07,458.75,77,100.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-03-13,17,396.0735,-5.0
 128,2025-02-18,SMCI,SHORT,55.8,58.59,34.99,27,50.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",loss,2025-02-19,1,59.04,-5.81
 129,2025-02-18,TWLO,LONG,125.58,119.3,138.31,50,50.0,0,,loss,2025-02-20,2,119.301,-5.0
 130,2025-02-19,DDOG,LONG,128.85,122.41,141.74,89,89.0,0,,loss,2025-02-21,2,122.4075,-5.0
@@ -147,17 +147,17 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 146,2025-02-21,PWR,LONG,268.91,255.47,299.57,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-02-25,2,255.4663,-5.0
 147,2025-02-21,RCL,LONG,226.42,215.1,249.94,67,67.0,0,,loss,2025-03-04,7,215.0999,-5.0
 148,2025-02-21,TWLO,LONG,114.31,108.59,138.99,50,50.0,0,,loss,2025-03-06,9,108.5945,-5.0
-149,2025-02-21,URI,LONG,647.95,615.55,729.52,35,50.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-02-25,2,615.5491,-5.0
+149,2025-02-21,URI,LONG,647.95,615.55,729.52,35,50.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-02-25,2,615.549,-5.0
 150,2025-02-21,UNH,LONG,443.52,421.35,502.33,39,62.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-03-21,20,493.5796,11.29
 151,2025-02-21,VST,LONG,148.73,141.3,163.66,68,75.0,7,lower highs and lower lows (-7),loss,2025-02-24,1,141.296,-5.0
-152,2025-02-24,ARES,LONG,157.11,149.26,175.04,95,100.0,0,,loss,2025-03-04,6,149.2575,-5.0
+152,2025-02-24,ARES,LONG,157.11,149.26,175.04,95,100.0,0,,loss,2025-03-04,6,149.2574,-5.0
 153,2025-02-24,AXON,LONG,499.73,474.74,638.22,60,75.0,15,broke below 60d swing low (-15),expired,2025-03-24,20,572.52,14.57
 154,2025-02-24,FIX,LONG,356.46,338.63,413.78,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-03-04,6,330.0716,-7.4
-155,2025-02-24,CEG,LONG,264.65,251.42,300.96,86,86.0,0,,loss,2025-02-25,1,251.416,-5.0
+155,2025-02-24,CEG,LONG,264.65,251.42,300.96,86,86.0,0,,loss,2025-02-25,1,251.4159,-5.0
 156,2025-02-24,DDOG,LONG,117.51,111.63,138.84,65,88.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-03-04,6,111.6345,-5.0
 157,2025-02-24,EME,LONG,390.01,370.51,437.05,58,88.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-03-06,8,370.5142,-5.0
 158,2025-02-24,GDDY,LONG,174.07,165.37,200.84,85,100.0,15,broke below 60d swing low (-15),expired,2025-03-24,20,183.5,5.42
-159,2025-02-24,MRVL,LONG,97.49,92.62,108.03,43,50.0,7,lower highs and lower lows (-7),loss,2025-02-25,1,92.6153,-5.0
+159,2025-02-24,MRVL,LONG,97.49,92.62,108.03,43,50.0,7,lower highs and lower lows (-7),loss,2025-02-25,1,92.6154,-5.0
 160,2025-02-24,SMCI,SHORT,51.61,54.19,39.7,35,50.0,15,broke above 60d swing high (-15),loss,2025-02-26,2,55.02,-6.61
 161,2025-02-24,VRT,LONG,90.78,86.24,110.82,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-02-25,1,86.24,-5.0
 162,2025-02-25,APO,LONG,141.23,134.17,156.57,78,100.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),loss,2025-03-04,5,134.1682,-5.0
@@ -258,7 +258,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 257,2025-03-06,CDW,LONG,162.08,153.97,178.79,26,56.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-03-31,17,153.974,-5.0
 258,2025-03-06,GLW,LONG,44.58,42.35,49.47,78,100.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),loss,2025-04-03,20,42.3479,-5.0
 259,2025-03-06,DASH,LONG,180.11,171.1,198.59,80,80.0,0,,loss,2025-03-07,1,171.1045,-5.0
-260,2025-03-06,GS,LONG,547.76,520.38,606.33,95,100.0,0,,loss,2025-03-10,2,520.3761,-5.0
+260,2025-03-06,GS,LONG,547.76,520.38,606.33,95,100.0,0,,loss,2025-03-10,2,520.3762,-5.0
 261,2025-03-06,IRM,LONG,77.36,73.49,88.85,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-04-03,20,78.3551,1.29
 262,2025-03-06,KEYS,LONG,154.52,146.79,171.01,71,86.0,15,broke below 60d swing low (-15),loss,2025-03-31,17,146.794,-5.0
 263,2025-03-06,LYV,LONG,131.11,124.55,146.62,95,100.0,0,,loss,2025-03-07,1,124.5545,-5.0
@@ -299,7 +299,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 298,2025-03-07,VRT,LONG,84.81,80.57,100.41,35,50.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-03-10,1,80.574,-5.0
 299,2025-03-07,VST,LONG,113.02,107.37,146.03,50,80.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-03-10,1,107.3714,-5.0
 300,2025-03-10,AMZN,LONG,194.54,184.81,215.96,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-03-31,15,184.813,-5.0
-301,2025-03-10,AXP,LONG,256.26,243.44,290.28,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-03,18,243.4444,-5.0
+301,2025-03-10,AXP,LONG,256.26,243.44,290.28,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-03,18,243.4445,-5.0
 302,2025-03-10,AWK,SHORT,142.8,149.94,127.56,32,62.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-04-07,20,136.149,4.65
 303,2025-03-10,APO,LONG,122.48,116.36,144.81,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-03-24,10,144.8051,18.23
 304,2025-03-10,ANET,LONG,77.56,73.68,97.56,41,71.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-03,18,73.22,-5.6
@@ -321,7 +321,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 320,2025-03-10,FFIV,LONG,266.5,253.17,294.75,75,75.0,0,,loss,2025-04-03,18,253.175,-5.0
 321,2025-03-10,FLEX,LONG,32.92,31.27,39.15,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-03,18,31.274,-5.0
 322,2025-03-10,FTNT,LONG,96.04,91.24,108.0,83,83.0,0,,loss,2025-04-03,18,91.238,-5.0
-323,2025-03-10,HUBB,LONG,330.35,313.84,365.26,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-03-31,15,313.8369,-5.0
+323,2025-03-10,HUBB,LONG,330.35,313.84,365.26,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-03-31,15,313.837,-5.0
 324,2025-03-10,HBAN,LONG,13.53,12.85,14.89,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-03,18,12.8519,-5.0
 325,2025-03-10,PODD,LONG,237.06,225.21,273.46,45,67.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),win,2025-03-24,10,273.458,15.35
 326,2025-03-10,IVZ,LONG,13.93,13.23,16.26,48,78.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-03,18,13.2302,-5.0
@@ -329,7 +329,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 328,2025-03-10,KEY,LONG,14.07,13.37,15.6,40,70.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-03-26,12,15.6035,10.86
 329,2025-03-10,LYV,LONG,122.79,116.65,144.22,85,100.0,15,broke below 60d swing low (-15),loss,2025-03-13,3,116.6505,-5.0
 330,2025-03-10,META,LONG,594.13,564.42,673.38,80,80.0,0,,loss,2025-03-31,15,560.3564,-5.68
-331,2025-03-10,MCO,LONG,443.78,421.59,490.76,92,100.0,8,"below 200-day avg, downtrend (-8)",loss,2025-04-04,19,421.5934,-5.0
+331,2025-03-10,MCO,LONG,443.78,421.59,490.76,92,100.0,8,"below 200-day avg, downtrend (-8)",loss,2025-04-04,19,421.5935,-5.0
 332,2025-03-10,MS,LONG,106.95,101.6,125.12,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,19,97.2272,-9.09
 333,2025-03-10,NFLX,LONG,86.67,82.33,98.86,50,50.0,0,,win,2025-03-25,11,98.8645,14.07
 334,2025-03-10,NRG,LONG,82.82,78.68,100.62,52,75.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",win,2025-03-24,10,100.6156,21.49
@@ -348,7 +348,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 347,2025-03-10,UAL,LONG,77.62,73.74,96.03,28,50.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),loss,2025-03-11,1,73.739,-5.0
 348,2025-03-10,URI,LONG,591.22,561.66,659.31,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,19,561.6631,-5.0
 349,2025-03-10,VMC,LONG,218.54,207.61,247.58,44,67.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-04-07,20,225.6354,3.25
-350,2025-03-10,WMT,LONG,86.26,81.95,96.44,85,100.0,15,broke below 60d swing low (-15),loss,2025-04-04,19,81.9517,-5.0
+350,2025-03-10,WMT,LONG,86.26,81.95,96.44,85,100.0,15,broke below 60d swing low (-15),loss,2025-04-04,19,81.9516,-5.0
 351,2025-03-10,WFC,LONG,64.24,61.03,73.76,64,86.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),loss,2025-04-04,19,60.361,-6.03
 352,2025-03-11,ACN,LONG,315.47,299.69,349.35,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-03-20,7,285.0155,-9.65
 353,2025-03-11,ABNB,LONG,125.44,119.17,142.9,57,80.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-03-13,2,119.168,-5.0
@@ -391,7 +391,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 390,2025-03-11,NOW,LONG,161.68,153.6,185.43,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-03-31,14,153.596,-5.0
 391,2025-03-11,SW,LONG,41.07,39.01,48.02,58,88.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,18,38.5206,-6.2
 392,2025-03-11,SMCI,LONG,40.84,38.8,44.98,42,50.0,8,"below 200-day avg, downtrend (-8)",win,2025-03-12,1,44.984,10.15
-393,2025-03-11,TPR,LONG,70.23,66.72,80.55,50,50.0,0,,loss,2025-03-13,2,66.715,-5.0
+393,2025-03-11,TPR,LONG,70.23,66.72,80.55,50,50.0,0,,loss,2025-03-13,2,66.7151,-5.0
 394,2025-03-11,TWLO,LONG,100.08,95.08,119.53,28,50.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),loss,2025-03-13,2,95.076,-5.0
 395,2025-03-11,USB,LONG,38.7,36.76,42.69,50,80.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-03,17,36.7647,-5.0
 396,2025-03-11,VRT,LONG,82.9,78.75,96.12,35,50.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-03-27,12,78.3954,-5.43
@@ -400,10 +400,10 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 399,2025-03-12,EXPE,LONG,160.32,152.3,189.88,58,80.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),loss,2025-04-03,16,152.3012,-5.0
 400,2025-03-12,TROW,LONG,83.99,79.79,93.27,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-03,16,79.7871,-5.0
 401,2025-03-12,UAL,LONG,72.46,68.84,92.98,28,50.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),loss,2025-03-13,1,68.837,-5.0
-402,2025-03-12,WSM,LONG,170.46,161.94,190.17,78,100.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),loss,2025-03-13,1,161.9397,-5.0
+402,2025-03-12,WSM,LONG,170.46,161.94,190.17,78,100.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),loss,2025-03-13,1,161.9398,-5.0
 403,2025-03-12,ZBRA,LONG,279.18,265.22,309.34,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-03,16,265.221,-5.0
 404,2025-03-13,ADBE,LONG,377.84,358.95,443.1,35,58.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-04-04,16,358.948,-5.0
-405,2025-03-13,A,LONG,115.73,109.95,127.43,32,62.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-03,15,109.9459,-5.0
+405,2025-03-13,A,LONG,115.73,109.95,127.43,32,62.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-03,15,109.946,-5.0
 406,2025-03-13,ADI,LONG,198.95,189.01,218.92,80,88.0,8,"below 200-day avg, downtrend (-8)",loss,2025-04-03,15,187.2587,-5.88
 407,2025-03-13,AAPL,LONG,208.24,197.83,235.35,39,62.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-04-04,16,192.5584,-7.53
 408,2025-03-13,CMI,LONG,303.52,288.34,345.11,77,100.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-04-03,15,288.3407,-5.0
@@ -424,7 +424,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 423,2025-03-14,ABNB,LONG,122.86,116.72,140.53,57,80.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-03-31,11,116.717,-5.0
 424,2025-03-14,BBY,LONG,64.6,61.37,75.24,33,56.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-04-03,14,60.6698,-6.08
 425,2025-03-14,COHR,LONG,64.3,61.09,74.01,42,57.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-03-24,6,74.0085,15.1
-426,2025-03-14,COST,LONG,870.49,826.96,970.85,85,100.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-04-11,20,927.7786,6.58
+426,2025-03-14,COST,LONG,870.49,826.96,970.85,85,100.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-04-11,20,927.7787,6.58
 427,2025-03-14,IBKR,LONG,41.65,39.57,49.41,85,100.0,15,broke below 60d swing low (-15),loss,2025-03-31,11,39.4686,-5.25
 428,2025-03-14,LYV,LONG,119.26,113.3,138.38,85,100.0,15,broke below 60d swing low (-15),loss,2025-04-07,16,113.297,-5.0
 429,2025-03-14,TPR,LONG,68.75,65.32,78.59,50,50.0,0,,loss,2025-04-03,14,65.3153,-5.0
@@ -437,7 +437,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 436,2025-03-20,IT,LONG,418.77,397.83,474.49,32,62.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,11,396.04,-5.43
 437,2025-03-20,LUV,SHORT,33.03,34.68,29.64,47,55.0,8,"above 200-day avg, uptrend (-8)",win,2025-04-03,10,29.6416,10.25
 438,2025-03-20,WSM,LONG,160.8,152.76,177.74,93,100.0,7,lower highs and lower lows (-7),loss,2025-03-31,7,151.5161,-5.78
-439,2025-03-21,ACN,LONG,293.84,279.15,323.24,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,10,279.1487,-5.0
+439,2025-03-21,ACN,LONG,293.84,279.15,323.24,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,10,279.1486,-5.0
 440,2025-03-21,NKE,LONG,64.26,61.05,71.83,30,53.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-03-28,5,61.0514,-5.0
 441,2025-03-25,FCX,SHORT,42.13,44.24,37.44,35,50.0,15,broke above 60d swing high (-15),win,2025-03-31,4,37.4418,11.13
 442,2025-03-27,DLTR,SHORT,76.95,80.8,67.58,50,50.0,0,,win,2025-04-03,5,67.581,12.18
@@ -446,7 +446,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 445,2025-03-31,NKE,LONG,60.05,57.04,67.72,23,53.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-03,3,53.3205,-11.2
 446,2025-04-01,AVGO,LONG,166.29,157.98,183.15,24,54.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-03,2,157.9767,-5.0
 447,2025-04-03,APTV,LONG,55.39,52.62,62.43,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,52.6205,-5.0
-448,2025-04-03,CAT,LONG,299.77,284.78,329.98,32,62.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,279.4135,-6.79
+448,2025-04-03,CAT,LONG,299.77,284.78,329.98,32,62.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,279.4134,-6.79
 449,2025-04-03,CEG,LONG,188.41,178.99,210.69,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,178.3372,-5.35
 450,2025-04-03,DXCM,LONG,61.8,58.71,70.84,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,58.71,-5.0
 451,2025-04-03,DG,SHORT,91.02,95.57,80.51,27,57.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-05-02,20,87.6183,3.74
@@ -458,7 +458,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 457,2025-04-03,GRMN,LONG,180.15,171.14,206.47,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,171.1441,-5.0
 458,2025-04-03,GEHC,LONG,71.75,68.17,81.4,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,63.1424,-12.0
 459,2025-04-03,GNRC,LONG,115.64,109.86,130.72,25,55.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,109.858,-5.0
-460,2025-04-03,HAS,LONG,51.96,49.36,57.7,47,62.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,49.3579,-5.0
+460,2025-04-03,HAS,LONG,51.96,49.36,57.7,47,62.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,49.358,-5.0
 461,2025-04-03,IR,LONG,73.39,69.72,81.21,41,71.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,69.7243,-5.0
 462,2025-04-03,KEY,LONG,13.11,12.45,14.66,34,64.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,12.4538,-5.0
 463,2025-04-03,KEYS,LONG,135.73,128.94,152.36,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,128.9435,-5.0
@@ -466,7 +466,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 465,2025-04-03,LRCX,LONG,64.53,61.3,74.57,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,61.302,-5.0
 466,2025-04-03,LYB,LONG,55.9,53.11,63.85,27,50.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-04-04,1,53.1078,-5.0
 467,2025-04-03,MPC,LONG,124.72,118.48,139.44,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,118.4849,-5.0
-468,2025-04-03,META,LONG,528.65,502.22,592.25,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,502.2215,-5.0
+468,2025-04-03,META,LONG,528.65,502.22,592.25,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,502.2216,-5.0
 469,2025-04-03,MU,LONG,74.14,70.43,92.97,40,70.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,70.4324,-5.0
 470,2025-04-03,MPWR,LONG,493.44,468.76,587.22,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,468.7646,-5.0
 471,2025-04-03,NXPI,LONG,166.68,158.34,195.5,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,158.3426,-5.0
@@ -479,7 +479,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 478,2025-04-03,UPS,LONG,89.39,84.92,101.75,77,100.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-04-07,2,84.8201,-5.11
 479,2025-04-03,VLO,LONG,109.67,104.19,124.7,40,70.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,104.1912,-5.0
 480,2025-04-03,WSM,LONG,135.34,128.57,163.12,43,73.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-04,1,128.2224,-5.26
-481,2025-04-04,MMM,LONG,122.92,116.77,143.46,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-05,20,136.3679,10.94
+481,2025-04-04,MMM,LONG,122.92,116.77,143.46,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-05,20,136.368,10.94
 482,2025-04-04,ABBV,LONG,177.05,168.2,196.86,80,80.0,0,,loss,2025-04-07,1,168.1959,-5.0
 483,2025-04-04,A,LONG,101.81,96.72,116.83,26,56.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-08,2,96.7229,-5.0
 484,2025-04-04,APD,LONG,253.34,240.68,279.71,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,240.6761,-5.0
@@ -510,14 +510,14 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 509,2025-04-04,CFG,LONG,32.36,30.74,38.13,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-05,20,36.9607,14.23
 510,2025-04-04,FIX,LONG,295.15,280.39,336.01,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,280.3898,-5.0
 511,2025-04-04,COP,LONG,81.73,77.64,94.61,30,53.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-04-07,1,77.6439,-5.0
-512,2025-04-04,CRH,LONG,79.33,75.37,91.61,41,71.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,75.3652,-5.0
-513,2025-04-04,CMI,LONG,269.28,255.81,310.46,59,89.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,255.8134,-5.0
+512,2025-04-04,CRH,LONG,79.33,75.37,91.61,41,71.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,75.3653,-5.0
+513,2025-04-04,CMI,LONG,269.28,255.81,310.46,59,89.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,255.8135,-5.0
 514,2025-04-04,DHR,LONG,179.53,170.55,203.72,32,62.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,170.554,-5.0
 515,2025-04-04,DDOG,LONG,87.93,83.53,102.23,40,70.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,83.28,-5.29
 516,2025-04-04,DASH,LONG,163.16,155.0,186.01,61,83.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),win,2025-04-09,3,186.0075,14.0
-517,2025-04-04,DOV,LONG,150.74,143.2,174.75,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,143.204,-5.0
+517,2025-04-04,DOV,LONG,150.74,143.2,174.75,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,143.2039,-5.0
 518,2025-04-04,ECHO,LONG,21.53,20.45,25.74,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,20.4535,-5.0
-519,2025-04-04,EME,LONG,340.78,323.74,380.95,28,58.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,323.7443,-5.0
+519,2025-04-04,EME,LONG,340.78,323.74,380.95,28,58.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,323.7444,-5.0
 520,2025-04-04,EMR,LONG,92.01,87.41,107.5,40,70.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-05,20,105.4409,14.6
 521,2025-04-04,EFX,LONG,206.25,195.93,235.55,34,57.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",win,2025-04-22,11,235.554,14.21
 522,2025-04-04,EXPE,LONG,139.94,132.94,164.57,50,80.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,132.9403,-5.0
@@ -542,11 +542,11 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 541,2025-04-04,KKR,LONG,91.67,87.08,112.71,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,87.084,-5.0
 542,2025-04-04,LLY,LONG,729.59,693.11,811.42,41,56.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,689.7831,-5.46
 543,2025-04-04,MAS,LONG,60.96,57.91,67.7,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-08,2,57.9094,-5.0
-544,2025-04-04,MET,LONG,65.77,62.48,76.64,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,62.4773,-5.0
+544,2025-04-04,MET,LONG,65.77,62.48,76.64,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,62.4774,-5.0
 545,2025-04-04,MCHP,LONG,34.5,32.77,48.12,40,70.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,32.773,-5.0
 546,2025-04-04,NTAP,LONG,74.26,70.55,87.64,50,80.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,70.5491,-5.0
 547,2025-04-04,NKE,LONG,54.15,51.45,64.47,23,53.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,51.4453,-5.0
-548,2025-04-04,NDSN,LONG,172.78,164.14,198.46,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-08,2,164.1441,-5.0
+548,2025-04-04,NDSN,LONG,172.78,164.14,198.46,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-08,2,164.144,-5.0
 549,2025-04-04,NTRS,LONG,82.69,78.55,94.02,48,78.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,78.5529,-5.0
 550,2025-04-04,NCLH,LONG,15.69,14.91,19.18,34,64.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,14.84,-5.42
 551,2025-04-04,NRG,LONG,81.64,77.55,93.16,45,60.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-09,3,93.1619,14.12
@@ -560,16 +560,16 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 559,2025-04-04,PNC,LONG,144.11,136.9,162.12,40,70.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-09,3,136.9023,-5.0
 560,2025-04-04,PPG,LONG,94.82,90.08,105.7,62,92.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-08,2,90.0793,-5.0
 561,2025-04-04,PFG,LONG,68.61,65.18,78.16,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,65.1772,-5.0
-562,2025-04-04,PRU,LONG,88.33,83.92,100.13,65,88.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-04-07,1,83.9173,-5.0
+562,2025-04-04,PRU,LONG,88.33,83.92,100.13,65,88.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-04-07,1,83.9172,-5.0
 563,2025-04-04,PTC,LONG,139.77,132.78,157.17,43,73.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-05-01,18,157.1655,12.45
-564,2025-04-04,RL,LONG,193.79,184.1,216.95,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,184.1001,-5.0
+564,2025-04-04,RL,LONG,193.79,184.1,216.95,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,184.1002,-5.0
 565,2025-04-04,RJF,LONG,121.17,115.11,137.18,26,56.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-05-02,19,137.1772,13.21
 566,2025-04-04,RF,LONG,17.36,16.5,19.91,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-17,9,19.9086,14.65
 567,2025-04-04,RVTY,LONG,94.4,89.68,107.68,67,90.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-04-09,3,89.6589,-5.02
 568,2025-04-04,ROK,LONG,221.51,210.43,253.15,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,210.4317,-5.0
 569,2025-04-04,ROIV,LONG,9.46,8.99,10.47,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,8.987,-5.0
 570,2025-04-04,RTX,LONG,114.21,108.5,127.71,92,100.0,8,"below 200-day avg, downtrend (-8)",expired,2025-05-05,20,125.0402,9.48
-571,2025-04-04,CRM,LONG,236.9,225.06,270.28,43,73.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-05-01,18,270.2802,14.09
+571,2025-04-04,CRM,LONG,236.9,225.06,270.28,43,73.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-05-01,18,270.2803,14.09
 572,2025-04-04,SLB,LONG,33.2,31.54,39.08,31,54.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-04-07,1,31.5394,-5.0
 573,2025-04-04,STX,LONG,65.7,62.41,83.85,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-09,3,62.4115,-5.0
 574,2025-04-04,LUV,LONG,25.02,23.77,31.02,34,57.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-04-07,1,23.7691,-5.0
@@ -578,7 +578,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 577,2025-04-04,TXN,LONG,144.56,137.34,169.64,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-08,2,137.3363,-5.0
 578,2025-04-04,TPL,LONG,355.54,337.77,434.44,48,78.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,335.6021,-5.61
 579,2025-04-04,TXT,LONG,60.62,57.59,72.56,54,77.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-05-05,20,70.3729,16.09
-580,2025-04-04,TMO,LONG,435.23,413.47,502.7,26,56.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,413.4678,-5.0
+580,2025-04-04,TMO,LONG,435.23,413.47,502.7,26,56.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-07,1,413.4679,-5.0
 581,2025-04-04,TFC,LONG,32.18,30.57,37.45,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-05,20,36.4023,13.11
 582,2025-04-04,USB,LONG,34.71,32.97,39.24,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-05-05,20,39.2447,13.08
 583,2025-04-04,UNP,LONG,205.34,195.07,226.35,56,86.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-05,20,208.4903,1.53
@@ -617,7 +617,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 616,2025-04-07,GNRC,LONG,110.65,105.12,128.44,25,55.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-08,1,105.1175,-5.0
 617,2025-04-07,GM,LONG,42.82,40.67,47.36,48,71.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-05-06,20,44.7133,4.43
 618,2025-04-07,GL,LONG,112.93,107.28,125.18,62,62.0,0,,expired,2025-05-06,20,118.8672,5.26
-619,2025-04-07,GS,LONG,449.19,426.73,524.4,26,56.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-23,11,524.3952,16.74
+619,2025-04-07,GS,LONG,449.19,426.73,524.4,26,56.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-23,11,524.3951,16.74
 620,2025-04-07,HAS,LONG,50.24,47.72,56.7,32,62.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-08,1,47.7244,-5.0
 621,2025-04-07,DOC,LONG,16.21,15.4,17.83,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-06,20,15.6147,-3.65
 622,2025-04-07,HLT,LONG,203.42,193.25,226.39,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-29,15,226.3872,11.29
@@ -634,7 +634,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 633,2025-04-07,MTB,LONG,149.72,142.24,165.59,43,73.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-05-02,18,165.5914,10.6
 634,2025-04-07,MPC,LONG,118.0,112.1,137.93,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-09,2,112.0995,-5.0
 635,2025-04-07,MU,LONG,68.19,64.78,90.64,40,70.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-08,1,64.7762,-5.0
-636,2025-04-07,MPWR,LONG,483.48,459.31,576.87,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-08,1,459.3081,-5.0
+636,2025-04-07,MPWR,LONG,483.48,459.31,576.87,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-08,1,459.308,-5.0
 637,2025-04-07,MCO,LONG,392.25,372.64,445.91,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-30,16,445.9074,13.68
 638,2025-04-07,MS,LONG,96.63,91.8,110.88,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-23,11,110.8791,14.74
 639,2025-04-07,NDAQ,LONG,66.28,62.96,73.02,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-23,11,73.025,10.18
@@ -642,9 +642,9 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 641,2025-04-07,NWS,LONG,27.14,25.79,29.97,41,71.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-09,2,29.9722,10.42
 642,2025-04-07,NXPI,LONG,158.35,150.43,190.4,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-08,1,150.4291,-5.0
 643,2025-04-07,OTIS,LONG,88.7,84.26,97.57,73,88.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-06,20,92.7749,4.6
-644,2025-04-07,PCAR,LONG,83.68,79.49,93.02,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-06,20,84.4735,0.95
+644,2025-04-07,PCAR,LONG,83.68,79.49,93.02,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-06,20,84.4736,0.95
 645,2025-04-07,PYPL,LONG,57.74,54.86,66.29,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-29,15,66.2872,14.79
-646,2025-04-07,PSX,LONG,91.54,86.96,115.49,26,56.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-08,1,86.9625,-5.0
+646,2025-04-07,PSX,LONG,91.54,86.96,115.49,26,56.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-08,1,86.9624,-5.0
 647,2025-04-07,HOOD,LONG,35.41,33.64,41.26,43,50.0,7,lower highs and lower lows (-7),loss,2025-04-08,1,33.6395,-5.0
 648,2025-04-07,SPGI,LONG,408.67,388.23,459.08,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-29,15,459.0843,12.34
 649,2025-04-07,SN,LONG,70.24,66.73,85.43,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-08,1,66.728,-5.0
@@ -688,13 +688,13 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 687,2025-04-08,CMI,LONG,259.09,246.14,304.6,59,89.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,288.9867,11.54
 688,2025-04-08,DHR,LONG,172.49,163.86,201.01,32,62.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-23,10,201.0051,16.53
 689,2025-04-08,DDOG,LONG,87.0,82.65,100.81,40,70.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-25,12,100.8145,15.88
-690,2025-04-08,DOV,LONG,148.38,140.96,172.01,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,168.3233,13.44
+690,2025-04-08,DOV,LONG,148.38,140.96,172.01,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,168.3234,13.44
 691,2025-04-08,DHI,LONG,112.69,107.06,124.34,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-23,10,124.3417,10.33
 692,2025-04-08,EBAY,LONG,58.19,55.28,64.07,41,71.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-14,4,64.0746,10.12
 693,2025-04-08,ECHO,LONG,20.92,19.87,25.26,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-09,1,19.874,-5.0
 694,2025-04-08,ECL,LONG,221.52,210.45,244.5,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-30,15,244.5023,10.37
 695,2025-04-08,ES,LONG,50.06,47.56,55.67,49,64.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-05-07,20,55.6708,11.2
-696,2025-04-08,EXPE,LONG,134.78,128.04,161.42,43,73.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-23,10,161.4179,19.77
+696,2025-04-08,EXPE,LONG,134.78,128.04,161.42,43,73.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-23,10,161.418,19.77
 697,2025-04-08,EXR,LONG,117.04,111.19,133.04,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-23,10,133.0441,13.67
 698,2025-04-08,FRT,LONG,78.32,74.4,88.61,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-23,10,88.6103,13.14
 699,2025-04-08,FISV,LONG,195.59,185.81,215.53,28,50.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),win,2025-04-23,10,215.5325,10.2
@@ -714,7 +714,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 713,2025-04-08,KKR,LONG,93.37,88.7,111.31,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-09,1,111.3143,19.22
 714,2025-04-08,LEN,LONG,99.38,94.41,111.28,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,104.5441,5.2
 715,2025-04-08,LII,LONG,501.07,476.01,555.02,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-15,5,555.0211,10.77
-716,2025-04-08,LLY,LONG,717.76,681.87,801.35,35,50.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-09,1,681.8745,-5.0
+716,2025-04-08,LLY,LONG,717.76,681.87,801.35,35,50.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-09,1,681.8744,-5.0
 717,2025-04-08,MA,LONG,474.83,451.09,524.79,56,86.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-23,10,524.7887,10.52
 718,2025-04-08,MKC,LONG,68.8,65.36,75.9,42,57.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,71.4194,3.81
 719,2025-04-08,MET,LONG,65.15,61.89,75.7,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,73.6088,12.99
@@ -727,8 +727,8 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 726,2025-04-08,OXY,LONG,34.84,33.1,44.82,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,37.6391,8.03
 727,2025-04-08,OKE,LONG,72.0,68.4,87.58,44,67.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-05-07,20,74.3347,3.24
 728,2025-04-08,PKG,LONG,169.52,161.05,187.45,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,173.4044,2.29
-729,2025-04-08,PFE,LONG,19.4,18.43,22.28,40,70.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,20.2476,4.35
-730,2025-04-08,PFG,LONG,65.43,62.16,77.04,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,72.9438,11.49
+729,2025-04-08,PFE,LONG,19.4,18.43,22.28,40,70.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,20.2477,4.35
+730,2025-04-08,PFG,LONG,65.43,62.16,77.04,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,72.9437,11.49
 731,2025-04-08,PRU,LONG,87.04,82.69,99.16,66,89.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-05-07,20,92.6349,6.42
 732,2025-04-08,PHM,LONG,90.69,86.16,100.91,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-23,10,100.9097,11.27
 733,2025-04-08,RL,LONG,178.81,169.87,213.79,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-23,10,213.7916,19.57
@@ -739,7 +739,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 738,2025-04-08,SYF,LONG,42.49,40.37,50.49,32,62.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-23,10,50.4861,18.81
 739,2025-04-08,TRGP,LONG,154.75,147.01,184.72,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,153.9972,-0.49
 740,2025-04-08,TPL,LONG,368.23,349.82,428.06,56,78.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),win,2025-04-17,7,428.0556,16.25
-741,2025-04-08,TMO,LONG,416.74,395.91,493.61,26,56.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,405.3534,-2.73
+741,2025-04-08,TMO,LONG,416.74,395.91,493.61,26,56.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,405.3533,-2.73
 742,2025-04-08,TSCO,LONG,46.21,43.9,50.91,58,88.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,49.0417,6.12
 743,2025-04-08,UPS,LONG,82.07,77.97,98.48,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,83.8915,2.22
 744,2025-04-08,VEEV,LONG,209.39,198.92,230.54,47,62.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-29,14,230.541,10.1
@@ -750,7 +750,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 749,2025-04-08,ZTS,LONG,139.8,132.81,155.51,32,62.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-07,20,151.5145,8.38
 750,2025-04-09,APTV,LONG,54.42,51.7,59.96,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-10,1,51.699,-5.0
 751,2025-04-09,DOW,LONG,27.05,25.7,30.91,41,71.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-10,1,25.6985,-5.0
-752,2025-04-09,DD,LONG,75.27,71.51,87.67,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-10,1,71.203,-5.41
+752,2025-04-09,DD,LONG,75.27,71.51,87.67,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-10,1,71.2031,-5.41
 753,2025-04-09,FCX,LONG,33.05,31.4,36.83,34,57.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-04-10,1,31.3996,-5.0
 754,2025-04-09,GNRC,LONG,114.65,108.92,126.14,25,55.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-10,1,108.9175,-5.0
 755,2025-04-09,LYB,LONG,53.0,50.35,60.69,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-10,1,50.3476,-5.0
@@ -767,7 +767,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 766,2025-04-10,ECHO,LONG,22.1,21.0,24.9,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-04-21,6,20.995,-5.0
 767,2025-04-10,ESS,LONG,248.13,235.72,275.15,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-05-02,15,275.1477,10.89
 768,2025-04-10,FDX,LONG,161.46,153.39,182.04,41,71.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-09,20,170.4003,5.54
-769,2025-04-10,GEHC,LONG,62.07,58.96,75.65,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-09,20,69.6665,12.25
+769,2025-04-10,GEHC,LONG,62.07,58.96,75.65,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-05-09,20,69.6664,12.25
 770,2025-04-10,HAS,LONG,48.19,45.78,55.41,32,62.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-24,9,55.4124,15.0
 771,2025-04-10,HPQ,LONG,21.09,20.03,24.77,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-05-09,20,24.7684,17.45
 772,2025-04-10,INCY,LONG,55.17,52.41,60.91,39,69.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-04-30,13,60.9115,10.41
@@ -842,7 +842,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 841,2025-05-05,BA,SHORT,186.46,195.78,166.77,59,67.0,8,"above 200-day avg, uptrend (-8)",loss,2025-05-12,5,198.16,-6.27
 842,2025-05-05,CAH,SHORT,149.62,157.1,133.83,39,62.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",expired,2025-06-03,20,153.0558,-2.3
 843,2025-05-05,MPWR,SHORT,620.8,651.84,544.58,67,67.0,0,,loss,2025-05-12,5,686.6828,-10.61
-844,2025-05-06,HWM,SHORT,155.17,162.93,132.41,30,60.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-05-19,9,162.925,-5.0
+844,2025-05-06,HWM,SHORT,155.17,162.93,132.41,30,60.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-05-19,9,162.9251,-5.0
 845,2025-05-07,CDW,SHORT,170.08,178.59,152.31,51,58.0,7,higher highs and higher lows (-7),loss,2025-05-12,3,180.2373,-5.97
 846,2025-05-07,OKTA,SHORT,118.03,123.93,104.96,50,65.0,15,"above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-05-12,3,123.9315,-5.0
 847,2025-05-07,ROK,SHORT,276.18,289.99,237.09,72,80.0,8,"above 200-day avg, uptrend (-8)",loss,2025-05-12,3,296.9391,-7.51
@@ -850,7 +850,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 849,2025-05-08,BEN,SHORT,19.32,20.28,17.36,85,100.0,15,"above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-05-12,2,20.2849,-5.0
 850,2025-05-08,GEN,SHORT,27.5,28.87,24.49,58,73.0,15,"above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-06-06,20,28.5242,-3.72
 851,2025-05-08,LVS,SHORT,38.42,40.34,33.98,67,67.0,0,,loss,2025-05-12,2,40.3379,-5.0
-852,2025-05-08,MPC,SHORT,145.46,152.73,130.28,57,57.0,0,,loss,2025-05-12,2,154.1771,-5.99
+852,2025-05-08,MPC,SHORT,145.46,152.73,130.28,57,57.0,0,,loss,2025-05-12,2,154.1772,-5.99
 853,2025-05-08,STX,SHORT,94.81,99.55,80.9,47,62.0,15,"above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-05-12,2,99.5635,-5.02
 854,2025-05-08,LUV,SHORT,30.05,31.55,26.2,47,55.0,8,"above 200-day avg, uptrend (-8)",loss,2025-05-12,2,31.5518,-5.0
 855,2025-05-08,VTRS,SHORT,8.51,8.93,7.53,62,62.0,0,,expired,2025-06-06,20,8.2665,2.81
@@ -886,7 +886,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 885,2025-05-12,TXT,SHORT,76.67,80.51,68.76,64,71.0,7,higher highs and higher lows (-7),expired,2025-06-10,20,77.7207,-1.37
 886,2025-05-12,UAL,SHORT,78.62,82.55,70.62,40,55.0,15,"above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-05-13,1,82.551,-5.0
 887,2025-05-12,URI,SHORT,701.71,736.8,620.97,55,62.0,7,higher highs and higher lows (-7),expired,2025-06-10,20,707.3193,-0.8
-888,2025-05-12,UNH,LONG,361.7,343.61,415.88,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-05-13,1,320.6238,-11.36
+888,2025-05-12,UNH,LONG,361.7,343.61,415.88,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-05-13,1,320.6237,-11.36
 889,2025-05-12,VLO,SHORT,125.22,131.48,110.68,64,64.0,0,,expired,2025-06-10,20,127.6766,-1.96
 890,2025-05-12,WYNN,SHORT,93.55,98.22,79.56,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-06-10,20,85.4181,8.69
 891,2025-05-12,ZBRA,SHORT,300.11,315.12,246.59,70,77.0,7,higher highs and higher lows (-7),expired,2025-06-10,20,299.56,0.18
@@ -905,8 +905,8 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 904,2025-05-13,OKTA,SHORT,124.05,130.25,109.08,35,65.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",win,2025-05-28,10,109.0815,12.07
 905,2025-05-13,ON,SHORT,45.77,48.06,38.91,81,88.0,7,higher highs and higher lows (-7),loss,2025-06-04,15,48.34,-5.62
 906,2025-05-13,PSX,SHORT,119.0,124.95,99.98,50,58.0,8,"above 200-day avg, uptrend (-8)",expired,2025-06-11,20,115.7302,2.75
-907,2025-05-13,ROK,SHORT,300.9,315.94,249.72,50,80.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-06-05,16,315.9438,-5.0
-908,2025-05-13,STX,SHORT,103.84,109.03,85.35,32,62.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-05-22,7,109.028,-5.0
+907,2025-05-13,ROK,SHORT,300.9,315.94,249.72,50,80.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-06-05,16,315.9439,-5.0
+908,2025-05-13,STX,SHORT,103.84,109.03,85.35,32,62.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-05-22,7,109.0281,-5.0
 909,2025-05-13,LUV,SHORT,30.26,31.78,26.98,52,60.0,8,"above 200-day avg, uptrend (-8)",loss,2025-05-19,4,31.7752,-5.0
 910,2025-05-13,TEL,SHORT,158.79,166.73,140.86,50,80.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-06-11,20,162.7825,-2.52
 911,2025-05-13,WDC,SHORT,48.75,51.18,41.32,54,69.0,15,"above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-05-20,5,51.1824,-5.0
@@ -930,7 +930,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 929,2025-05-30,ULTA,SHORT,471.46,495.03,409.46,37,67.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-06-30,20,467.82,0.77
 930,2025-06-02,CPRT,LONG,50.8,48.26,58.96,39,62.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-06-16,10,48.26,-5.0
 931,2025-06-02,TPL,LONG,366.33,348.01,430.78,80,88.0,8,"below 200-day avg, downtrend (-8)",loss,2025-06-23,14,348.0148,-5.0
-932,2025-06-03,AVGO,SHORT,253.45,266.13,226.18,23,53.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-06-25,15,266.1258,-5.0
+932,2025-06-03,AVGO,SHORT,253.45,266.13,226.18,23,53.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-06-25,15,266.1257,-5.0
 933,2025-06-03,DG,SHORT,109.23,114.69,93.48,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-07-02,20,112.0311,-2.57
 934,2025-06-03,FERG,SHORT,205.84,216.13,175.21,28,58.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-07-01,19,216.1317,-5.0
 935,2025-06-05,ON,SHORT,49.54,52.02,44.1,56,78.0,22,broke above 60d swing high (-15); higher highs and higher lows (-7),loss,2025-06-09,2,52.017,-5.0
@@ -942,7 +942,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 941,2025-06-10,ON,SHORT,53.8,56.49,45.65,56,78.0,22,broke above 60d swing high (-15); higher highs and higher lows (-7),loss,2025-07-03,16,56.49,-5.0
 942,2025-06-10,SJM,LONG,89.02,84.57,104.89,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-07-10,20,98.6827,10.86
 943,2025-06-12,APA,SHORT,18.92,19.87,16.9,49,56.0,7,higher highs and higher lows (-7),loss,2025-06-13,1,19.8689,-5.0
-944,2025-06-12,CASY,SHORT,504.19,529.4,451.47,27,50.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",expired,2025-07-14,20,520.3933,-3.21
+944,2025-06-12,CASY,SHORT,504.19,529.4,451.47,27,50.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",expired,2025-07-14,20,520.3932,-3.21
 945,2025-06-13,HAL,SHORT,22.44,23.57,19.88,60,67.0,7,higher highs and higher lows (-7),win,2025-06-24,6,19.8825,11.41
 946,2025-06-16,APA,SHORT,19.44,20.42,17.19,49,56.0,7,higher highs and higher lows (-7),win,2025-06-24,5,17.1946,11.57
 947,2025-06-16,ECHO,SHORT,25.11,26.37,19.06,45,53.0,8,"above 200-day avg, uptrend (-8)",loss,2025-06-27,8,26.3655,-5.0
@@ -952,14 +952,14 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 951,2025-06-23,NTRS,SHORT,116.97,122.82,105.08,28,58.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-06-30,5,122.8151,-5.0
 952,2025-06-24,AMD,SHORT,138.43,145.35,120.54,27,57.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-06-26,2,145.97,-5.45
 953,2025-06-24,WDC,SHORT,61.85,64.94,55.58,32,62.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-07-02,6,64.942,-5.0
-954,2025-06-25,PAYX,LONG,129.8,123.31,145.23,92,100.0,8,"below 200-day avg, downtrend (-8)",expired,2025-07-24,20,138.8102,6.94
+954,2025-06-25,PAYX,LONG,129.8,123.31,145.23,92,100.0,8,"below 200-day avg, downtrend (-8)",expired,2025-07-24,20,138.8103,6.94
 955,2025-06-27,AMD,SHORT,143.81,151.0,125.07,27,57.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-07-15,11,153.75,-6.91
 956,2025-06-27,NKE,SHORT,68.6,72.03,59.2,58,88.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-07-02,3,72.0255,-5.0
 957,2025-06-30,ECHO,SHORT,27.7,29.09,21.42,27,50.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",loss,2025-07-02,2,29.085,-5.0
 958,2025-07-01,LVS,SHORT,45.78,48.07,40.9,37,67.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-07-10,6,48.0687,-5.0
 959,2025-07-01,NTRS,SHORT,123.92,130.11,110.25,24,54.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-07-30,20,127.3748,-2.79
 960,2025-07-02,MRNA,SHORT,30.28,31.79,27.09,43,50.0,7,higher highs and higher lows (-7),loss,2025-07-08,3,31.794,-5.0
-961,2025-07-02,NUE,SHORT,136.7,143.53,123.02,53,83.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-07-23,14,143.534,-5.0
+961,2025-07-02,NUE,SHORT,136.7,143.53,123.02,53,83.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-07-23,14,143.5339,-5.0
 962,2025-07-02,STX,SHORT,150.38,157.9,131.94,23,53.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-07-31,20,155.3987,-3.34
 963,2025-07-03,CFG,SHORT,45.56,47.84,40.82,32,62.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-08-01,20,45.0932,1.03
 964,2025-07-03,ECHO,SHORT,31.36,32.93,23.36,27,50.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",loss,2025-07-09,3,32.93,-5.01
@@ -976,7 +976,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 975,2025-07-17,ABT,LONG,117.07,111.21,128.93,77,100.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",win,2025-08-08,16,128.9322,10.14
 976,2025-07-17,ELV,LONG,293.63,278.95,347.72,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-07-18,1,278.9526,-5.0
 977,2025-07-18,ALB,SHORT,75.41,79.18,65.62,78,100.0,22,broke above 60d swing high (-15); higher highs and higher lows (-7),loss,2025-07-21,1,79.1773,-5.0
-978,2025-07-21,EXE,LONG,95.12,90.36,106.25,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-08-15,19,90.3649,-5.0
+978,2025-07-21,EXE,LONG,95.12,90.36,106.25,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-08-15,19,90.365,-5.0
 979,2025-07-22,ALB,SHORT,81.44,85.52,67.87,70,100.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",win,2025-07-30,6,67.8677,16.67
 980,2025-07-22,DHI,SHORT,150.77,158.31,130.93,26,56.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-08-13,16,158.3113,-5.0
 981,2025-07-22,IQV,SHORT,187.38,196.75,162.3,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-07-24,2,197.1,-5.19
@@ -1022,7 +1022,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1021,2025-08-04,CHTR,LONG,261.75,248.66,353.22,43,73.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-09-02,20,264.42,1.02
 1022,2025-08-04,DOW,LONG,20.05,19.04,25.09,29,59.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-08-11,5,19.0441,-5.0
 1023,2025-08-04,IDXX,SHORT,682.78,716.92,546.95,27,50.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",expired,2025-09-02,20,639.45,6.35
-1024,2025-08-04,MPWR,SHORT,823.64,864.82,728.52,27,57.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-08-28,18,864.8237,-5.0
+1024,2025-08-04,MPWR,SHORT,823.64,864.82,728.52,27,57.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-08-28,18,864.8236,-5.0
 1025,2025-08-04,LUV,LONG,28.94,27.49,33.61,42,50.0,8,"below 200-day avg, downtrend (-8)",expired,2025-09-02,20,31.3701,8.4
 1026,2025-08-05,FIS,LONG,67.83,64.44,74.96,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-09-02,19,64.4373,-5.0
 1027,2025-08-05,VRSK,LONG,261.02,247.97,288.66,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-09-03,20,264.6857,1.41
@@ -1036,14 +1036,14 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1035,2025-08-07,LLY,LONG,634.68,602.94,762.5,28,58.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-09-05,20,721.7764,13.72
 1036,2025-08-08,CRH,SHORT,107.64,113.02,95.81,23,53.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-09-08,20,110.3577,-2.53
 1037,2025-08-08,TPL,LONG,284.48,270.26,317.35,34,64.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-09-02,16,317.346,11.55
-1038,2025-08-11,CRM,LONG,229.68,218.19,253.79,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-08-29,14,253.793,10.5
+1038,2025-08-11,CRM,LONG,229.68,218.19,253.79,37,67.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-08-29,14,253.7931,10.5
 1039,2025-08-11,SKYD,LONG,9.91,9.41,12.25,57,80.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",win,2025-08-13,2,12.2471,23.59
 1040,2025-08-12,DOW,LONG,20.16,19.15,22.96,44,59.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-08-22,8,22.9577,13.89
 1041,2025-08-12,IBM,LONG,227.25,215.89,251.47,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-09-09,19,251.4736,10.66
 1042,2025-08-13,EBAY,SHORT,98.9,103.85,85.2,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-09-11,20,91.033,7.96
 1043,2025-08-13,HUM,SHORT,276.83,290.67,242.01,39,62.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",loss,2025-08-21,6,290.6663,-5.0
 1044,2025-08-13,LEN,SHORT,127.48,133.85,113.97,32,62.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-09-04,15,133.8516,-5.0
-1045,2025-08-13,VTRS,SHORT,9.88,10.37,8.81,44,67.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",loss,2025-08-22,7,10.3739,-5.0
+1045,2025-08-13,VTRS,SHORT,9.88,10.37,8.81,44,67.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",loss,2025-08-22,7,10.374,-5.0
 1046,2025-08-14,DDOG,LONG,124.52,118.29,139.42,35,50.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-08-28,10,139.421,11.97
 1047,2025-08-14,INTC,SHORT,23.86,25.05,21.27,56,64.0,8,"above 200-day avg, uptrend (-8)",loss,2025-08-15,1,25.053,-5.0
 1048,2025-08-14,SKYD,SHORT,14.08,14.78,12.32,33,56.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",loss,2025-08-21,5,14.7846,-5.0
@@ -1096,7 +1096,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1095,2025-10-02,LRCX,SHORT,146.08,153.39,122.69,24,54.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-10-27,17,155.1745,-6.22
 1096,2025-10-02,MRNA,SHORT,28.37,29.79,25.33,75,75.0,0,,win,2025-10-28,18,25.326,10.73
 1097,2025-10-03,INTC,SHORT,36.83,38.67,29.72,28,58.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-10-06,1,38.6715,-5.0
-1098,2025-10-06,T,LONG,24.43,23.21,26.95,92,100.0,8,"below 200-day avg, downtrend (-8)",loss,2025-11-03,20,23.2074,-5.0
+1098,2025-10-06,T,LONG,24.43,23.21,26.95,85,100.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-11-03,20,23.2074,-5.0
 1099,2025-10-06,HUM,SHORT,290.8,305.34,261.53,49,57.0,8,"above 200-day avg, uptrend (-8)",win,2025-10-14,6,261.5268,10.07
 1100,2025-10-06,NEE,SHORT,79.23,83.2,71.28,34,64.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-10-15,7,83.1957,-5.0
 1101,2025-10-07,CNC,SHORT,38.42,40.34,34.33,47,69.0,22,broke above 60d swing high (-15); higher highs and higher lows (-7),win,2025-10-21,10,34.3285,10.65
@@ -1127,10 +1127,10 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1126,2025-10-27,NEM,LONG,77.7,73.81,86.93,50,50.0,0,,win,2025-11-10,10,86.9277,11.88
 1127,2025-10-27,QCOM,SHORT,182.84,191.98,162.58,33,56.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",win,2025-11-17,15,162.5822,11.08
 1128,2025-10-28,BRO,LONG,81.38,77.31,90.34,48,71.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-11-03,4,77.3145,-5.0
-1129,2025-10-28,EG,LONG,298.15,283.24,341.67,57,80.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-11-25,20,307.0782,2.99
+1129,2025-10-28,EG,LONG,298.15,283.24,341.67,57,80.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-11-25,20,307.0781,2.99
 1130,2025-10-28,REGN,SHORT,650.48,683.0,579.2,60,83.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",loss,2025-11-12,11,683.0021,-5.0
-1131,2025-10-28,UPS,SHORT,89.1,93.56,79.94,95,100.0,0,,expired,2025-11-25,20,88.9381,0.18
-1132,2025-10-28,URI,LONG,867.06,823.71,960.54,50,50.0,0,,loss,2025-11-14,13,823.7072,-5.0
+1131,2025-10-28,UPS,SHORT,89.1,93.56,79.94,93,100.0,7,higher highs and higher lows (-7),expired,2025-11-25,20,88.9381,0.18
+1132,2025-10-28,URI,LONG,867.06,823.71,960.54,50,50.0,0,,loss,2025-11-14,13,823.7073,-5.0
 1133,2025-10-29,AJG,LONG,258.35,245.43,286.95,57,80.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-10-31,2,239.3497,-7.35
 1134,2025-10-29,FFIV,LONG,258.76,245.82,312.5,52,75.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2025-11-04,4,245.822,-5.0
 1135,2025-10-29,GRMN,LONG,215.22,204.46,245.33,86,86.0,0,,loss,2025-11-04,4,204.4628,-5.0
@@ -1161,7 +1161,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1160,2025-11-03,IDXX,SHORT,722.94,759.09,638.42,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-11-24,15,759.087,-5.0
 1161,2025-11-03,INCY,SHORT,101.57,106.65,88.97,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-11-10,5,107.38,-5.72
 1162,2025-11-03,KMB,LONG,96.15,91.35,111.9,55,85.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-12-02,20,100.5529,4.58
-1163,2025-11-03,MSI,LONG,386.07,366.77,436.19,53,83.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-11-18,11,366.7704,-5.0
+1163,2025-11-03,MSI,LONG,386.07,366.77,436.19,53,83.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-11-18,11,366.7703,-5.0
 1164,2025-11-04,BRO,LONG,78.03,74.13,86.7,48,71.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-12-03,20,78.8514,1.05
 1165,2025-11-04,DD,SHORT,110.9,116.44,98.64,52,75.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",loss,2025-11-05,1,116.4418,-5.0
 1166,2025-11-04,EBAY,LONG,80.42,76.4,90.12,60,75.0,15,broke below 60d swing low (-15),expired,2025-12-03,20,81.0192,0.75
@@ -1202,7 +1202,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1201,2025-11-17,HOOD,LONG,115.97,110.17,134.98,43,50.0,7,lower highs and lower lows (-7),loss,2025-11-20,3,110.1715,-5.0
 1202,2025-11-17,SW,LONG,32.6,30.97,36.47,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-12-11,17,36.4715,11.88
 1203,2025-11-18,AXON,LONG,533.77,507.08,653.12,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-12-17,20,550.0,3.04
-1204,2025-11-18,HD,LONG,325.07,308.82,361.57,34,64.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-12-17,20,346.8862,6.71
+1204,2025-11-18,HD,LONG,325.07,308.82,361.57,34,64.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2025-12-17,20,346.8861,6.71
 1205,2025-11-18,PLTR,LONG,167.33,158.96,185.27,60,60.0,0,,loss,2025-11-20,2,158.9635,-5.0
 1206,2025-11-18,REGN,SHORT,720.9,756.95,645.28,53,83.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-11-21,3,756.9502,-5.0
 1207,2025-11-19,APTV,LONG,72.36,68.74,81.84,28,50.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),expired,2025-12-18,20,77.59,7.23
@@ -1213,7 +1213,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1212,2025-11-20,ETN,LONG,324.47,308.25,363.59,32,55.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-12-19,20,314.1987,-3.17
 1213,2025-11-20,IBKR,LONG,61.18,58.13,68.15,53,60.0,7,lower highs and lower lows (-7),expired,2025-12-19,20,63.9465,4.51
 1214,2025-11-20,J,LONG,127.51,121.13,151.51,33,56.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2025-12-19,20,132.6619,4.04
-1215,2025-11-20,LRCX,LONG,138.73,131.79,154.77,75,75.0,0,,win,2025-11-26,4,154.7665,11.56
+1215,2025-11-20,LRCX,LONG,138.73,131.79,154.77,75,75.0,0,,win,2025-11-26,4,154.7666,11.56
 1216,2025-11-20,MU,LONG,201.14,191.08,230.88,64,64.0,0,,win,2025-11-26,4,230.8753,14.78
 1217,2025-11-20,NXPI,LONG,180.27,171.26,199.36,32,62.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-12-02,7,199.3634,10.59
 1218,2025-11-20,TEL,LONG,211.4,200.83,236.18,60,60.0,0,,win,2025-12-10,13,236.178,11.72
@@ -1224,10 +1224,10 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1223,2025-11-21,SOLV,SHORT,82.9,87.05,72.82,37,60.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",loss,2025-12-02,6,87.3,-5.31
 1224,2025-11-21,VEEV,LONG,244.06,231.86,286.63,53,83.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2025-12-09,11,231.857,-5.0
 1225,2025-11-24,DASH,LONG,188.08,178.68,217.53,50,80.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2025-12-02,5,217.5273,15.66
-1226,2025-11-24,MRK,SHORT,96.92,101.76,86.93,70,100.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-11-25,1,101.7644,-5.0
+1226,2025-11-24,MRK,SHORT,96.92,101.76,86.93,70,100.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2025-11-25,1,101.7643,-5.0
 1227,2025-11-24,REGN,SHORT,757.74,795.63,676.89,70,100.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-12-23,20,781.3475,-3.12
 1228,2025-11-25,BIIB,SHORT,181.96,191.06,161.57,60,83.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",expired,2025-12-24,20,176.33,3.09
-1229,2025-11-25,LLY,SHORT,1103.26,1158.43,969.2,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-12-24,20,1070.5028,2.97
+1229,2025-11-25,LLY,SHORT,1103.26,1158.43,969.2,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-12-24,20,1070.5027,2.97
 1230,2025-11-25,RVTY,SHORT,105.31,110.58,93.72,62,92.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2025-12-24,20,96.5421,8.33
 1231,2025-11-26,MRK,SHORT,101.0,106.05,88.7,77,100.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",expired,2025-12-26,20,103.9582,-2.93
 1232,2025-12-03,DECK,SHORT,94.97,99.72,84.65,50,50.0,0,,loss,2025-12-05,2,99.7185,-5.0
@@ -1348,7 +1348,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1347,2026-02-03,VEEV,LONG,190.8,181.26,221.58,37,60.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2026-02-06,3,181.26,-5.0
 1348,2026-02-03,VRSK,LONG,190.52,180.99,216.24,27,50.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2026-02-05,2,180.9931,-5.0
 1349,2026-02-03,WST,LONG,230.48,218.96,254.75,37,60.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",win,2026-02-12,7,254.7546,10.53
-1350,2026-02-04,AMCR,SHORT,45.79,48.08,41.21,70,100.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2026-03-05,20,41.7399,8.85
+1350,2026-02-04,AMCR,SHORT,45.79,48.08,41.21,50,80.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2026-03-05,20,41.7399,8.85
 1351,2026-02-04,APH,LONG,64.55,61.32,73.45,83,83.0,0,,win,2026-02-12,6,73.4544,13.79
 1352,2026-02-04,AXON,LONG,430.65,409.12,579.64,27,50.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2026-02-05,1,409.1175,-5.0
 1353,2026-02-04,BALL,SHORT,63.98,67.18,56.03,30,60.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2026-02-11,5,67.1809,-5.0
@@ -1390,7 +1390,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1389,2026-02-05,QCOM,LONG,133.46,126.79,154.35,41,71.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2026-03-06,20,133.7164,0.19
 1390,2026-02-05,RVTY,LONG,99.34,94.37,109.36,73,73.0,0,,loss,2026-02-12,5,94.3689,-5.0
 1391,2026-02-06,ALGN,SHORT,187.6,196.98,168.61,37,67.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2026-02-10,2,196.98,-5.0
-1392,2026-02-06,AMGN,SHORT,374.45,393.17,334.26,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2026-03-09,20,369.8348,1.23
+1392,2026-02-06,AMGN,SHORT,374.45,393.17,334.26,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2026-03-09,20,369.8347,1.23
 1393,2026-02-06,AXON,LONG,414.2,393.49,558.63,27,50.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",win,2026-03-02,15,558.6335,34.87
 1394,2026-02-06,BIIB,SHORT,201.18,211.24,177.16,44,67.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",expired,2026-03-09,20,188.24,6.43
 1395,2026-02-06,XYZ,LONG,55.97,53.17,63.17,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-02-12,4,53.06,-5.2
@@ -1403,7 +1403,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1402,2026-02-06,CRM,LONG,189.51,180.04,220.79,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-02-12,4,180.0378,-5.0
 1403,2026-02-06,TT,SHORT,450.48,473.0,401.17,60,90.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2026-02-12,4,473.0011,-5.0
 1404,2026-02-06,VRSN,LONG,221.51,210.44,244.09,27,50.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2026-02-11,3,210.4358,-5.0
-1405,2026-02-06,VRSK,LONG,177.27,168.4,210.77,27,50.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2026-02-10,2,168.4029,-5.0
+1405,2026-02-06,VRSK,LONG,177.27,168.4,210.77,27,50.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2026-02-10,2,168.4028,-5.0
 1406,2026-02-06,WDAY,LONG,162.92,154.77,183.86,28,58.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-02-09,1,149.71,-8.11
 1407,2026-02-09,AJG,LONG,215.31,204.54,246.26,44,67.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2026-02-11,2,204.5441,-5.0
 1408,2026-02-09,ADP,LONG,220.32,209.3,242.77,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-02-12,3,209.3048,-5.0
@@ -1423,7 +1423,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1422,2026-02-10,CHTR,SHORT,248.19,260.6,204.47,58,73.0,15,broke above 60d swing high (-15),expired,2026-03-11,20,224.36,9.6
 1423,2026-02-10,IP,SHORT,45.92,48.21,41.21,33,56.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",win,2026-02-23,8,41.2138,10.25
 1424,2026-02-10,MSCI,LONG,508.36,482.94,577.73,77,100.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2026-03-11,20,541.4399,6.51
-1425,2026-02-10,TPL,SHORT,399.01,418.96,344.45,30,60.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2026-02-13,3,418.9594,-5.0
+1425,2026-02-10,TPL,SHORT,399.01,418.96,344.45,30,60.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2026-02-13,3,418.9595,-5.0
 1426,2026-02-10,WDAY,LONG,153.23,145.57,178.5,28,58.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-02-11,1,145.5685,-5.0
 1427,2026-02-11,ALGN,SHORT,197.51,207.39,172.18,37,67.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",win,2026-03-06,16,172.179,12.83
 1428,2026-02-11,CBRE,LONG,149.49,142.02,167.94,72,80.0,8,"below 200-day avg, downtrend (-8)",loss,2026-02-12,1,142.0155,-5.0
@@ -1444,7 +1444,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1443,2026-02-12,CRL,LONG,158.74,150.8,204.68,35,50.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-02-18,3,146.82,-7.51
 1444,2026-02-12,DASH,LONG,161.14,153.08,197.93,41,71.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2026-03-13,20,161.36,0.14
 1445,2026-02-12,EQIX,SHORT,938.78,985.72,806.41,37,67.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2026-03-13,20,955.7474,-1.81
-1446,2026-02-12,EXPD,LONG,139.27,132.31,159.25,50,50.0,0,,expired,2026-03-13,20,141.2423,1.42
+1446,2026-02-12,EXPD,LONG,139.27,132.31,159.25,50,50.0,0,,expired,2026-03-13,20,141.2424,1.42
 1447,2026-02-12,FOXA,LONG,55.91,53.11,68.35,45,75.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-02-25,8,53.1122,-5.0
 1448,2026-02-12,HWM,SHORT,244.39,256.61,218.22,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2026-02-20,5,256.6132,-5.0
 1449,2026-02-12,IBM,LONG,254.03,241.33,286.73,63,86.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2026-02-23,6,241.3309,-5.0
@@ -1466,7 +1466,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1465,2026-02-13,ILMN,LONG,116.81,110.97,137.16,45,60.0,15,broke below 60d swing low (-15),expired,2026-03-16,20,119.28,2.11
 1466,2026-02-13,IRM,SHORT,106.32,111.64,91.86,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",expired,2026-03-16,20,104.934,1.31
 1467,2026-02-13,JKHY,LONG,154.28,146.57,173.74,50,80.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2026-03-16,20,165.374,7.19
-1468,2026-02-13,MSI,SHORT,456.88,479.72,408.19,37,67.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2026-03-02,10,480.3057,-5.13
+1468,2026-02-13,MSI,SHORT,456.88,479.72,408.19,37,67.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2026-03-02,10,480.3056,-5.13
 1469,2026-02-13,NRG,SHORT,170.37,178.89,151.47,42,50.0,8,"above 200-day avg, uptrend (-8)",loss,2026-02-23,5,178.8879,-5.0
 1470,2026-02-13,RVTY,LONG,95.85,91.06,107.13,70,70.0,0,,loss,2026-03-03,11,91.0595,-5.0
 1471,2026-02-13,TMUS,SHORT,214.51,225.24,190.8,56,71.0,15,broke above 60d swing high (-15),expired,2026-03-16,20,210.949,1.66
@@ -1491,9 +1491,9 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1490,2026-02-20,GRMN,SHORT,244.98,257.22,207.93,27,50.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",expired,2026-03-20,20,229.5723,6.29
 1491,2026-02-20,OKTA,LONG,74.29,70.58,85.78,20,50.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-02-23,1,70.5755,-5.0
 1492,2026-02-20,OMC,SHORT,79.98,83.98,70.7,63,86.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",expired,2026-03-20,20,72.8239,8.95
-1493,2026-02-20,TPL,SHORT,496.63,521.46,382.89,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2026-02-23,1,521.4618,-5.0
+1493,2026-02-20,TPL,SHORT,496.63,521.46,382.89,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2026-02-23,1,521.4617,-5.0
 1494,2026-02-23,COF,LONG,187.75,178.36,211.64,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-03-09,10,178.3616,-5.0
-1495,2026-02-23,HWM,SHORT,256.62,269.45,227.81,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",win,2026-03-20,19,227.8101,11.23
+1495,2026-02-23,HWM,SHORT,256.62,269.45,227.81,20,50.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",win,2026-03-20,19,227.8102,11.23
 1496,2026-02-23,MRNA,SHORT,50.29,52.8,44.31,42,50.0,8,"above 200-day avg, uptrend (-8)",loss,2026-02-25,2,52.8045,-5.0
 1497,2026-02-23,RKT,LONG,17.09,16.24,19.2,45,60.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-03-03,6,16.07,-5.97
 1498,2026-02-23,WDAY,LONG,129.21,122.75,158.94,24,54.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-02-25,2,119.56,-7.47
@@ -1654,7 +1654,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1653,2026-04-09,SBAC,SHORT,214.24,224.95,181.22,57,80.0,23,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8)",expired,2026-05-07,20,214.398,-0.07
 1654,2026-04-09,VEEV,LONG,157.08,149.23,177.39,27,57.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-04-10,1,149.226,-5.0
 1655,2026-04-10,AMZN,SHORT,238.38,250.3,212.2,73,88.0,15,"above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2026-04-14,2,250.299,-5.0
-1656,2026-04-10,INTU,LONG,347.77,330.38,420.66,43,58.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2026-05-08,20,392.7303,12.93
+1656,2026-04-10,INTU,LONG,347.77,330.38,420.66,43,58.0,15,"below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2026-05-08,20,392.7304,12.93
 1657,2026-04-10,PSX,LONG,156.46,148.64,172.88,83,83.0,0,,win,2026-04-29,13,172.8792,10.49
 1658,2026-04-10,CRM,LONG,163.79,155.6,184.34,23,53.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2026-04-17,5,184.3352,12.55
 1659,2026-04-13,AKAM,LONG,94.94,90.19,110.98,80,80.0,0,,loss,2026-04-14,1,90.193,-5.0
@@ -1688,7 +1688,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1687,2026-04-23,NXPI,SHORT,238.32,250.23,204.52,54,62.0,8,"above 200-day avg, uptrend (-8)",loss,2026-04-29,4,278.0924,-16.69
 1688,2026-04-24,CNC,SHORT,41.82,43.91,36.91,42,50.0,8,"above 200-day avg, uptrend (-8)",loss,2026-04-27,1,43.911,-5.0
 1689,2026-04-24,CHTR,LONG,180.13,171.12,224.26,31,54.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",loss,2026-04-28,2,171.1235,-5.0
-1690,2026-04-24,HCA,LONG,430.1,408.59,478.55,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-05-19,17,408.595,-5.0
+1690,2026-04-24,HCA,LONG,430.1,408.59,478.55,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",loss,2026-05-19,17,408.5949,-5.0
 1691,2026-04-24,QCOM,SHORT,146.68,154.02,129.58,60,60.0,0,,loss,2026-04-27,1,154.0365,-5.01
 1692,2026-04-24,RTX,LONG,172.31,163.69,191.71,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",expired,2026-05-22,20,175.7581,2.0
 1693,2026-04-24,SWKS,SHORT,63.1,66.26,56.73,35,50.0,15,broke above 60d swing high (-15),loss,2026-04-30,4,66.2568,-5.0
@@ -1858,7 +1858,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1857,2026-06-23,ADSK,LONG,188.78,179.34,218.16,30,60.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2026-07-16,16,218.164,15.57
 1858,2026-06-23,FOXA,LONG,48.58,46.15,61.54,27,50.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2026-07-22,20,56.2017,15.7
 1859,2026-06-23,FOX,LONG,44.33,42.11,55.3,37,60.0,23,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8)",expired,2026-07-22,20,50.3813,13.65
-1860,2026-06-23,MPWR,LONG,1419.49,1348.52,1561.76,60,60.0,0,,loss,2026-06-26,3,1348.5194,-5.0
+1860,2026-06-23,MPWR,LONG,1419.49,1348.52,1561.76,60,60.0,0,,loss,2026-06-26,3,1348.5195,-5.0
 1861,2026-06-24,BKR,LONG,55.91,53.11,61.83,38,60.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),loss,2026-07-02,6,53.1114,-5.0
 1862,2026-06-24,QCOM,LONG,195.26,185.49,218.95,58,58.0,0,,loss,2026-06-26,2,185.4943,-5.0
 1863,2026-06-25,CME,LONG,223.04,211.89,252.23,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2026-07-22,18,252.2264,13.09
@@ -1876,7 +1876,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1875,2026-06-26,OXY,LONG,49.51,47.03,54.49,40,62.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),win,2026-07-13,10,54.4866,10.06
 1876,2026-06-26,ON,LONG,90.65,86.12,119.32,62,62.0,0,,loss,2026-07-17,14,84.42,-6.87
 1877,2026-06-29,BG,LONG,107.63,102.25,119.01,85,100.0,15,broke below 60d swing low (-15),win,2026-07-20,14,119.0139,10.58
-1878,2026-06-29,MPWR,LONG,1308.84,1243.39,1512.75,53,60.0,7,lower highs and lower lows (-7),loss,2026-07-07,5,1243.3948,-5.0
+1878,2026-06-29,MPWR,LONG,1308.84,1243.39,1512.75,53,60.0,7,lower highs and lower lows (-7),loss,2026-07-07,5,1243.395,-5.0
 1879,2026-06-29,QCOM,LONG,186.66,177.33,211.92,58,58.0,0,,loss,2026-07-02,3,177.3288,-5.0
 1880,2026-06-30,AMT,LONG,161.82,153.73,179.29,56,64.0,8,"below 200-day avg, downtrend (-8)",expired,2026-07-29,20,177.3426,9.59
 1881,2026-06-30,CBOE,LONG,241.41,229.33,267.49,70,100.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2026-07-08,5,267.4854,10.8
@@ -1916,7 +1916,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 1915,2026-07-08,CCL,LONG,25.38,24.11,28.32,42,50.0,8,"below 200-day avg, downtrend (-8)",win,2026-08-03,18,28.3162,11.58
 1916,2026-07-08,FLEX,LONG,133.37,126.7,147.86,50,50.0,0,,loss,2026-07-15,5,126.7015,-5.0
 1917,2026-07-08,LITE,LONG,707.1,671.74,832.91,28,50.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),win,2026-07-14,4,832.914,17.79
-1918,2026-07-08,MRVL,LONG,231.6,220.02,274.06,62,62.0,0,,loss,2026-07-13,3,220.0222,-5.0
+1918,2026-07-08,MRVL,LONG,231.6,220.02,274.06,62,62.0,0,,loss,2026-07-13,3,220.0221,-5.0
 1919,2026-07-08,SNDK,LONG,215.9,205.1,244.77,60,60.0,0,,loss,2026-07-15,5,205.1026,-5.0
 1920,2026-07-08,TER,LONG,351.21,333.65,410.6,50,50.0,0,,loss,2026-07-15,5,333.6513,-5.0
 1921,2026-07-09,INTC,LONG,112.54,106.91,124.44,57,57.0,0,,loss,2026-07-13,2,105.98,-5.83
@@ -2015,7 +2015,7 @@ id,date_flagged,ticker,direction,entry,stop,target,probability,hist_win_rate,pen
 2014,2026-07-29,ETN,LONG,359.89,341.89,399.65,58,88.0,30,"broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)",win,2026-07-31,2,399.6534,11.05
 2015,2026-07-29,FIS,SHORT,45.39,47.66,40.72,93,100.0,7,higher highs and higher lows (-7),win,2026-08-04,4,40.717,10.29
 2016,2026-07-29,GEHC,SHORT,71.86,75.45,63.89,60,82.0,22,broke above 60d swing high (-15); higher highs and higher lows (-7),loss,2026-08-20,16,75.4527,-5.0
-2017,2026-07-29,GPN,SHORT,87.78,92.17,78.63,70,100.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2026-08-13,11,92.1718,-5.0
+2017,2026-07-29,GPN,SHORT,87.78,92.17,78.63,70,100.0,30,"broke above 60d swing high (-15); above 200-day avg, uptrend (-8); higher highs and higher lows (-7)",loss,2026-08-13,11,92.1719,-5.0
 2018,2026-07-29,INTC,LONG,81.88,77.79,103.8,60,67.0,7,lower highs and lower lows (-7),win,2026-08-13,11,103.8,26.77
 2019,2026-07-29,JBL,LONG,286.99,272.64,320.8,78,100.0,22,broke below 60d swing low (-15); lower highs and lower lows (-7),win,2026-07-31,2,320.7957,11.78
 2020,2026-07-29,MU,LONG,738.88,701.94,927.03,53,60.0,7,lower highs and lower lows (-7),win,2026-07-31,2,927.0342,25.46
