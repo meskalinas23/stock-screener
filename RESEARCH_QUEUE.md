@@ -2,8 +2,11 @@
 
 Only ChatGPT (research director) assigns experiments here. Codex reads this file from main and handles exactly one task at a time. After reporting a result PR it waits for a new task ID.
 
-## Active assignment — R-002
-Status: READY
+## Queue status: PAUSED — pilot review required
+No active assignment. Do not start a new task or duplicate the two already-running jobs. Wait for explicit user approval.
+
+## Archived assignment — R-002
+Status: BLOCKED / reviewed; four-year numeric evidence pending
 Type: single-factor historical coverage expansion — approximately 4 years (1,008 sessions), doubling the prior 504-session window, as requested by the user.
 Comparison baseline ref: `21d99432958f836a54cce92f23eb98af24da1427` (original signal-close entry, 5% stop, fixed signal-day SMA20 target). R-000 evidence `cc30db0b8fbcd7bdb611a543f8b8ff51da03bc98` and R-001 evidence `cc463e5c07a26d2aa44b6b18494fc0d0e29f787b`, [PR #2](https://github.com/meskalinas23/stock-screener/pull/2). R-001 next-open execution is an unpromoted diagnostic, not a replacement candidate.
 
@@ -23,3 +26,8 @@ Publish the completed evidence or documented blocker in an open non-draft PR tit
 ## Completed queue history
 - R-000 baseline audit — [PR #1](https://github.com/meskalinas23/stock-screener/pull/1), evidence `cc30db0b8fbcd7bdb611a543f8b8ff51da03bc98`, decision INCONCLUSIVE for promotion; original candidate retained.
 - R-001 entry execution sensitivity — [PR #2](https://github.com/meskalinas23/stock-screener/pull/2), evidence `cc463e5c07a26d2aa44b6b18494fc0d0e29f787b`, decision REJECT as improvement; original comparison retained, next-open diagnostic not promoted. Two reviewed cycles completed.
+
+- R-002 four-year coverage expansion — [PR #3](https://github.com/meskalinas23/stock-screener/pull/3), evidence `1c7cd70d2dd34f5a9369869cf79c7753b8ea2580`, BLOCKED for new results; initial empty workflow list subsequently showed both jobs running; no logs/results available at review. Three result handoffs reviewed, two numerical cycles verified. Pilot paused pending user review.
+ 
+## Proposed next correction (not active; only after approval)
+Retrieve existing run outputs (52242742266 and 52242831743) once complete and validate the matched four-year/two-year experiment against R-002 requirements and calendar coverage. If outputs are unavailable, run the unchanged isolated study once on the authorized free local runner/cache. Use a new task ID R-003 only following explicit user approval. No indicators or other changes. Later possible separate test: SPY drawdown buckets; not queued.
