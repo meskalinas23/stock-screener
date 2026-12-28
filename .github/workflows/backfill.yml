@@ -2,9 +2,6 @@ name: Backfill Screener Backtest
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/backfill.yml']
 
 permissions:
   contents: write
