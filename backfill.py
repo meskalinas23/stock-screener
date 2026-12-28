@@ -79,6 +79,105 @@ def _variant(direction, i, n, close, high, low, opn, entry_stop_base, target, at
     return status, S._pnl_pct(direction, entry, exit_price)
 
 
+# Confirmation lab. Keep the baseline's signal schedule and evaluate each
+# filter independently, with the same full observation window for every rule.
+CONFIRM_RULES = {
+    "turn": "Confirmation alone",
+    "turn_break": "Confirmation + breakout",
+    "turn_rsi": "Confirmation + RSI(7)",
+    "turn_market": "Confirmation + SPY and breadth",
+    "turn_all": "Confirmation + all three",
+}
+
+
+def _market_days(counts, spy_close):
+    """Compare today's directional share with 20 completed prior sessions."""
+    frame = pd.DataFrame.from_dict(counts, orient="index", columns=["LONG", "SHORT", "total"])
+    frame = frame.reindex(spy_close.index)
+    change = spy_close.diff()
+    days = {}
+    for direction, sign in (("LONG", 1), ("SHORT", -1)):
+        share = frame[direction] / frame["total"]
+        quiet = share < share.shift(1).rolling(20).mean()
+        days[direction] = set(frame.index[quiet & (sign * change > 0)])
+    return days
+
+
+def _confirmation_window(i, dates, opn, high, low, close, sma, rsi):
+    # Purge boundary signals before looking at outcomes, including quick wins.
+    last = i + CONFIRM_WINDOW + S.MAX_HOLD_DAYS
+    if last >= len(dates) or (dates[i].date().isoformat() < TEST_START <= dates[last].date().isoformat()):
+        return None
+    return [(dates[j], opn[j], high[j], low[j], close[j], sma.iloc[j], rsi.iloc[j])
+            for j in range(i, last + 1)]
+
+
+def _confirmation_results(window, direction, market_days):
+    result = {"turn_eligible": window is not None}
+    for rule in CONFIRM_RULES:
+        result[rule + "_status"] = "skipped" if window else "excluded"
+        result[rule + "_pnl"] = np.nan
+        result[rule + "_date"] = ""
+    if not window:
+        return result
+
+    long = direction == "LONG"
+    sign = 1 if long else -1
+    for j in range(1, CONFIRM_WINDOW + 1):
+        day, _, high, low, entry, target, rsi = window[j]
+        _, _, prev_high, prev_low, _, _, prev_rsi = window[j - 1]
+        if not (low > prev_low if long else high < prev_high):
+            continue
+        stop = low if long else high
+        if not (sign * (entry - stop) > 0 and sign * (target - entry) > 0):
+            continue
+        breakout = entry > prev_high if long else entry < prev_low
+        momentum = sign * (rsi - prev_rsi) > 0
+        market = day in market_days[direction]
+        flags = {"turn": True, "turn_break": breakout, "turn_rsi": momentum,
+                 "turn_market": market, "turn_all": breakout and momentum and market}
+        chosen = [key for key, ok in flags.items() if ok and result[key + "_status"] == "skipped"]
+        if not chosen:
+            continue
+        # Entry is at the close. Only subsequent bars can hit the stop/target.
+        bars = [bar[1:5] for bar in window[j + 1:j + 1 + S.MAX_HOLD_DAYS]]
+        status, _, price = S._walk_outcome(direction, entry, stop, target, bars)
+        for key in chosen:
+            result[key + "_date"] = day.date().isoformat()
+            result[key + "_status"] = status
+            result[key + "_pnl"] = S._pnl_pct(direction, entry, price)
+    return result
+
+
+def _confirmation_table(lab):
+    eligible = lab.loc[lab["turn_eligible"]]
+    rows = []
+    for label, subset in (("Train", eligible[eligible["date"] < TEST_START]),
+                          ("Test", eligible[eligible["date"] >= TEST_START])):
+        for key, name in {"base": "Baseline (5% stop)", **CONFIRM_RULES}.items():
+            s = _stats(subset, key + "_status", key + "_pnl")
+            rows.append(
+                f"<tr><td>{label}</td><td>{name}</td><td>{s['n']}</td><td>{_f(s['win'])}</td>"
+                f"<td>{_f(s['avg_win'], 2, plus=True)}</td><td>{_f(s['avg_loss'], 2, plus=True)}</td>"
+                f"<td><b>{_f(s['avg'], 2, plus=True)}</b></td></tr>"
+            )
+    return f"""<h3>Confirmation with a stop at the day's low or high</h3>
+<p class="muted">Each rule takes its first qualifying close in the next {CONFIRM_WINDOW} sessions.
+Longs require a higher low. The stop is that low and the target is the entry day's fixed SMA20.
+Shorts reverse all directional rules. Entries need positive risk and reward.</p>
+<p class="muted">For longs, breakout means closing above yesterday's high, RSI must rise for the RSI filter,
+and the market filter requires SPY up from its prior close with the share of stocks giving raw long signals
+below its prior 20-session average. Shorts require a lower high, with a downside breakout, falling RSI
+or SPY down and fewer short signals for the corresponding filters.</p>
+<div style="overflow-x:auto"><table id="confirmation"><thead><tr><th>Split</th><th>Rule</th>
+<th>Trades</th><th>Win rate</th><th>Avg win</th><th>Avg loss</th><th>Avg profit/trade</th></tr></thead>
+<tbody>{''.join(rows)}</tbody></table></div>
+<p class="muted">Train ends before {TEST_START}. All rows use baseline signals with a full
+{CONFIRM_WINDOW + S.MAX_HOLD_DAYS}-session window inside their split. Win rate excludes expiries.
+Trades and average profit include day-{S.MAX_HOLD_DAYS} exits. Stop gaps fill at the open.
+If both levels are touched the stop takes priority. Returns assume closing fills without costs.</p>"""
+
+
 def backfill_ticker(ticker: str, hist: pd.DataFrame, market_counts=None) -> list[dict]:
     close_s = S.series_of(hist, "Close").astype(float)
     high_s = S.series_of(hist, "High").astype(float)
@@ -178,6 +277,7 @@ def backfill_ticker(ticker: str, hist: pd.DataFrame, market_counts=None) -> list
             "date_resolved": pd.Timestamp(close_s.index[i + k]).date().isoformat(),
             "days_held": str(k), "exit_price": str(round(exit_price, 4)),
             "pnl_pct": str(pnl),
+            "_window": _confirmation_window(i, close_s.index, opn, high, low, close, sma20, rsi),
             "_date": date, "_feats": feats, "_variants": variants, "_pnl": pnl,
         })
         i += k + 1   # no new signal on this ticker until the previous trade is over
@@ -274,7 +374,7 @@ def build_lab_page(lab: pd.DataFrame):
                 "<th>Avg P/L per trade (&plusmn; margin)</th><th>Test n</th><th>Test avg P/L</th></tr></thead>"
                 f"<tbody>{var_rows}</tbody></table>")
 
-    parts = [variants, "<h2>2. What separates good setups from bad ones? (baseline rules)</h2>",
+    parts = [variants, _confirmation_table(lab), "<h2>2. What separates good setups from bad ones? (baseline rules)</h2>",
              f"<p class='muted'>Train = signals before {TEST_START}, Test = signals from then on. A feature is only believable if train and test agree. "
              "The margin is a rough 95% range: if it includes zero, the result may be luck.</p>"]
     parts.append(_feature_table(lab, "spy_trend", ["S&P 500 above 200d avg", "S&P 500 below 200d avg"], "Market trend", "Is the whole market in an uptrend or downtrend?"))
@@ -359,6 +459,7 @@ def main():
     })
     spy_feat.index = pd.to_datetime(spy_feat.index)
 
+    market_days = _market_days(market_counts, spy_close)
     lab_rows = []
     for r in all_rows:
         d = r["_date"]
@@ -374,6 +475,7 @@ def main():
             "atr_status": v["atr"][0], "atr_pnl": v["atr"][1],
             "conf_status": v["conf"][0], "conf_pnl": v["conf"][1],
             "confatr_status": v["confatr"][0], "confatr_pnl": v["confatr"][1],
+            **_confirmation_results(r["_window"], r["direction"], market_days),
             "_ts": d,
         })
     lab = pd.DataFrame(lab_rows)
