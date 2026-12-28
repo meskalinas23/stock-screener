@@ -178,6 +178,128 @@ Trades and average profit include day-{S.MAX_HOLD_DAYS} exits. Stop gaps fill at
 If both levels are touched the stop takes priority. Returns assume closing fills without costs.</p>"""
 
 
+# Section 6 uses a shared, fully observable cohort and net percentage returns.
+RETEST_DAYS = 5
+STOP_BUFFER = 0.01  # dollars beyond the reference extreme
+ROUND_TRIP_PCT = 0.10
+STOP_RULES = {
+    "base": "Baseline (signal close, 5%)",
+    "fixed": "Confirmation + 5%",
+    "signal": "Confirmation + signal extreme",
+    "three": "Confirmation + 3-day extreme",
+    "atr15": "Confirmation + 1.5 ATR",
+    "retest": "Retest limit",
+}
+
+
+def _stop_trials(i, direction, dates, opn, high, low, close, sma, atr, baseline):
+    # Include every signal with room for the longest wait and holding period,
+    # even when a particular rule never fills. No selection by exit date.
+    last = i + max(CONFIRM_WINDOW, RETEST_DAYS) + S.MAX_HOLD_DAYS
+    if last >= len(dates) or (dates[i].date().isoformat() < TEST_START <= dates[last].date().isoformat()):
+        return None
+    long = direction == "LONG"
+    sign = 1 if long else -1
+    extreme = low if long else high
+    limit = extreme[i]
+    signal_stop = limit - sign * STOP_BUFFER
+    out = {}
+    for key in STOP_RULES:
+        out[key + "_status"] = "skipped"
+        out[key + "_pnl"] = np.nan
+
+    def record(key, j, entry, stop, target, outcome=None):
+        if outcome is None:
+            bars = [(opn[t], high[t], low[t], close[t])
+                    for t in range(j + 1, j + 1 + S.MAX_HOLD_DAYS)]
+            outcome = S._walk_outcome(direction, entry, stop, target, bars)
+        status, held, price = outcome
+        out[key + "_status"] = status
+        out[key + "_pnl"] = round(sign * (price - entry) / entry * 100 - ROUND_TRIP_PCT, 6)
+        out[key + "_entry_date"] = dates[j].date().isoformat()
+        out[key + "_entry"] = entry
+        out[key + "_stop"] = stop
+        out[key + "_target"] = target
+        out[key + "_exit_date"] = dates[j + held].date().isoformat()
+        out[key + "_exit"] = price
+
+    record("base", i, close[i], close[i] * (1 - sign * S.STOP_LOSS_PCT), sma.iloc[i], baseline)
+    for j in range(i + 1, i + CONFIRM_WINDOW + 1):
+        if sign * (extreme[j] - extreme[j - 1]) <= 0:
+            continue
+        entry, target = close[j], sma.iloc[j]
+        if sign * (target - entry) <= 0:
+            break
+        recent = (min if long else max)(extreme[j - 2:j + 1])
+        stops = {
+            "fixed": entry * (1 - sign * S.STOP_LOSS_PCT),
+            "signal": signal_stop,
+            "three": recent - sign * STOP_BUFFER,
+            "atr15": entry - sign * 1.5 * atr.iloc[j],
+        }
+        for key, stop in stops.items():
+            if stop > 0 and sign * (entry - stop) > 0:
+                record(key, j, entry, stop, target)
+        break  # All four stops use the same first confirmation.
+
+    # The limit, stop and target are known before the first eligible open.
+    target = sma.iloc[i]
+    for j in range(i + 1, i + RETEST_DAYS + 1):
+        if sign * (extreme[j] - limit) > 0:
+            continue
+        at_open = sign * (opn[j] - limit) <= 0
+        entry = opn[j] if at_open else limit
+        outcome = None
+        if sign * (extreme[j] - signal_stop) <= 0:
+            # A gap through both orders opens and closes at the same price.
+            fill = opn[j] if sign * (opn[j] - signal_stop) <= 0 else signal_stop
+            outcome = ("loss", 0, fill)
+        else:
+            # On an intraday fill, the favorable extreme may precede entry.
+            # A close through target proves it was reachable after the fill.
+            favorable = (high[j] if long else low[j]) if at_open else close[j]
+            if sign * (favorable - target) >= 0:
+                outcome = ("win", 0, target)
+        record("retest", j, entry, signal_stop, target, outcome)
+        break
+    return out
+
+
+def _stop_table(trials):
+    rows = []
+    for split, part in (("Train", trials[trials["date"] < TEST_START]),
+                        ("Test", trials[trials["date"] >= TEST_START])):
+        for key, label in STOP_RULES.items():
+            status = key + "_status"
+            s = _stats(part, status, key + "_pnl")
+            n = s["n"]
+            fill = _f(100 * n / len(part)) if key == "retest" and len(part) else "&mdash;"
+            expired = _f(100 * (part[status] == "expired").sum() / n) if n else "n/a"
+            rows.append(
+                f"<tr><td>{split}</td><td>{label}</td><td>{n}</td><td>{fill}</td>"
+                f"<td>{_f(s['win'])}</td><td>{_f(s['avg_win'], 2, plus=True)}</td>"
+                f"<td>{_f(s['avg_loss'], 2, plus=True)}</td><td>{expired}</td>"
+                f"<td>{_f(s['avg'], 2, plus=True)} &plusmn; {_f(s['ci'], 2)}</td></tr>"
+            )
+    return f"""<h2 id="section6">6. Confirmation stops and retest orders</h2>
+<p>All returns here include {ROUND_TRIP_PCT:.2f}% round-trip costs. Earlier tables remain gross.
+Train signals precede {TEST_START}. Each signal needs 25 subsequent sessions in the same split.</p>
+<div style="overflow-x:auto"><table id="stops"><thead><tr><th>Split</th><th>Entry and stop</th>
+<th>Trades</th><th>Fill rate</th><th>Win rate</th><th>Avg win</th><th>Avg loss</th>
+<th>Expired</th><th>Net avg/trade &plusmn; 95% margin</th></tr></thead>
+<tbody>{''.join(rows)}</tbody></table></div>
+<p class="muted">Longs enter at the first higher-low close within three sessions, targeting that close's SMA20.
+Shorts mirror the rules. Extreme stops sit $0.01 beyond the signal low or high, or the three-session
+extreme including entry day. ATR uses the last 14 sessions through entry. Invalid risk or reward skips the trade.</p>
+<p class="muted">Retests use the signal extreme for five sessions, the signal SMA20 and a $0.01 stop buffer.
+Orders fill at the limit or a better open. A gap through both fills both at the open.
+Stops apply immediately and take priority. After an intraday fill a same-day target needs closing confirmation.
+Otherwise trades exit at stop, target or the twentieth subsequent close. Stop gaps exit at the open.</p>
+<p class="muted">Fill rate uses all eligible signals. Win rate counts only targets and stops.
+Expiry rate and net average include all fills. Margins use 1.96 standard errors and may be too narrow
+when trades move together. Current constituents introduce survivorship bias.</p>"""
+
+
 def backfill_ticker(ticker: str, hist: pd.DataFrame, market_counts=None) -> list[dict]:
     close_s = S.series_of(hist, "Close").astype(float)
     high_s = S.series_of(hist, "High").astype(float)
@@ -277,6 +399,7 @@ def backfill_ticker(ticker: str, hist: pd.DataFrame, market_counts=None) -> list
             "date_resolved": pd.Timestamp(close_s.index[i + k]).date().isoformat(),
             "days_held": str(k), "exit_price": str(round(exit_price, 4)),
             "pnl_pct": str(pnl),
+            "_trials": _stop_trials(i, direction, close_s.index, opn, high, low, close, sma20, atr, result),
             "_window": _confirmation_window(i, close_s.index, opn, high, low, close, sma20, rsi),
             "_date": date, "_feats": feats, "_variants": variants, "_pnl": pnl,
         })
@@ -334,7 +457,7 @@ def _feature_table(df, col, order, title, hint):
             f"<tbody>{rows}</tbody></table>")
 
 
-def build_lab_page(lab: pd.DataFrame):
+def build_lab_page(lab: pd.DataFrame, trials=None):
     lab = lab.copy()
     lab["same_day"] = pd.cut(lab["same_day_frac"], [-0.001, 0.02, 0.05, 0.10, 1.0],
                              labels=["under 2% of stocks", "2-5%", "5-10%", "over 10%"]).astype(str)
@@ -391,6 +514,9 @@ def build_lab_page(lab: pd.DataFrame):
     parts.append(_feature_table(lab, "t200", ["wrong side of 200d", "ok"], "Wrong side of the 200-day average", "-8 points today."))
     parts.append(_feature_table(lab, "lhll", ["highs/lows against trade", "ok"], "Highs and lows moving against the trade", "-7 points today."))
     parts.append(_feature_table(lab, "pbucket", ["below 50%", "50-59%", "60-69%", "70%+"], "Current probability number", "If this worked, results would improve going down the table."))
+
+    if trials is not None and not trials.empty:
+        parts.append(_stop_table(trials))
 
     html = f"""<!DOCTYPE html>
 <html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -485,7 +611,11 @@ def main():
     lab = lab.drop(columns=["_ts"])
     lab.to_csv("reports/backtest_lab.csv", index=False)
     print(f"Wrote {len(lab)} rows to reports/backtest_lab.csv")
-    build_lab_page(lab)
+    trials = pd.DataFrame([{"ticker": r["ticker"], "date": r["date_flagged"],
+                            "direction": r["direction"], **r["_trials"]}
+                           for r in all_rows if r["_trials"] is not None])
+    trials.to_csv("reports/backtest_stops.csv", index=False, float_format="%.6f")
+    build_lab_page(lab, trials)
 
 
 if __name__ == "__main__":
