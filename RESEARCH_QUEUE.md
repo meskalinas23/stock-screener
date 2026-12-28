@@ -2,8 +2,20 @@
 
 Only ChatGPT (research director) assigns experiments here. Codex reads this file from main and handles exactly one task at a time. After reporting a result PR it waits for a new task ID.
 
-## Queue status: PAUSED — pilot review required
-No active assignment. Do not start a new task or duplicate the two already-running jobs. Wait for explicit user approval.
+## Queue status: READY — continuous research resumed
+Active task: R-003 (only). User approved research continuation on 2026-12-28. SPY/SPX market correction, drawdown, recovery and regime experiments remain deferred pending separate approval. No live changes, additional expense, or parallel tasks.
+
+## Active assignment — R-003
+Status: READY
+Type: single correction to R-002 — recover and audit completed four-year historical coverage results; no strategy factor changes beyond the already assigned historical horizon.
+Frozen comparison baseline: `21d99432958f836a54cce92f23eb98af24da1427`. Original R-002 implementation evidence: `1c7cd70d2dd34f5a9369869cf79c7753b8ea2580` ([PR #3](https://github.com/meskalinas23/stock-screener/pull/3)).
+Hypothesis: with unchanged signal and exit rules, doubling the historical coverage from 504 to 1,008 exchange sessions will reveal whether target-before-stop rate and net expectancy generalize across earlier periods. Do not promote a strategy merely because the historical sample is expanded.
+
+### Requirements and completion criterion
+- First retrieve outputs/logs/artifacts of existing successful GitHub Actions runs 52242742266 (job 161555740504; commit `d1f9ab1dad89d62f6be55b929c7f2330a1c48777`) and 52242831743 (job 161556029372; commit `82f8639e3d5f3285381b37afa602ed0a22dd74d8`). Verify actual content, provenance, exit status and checksums, not just success status. Do not duplicate calculation. Prefer the run with full verified coverage; reconcile both if both are available.
+- Apply all archived R-002 requirements below, including exact calendar bounds through 2026-12-18, matched 504/1,008 controls, universe coverage, warmup, gap/eligibility/overlap audit, costs, side/year breakdowns, uncertainty and reproducible evidence. Preserve the frozen strategy and existing holdout. If a data discrepancy is found, quantify it rather than silently alter test rules.
+- If existing outputs cannot be recovered or are unusable, do not claim the expansion was completed. Use a single unchanged isolated replay only if truly needed and feasible with already authorized free resources; otherwise document the precise blocker. Do not repeat failed jobs or launch parallel runs.
+- Report exact run IDs/commit refs, data manifest, auditable rows/checksums, metrics tables and limitations (or documented blocker), in isolated research/R-003 artifacts, using a new open non-draft PR titled "Research result: R-003" on branch research/R-003 against main. No merges or changes to live code. Wait for director review and next assignment.
 
 ## Archived assignment — R-002
 Status: BLOCKED / reviewed; four-year numeric evidence pending
@@ -29,5 +41,5 @@ Publish the completed evidence or documented blocker in an open non-draft PR tit
 
 - R-002 four-year coverage expansion — [PR #3](https://github.com/meskalinas23/stock-screener/pull/3), evidence `1c7cd70d2dd34f5a9369869cf79c7753b8ea2580`, BLOCKED for new results; initial empty workflow list subsequently showed both jobs running; no logs/results available at review. Three result handoffs reviewed, two numerical cycles verified. Pilot paused pending user review.
  
-## Proposed next correction (not active; only after approval)
-Retrieve existing run outputs (52242742266 and 52242831743) once complete and validate the matched four-year/two-year experiment against R-002 requirements and calendar coverage. If outputs are unavailable, run the unchanged isolated study once on the authorized free local runner/cache. Use a new task ID R-003 only following explicit user approval. No indicators or other changes. Later possible separate test: SPY drawdown buckets; not queued.
+## Historical proposal (activated above as R-003)
+Retrieve existing run outputs (52242742266 and 52242831743) once complete and validate the matched four-year/two-year experiment against R-002 requirements and calendar coverage. If outputs are unavailable, run the unchanged isolated study once on the authorized free local runner/cache. User approval has now been recorded; R-003 is active above. No indicators or other changes. SPY drawdown research is deferred, not queued.
