@@ -17,3 +17,7 @@ Question: Is this paired execution-timing correction sufficient to identify clos
 
 ## R-023 optional targeted review (2026-12-29)
 [PR #24](https://github.com/meskalinas23/stock-screener/pull/24), head `a9fe02bae99f1f2f66401f3604f975a5018d4336`. Moving prior-close SMA20 target increased target/fill +27.904 pp, actual net-positive +8.374 pp, exit booked DD 15.350→7.272%; net/original eligible 0.52090→0.51819% (95% delta interval -0.506 to +0.625), reused 2026 -0.133→-0.205%. Same 3,702 fills. No promotion. Question: is this tradeoff sufficient to prioritize one preregistered future confirmation without tuning the rule, and what single execution/risk limitation is most important to resolve? Brief critique only; no code, paid usage or waiting; R-024 proceeds independently.
+
+
+## R-040 optional targeted review (2026-12-30)
+[PR #41](https://github.com/meskalinas23/stock-screener/pull/41), head `675dd81f74531c5d91bf3c3f63ce749a5bda60b3`. Fixed five-session signal-close limit: 3,702→3,387 fills, target/fill 19.206→19.250%, net/original eligible +0.521→+0.843% (nominal paired 95% delta +0.040 to +0.646 pp), exit DD 15.350→12.759%, peak slots 211→248; reused 2026 target falls 1.287 pp, net/eligible +0.029%. Rejected on target criterion. Question: What single execution-realism check would most materially challenge this descriptive expectancy gain before any preregistered forward validation? Concise critique only; no tuning, code, paid access or waiting. R-041 proceeds independently.
