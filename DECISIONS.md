@@ -285,3 +285,9 @@ The sole correction did not resolve the transport blocker. No repeat retrieval o
 [PR #59](https://github.com/meskalinas23/stock-screener/pull/59) head `06fbdc5ed79cc277e238c8acc8676bc2d2e1358f`, base `3842e5ac1fdf871541dc30cd9cd6da17341f683f`. Original `21d99432958f836a54cce92f23eb98af24da1427`, R-013 `a5fb9f818bfdde91d6137008bd3b856b6383fc91`, R-054 `614a3b9ec6b66b3d8f538e7e9c3684b955ee6b91`.
 
 No promotion. Full net advantage warrants recording but reused validation missed the two-point target improvement and the 100-fill, six-month minimum. Draws do not generate independent observations. Keep original comparator unproven. R-059 checks whether alphabetical priority drove the earlier capacity result.
+
+## R-059 — Capacity sensitivity supported, no promotion (2026-12-31)
+
+[PR #60](https://github.com/meskalinas23/stock-screener/pull/60) head `7fa89eec3338701c06aeafb4f225221377049cdf`, base `5e4be1ec5a8c1e8115978b2a4baecb7b50b5cc15`. Original `21d99432958f836a54cce92f23eb98af24da1427`, R-013 `a5fb9f818bfdde91d6137008bd3b856b6383fc91`, R-050 `9fd9c71b7c7fc13d182d73e592147e2e1281eb0b`.
+
+The joint fraction exceeded 95% on this history. Alphabetical priority did not explain the deterioration. Lower exposure reduced booked drawdowns but target probability and expectancy fell. One crowded episode and no binding validation dates preclude generalization. Keep the original research benchmark, with no claim of feasible funding or independent edge. R-060 tests its dependence on individual time periods.
