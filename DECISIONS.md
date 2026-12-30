@@ -309,3 +309,9 @@ Historical net improvement survives rolling omissions in the sense that long-onl
 [PR #63](https://github.com/meskalinas23/stock-screener/pull/63) head 566cc836bc51c6791f154ef3fa1e39434f8abc9b, base a13e90299fabbac9d758231fe7967af9e0ad053c. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
 
 Keep original baseline. The 2026 target gain came from only 67 fills against a 100 minimum. Both p95 loss increases exceeded 10%, full profitable fraction declined and most expectancy per original opportunity disappeared. Reused validation cannot establish independent improvement. No holdout or deployment change. R-063 isolates successive pivot direction on the original sample.
+
+## R-063 — REJECT successive swing filter (2026-12-31)
+
+[PR #64](https://github.com/meskalinas23/stock-screener/pull/64) head c51aea44621ab2f10aedc307436b56141ab6f9c3, base 4ce5791fb53dc28f470e8e0e1a9edf52cf0cd48d. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
+
+Keep original baseline. Sample and risk limits passed, but target lift missed +2 pp in both windows. Profitable fraction and net/fill declined in both. The short subgroup reversed sign across samples and cannot justify selection. R-064 tests a structural take-profit cap alone on unchanged entries.
