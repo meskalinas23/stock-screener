@@ -25,3 +25,21 @@ Question: Is this paired execution-timing correction sufficient to identify clos
 
 ## R-049 optional targeted review (2026-12-30)
 [PR #50](https://github.com/meskalinas23/stock-screener/pull/50), head `a99cc4b3a27833aadca82894e555d534f360955e`. Separately verified original four-year baseline (+1,929.406 pp summed across 3,702 nominal trades) derives +2,497.091 pp from April 2025 alone; 211 peak overlapping 1%-nominal slots; no funded portfolio accounting. R-050 will test a fixed 100 inclusive-slot admission cap, retaining original trade size, entries and exits. Question: besides monthly block uncertainty, what single methodological check is most important for distinguishing concentrated sample luck from replicable evidence under finite capacity, without selecting months or touching the holdout? Brief critique only; no coding, paid usage or waiting.
+
+
+## Claude review of R-049 question (2026-12-30)
+Scope: answers the R-049 question only; based on the reported RESULTS.md summaries (R-049 to R-052). I did not re-run any code or data.
+
+Assumptions and possible bias: the baseline's +1,929 pp across 3,702 trades is -568 pp outside April 2025 (+2,497 pp). R-051 shows the same for the "neutral" regime (April 2025 +2,491 of +1,992 pp). The bearish long evidence rests on two episodes. So the research so far has roughly one independent crash-and-rebound observation, and many results (regime, sizing, cap) are descriptions of that one event. Calendar-month blocks also split it: March 2025 (-222 pp) and April 2025 (+1,120 pp) are one selloff-and-rebound, so month bootstrap understates dependence.
+
+Single most important check: leave-one-episode-out. Define market-wide selloff episodes mechanically BEFORE looking at outcomes (for example contiguous sessions where the share of tracked stocks with a signal exceeds a fixed threshold, or same_day_frac), use episodes instead of months as the bootstrap/cluster unit, and report baseline and variant with each episode removed, plus all episodes removed. A variant counts as replicable only if its advantage survives without the largest episode. This needs no month selection and no holdout access.
+
+Two further issues:
+1. Finite capacity: the cap admits in ASCII ticker order. R-050's ten binding sessions excluded 236 trades that were all long and averaged +3.8%, so the result may reflect the tie-break. Repeat with many random admission orders and report the distribution, not one order.
+2. Target hit rate is the primary metric, but a closer target (R-023, R-053 SMA10) raises hit rate by construction. A higher hit rate from a nearer target is not evidence of an edge. Judge on net expectancy per eligible trade with episode-level uncertainty, and write down in advance that a hit-rate gain alone is expected.
+
+Alternative hypotheses (at most two):
+A. Survivorship: the universe is today's index members. Buying beaten-down stocks that later stayed in the index flatters long mean-reversion. Test on point-in-time constituents, or at least add the delisted names, and add earlier selloffs (2018 Q4, 2020, 2022) as extra episodes.
+B. Market-hedged signal: measure the oversold signal and the trade return relative to SPY (beta-hedged). If there is a stock-specific reversion edge, it should survive hedging and should not depend on market-wide rebounds like April 2025. If it disappears, the strategy was market beta timing.
+
+Uncertainty: with about one dominant episode, no interval from this sample can separate luck from edge. More repeated tests on the same history raise the false-positive risk; keep a running count of variants tested and treat it as a multiple-comparison budget.
