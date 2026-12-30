@@ -273,3 +273,9 @@ Both target gains below 1 pp, validation expectancy declined and p95 losses wors
 [PR #57](https://github.com/meskalinas23/stock-screener/pull/57) head `0c86c01a1919835a6367c23f82408aec96b11171`, base `985e025bc41e09bd606e001134793a260e791ccb`. Original `21d99432958f836a54cce92f23eb98af24da1427`, R-013 `a5fb9f818bfdde91d6137008bd3b856b6383fc91`, R-054 `614a3b9ec6b66b3d8f538e7e9c3684b955ee6b91`.
 
 Retain the original comparison baseline with no demonstrated independent edge. Job success cannot establish historical returns. R-057 is the sole correction to recover and verify the existing run, without fresh acquisition. If inaccessible again, abandon this recovery route and move to a feasible archived experiment.
+
+## R-057 — INCONCLUSIVE, end recovery attempts (2026-12-31)
+
+[PR #58](https://github.com/meskalinas23/stock-screener/pull/58) head `5f6952677b9675e3596b4d01ebabcf0f27679d4c`, base `191ff06cd0f679e1e857d4e8dc0b1c281679f975`. R-056 [PR #57](https://github.com/meskalinas23/stock-screener/pull/57) `0c86c01a1919835a6367c23f82408aec96b11171`. Original `21d99432958f836a54cce92f23eb98af24da1427`, R-013 `a5fb9f818bfdde91d6137008bd3b856b6383fc91`, R-054 `614a3b9ec6b66b3d8f538e7e9c3684b955ee6b91`.
+
+The sole correction did not resolve the transport blocker. No repeat retrieval or acquisition. Keep original baseline unproven and unchanged. R-058 isolates R-054 stock selection against random eligible screener picks within date and side on verified evidence. Some dates have no choice, and this comparison cannot establish an edge over the entire stock universe.
