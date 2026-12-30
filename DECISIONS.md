@@ -303,3 +303,9 @@ Retain as an unproven comparator only. Removing one spring 2025 cohort can rever
 [PR #62](https://github.com/meskalinas23/stock-screener/pull/62) head `95a27bcd4c904eaf5435f931858925335fe0518a`, base `46524ac377681d58632fe5a9325f99fee34bc116`. Original `21d99432958f836a54cce92f23eb98af24da1427`, R-013 `a5fb9f818bfdde91d6137008bd3b856b6383fc91`, R-050 `9fd9c71b7c7fc13d182d73e592147e2e1281eb0b`.
 
 Historical net improvement survives rolling omissions in the sense that long-only net remains positive, but both full booked drawdowns breached the 10% relative guard. Validation missed the two-point target gain and profitable fraction slipped. Keep original benchmark unchanged. R-062 isolates a stock-specific structural eligibility rule on the original uncapped sample.
+
+## R-062 — REJECT swing close filter (2026-12-31)
+
+[PR #63](https://github.com/meskalinas23/stock-screener/pull/63) head 566cc836bc51c6791f154ef3fa1e39434f8abc9b, base a13e90299fabbac9d758231fe7967af9e0ad053c. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
+
+Keep original baseline. The 2026 target gain came from only 67 fills against a 100 minimum. Both p95 loss increases exceeded 10%, full profitable fraction declined and most expectancy per original opportunity disappeared. Reused validation cannot establish independent improvement. No holdout or deployment change. R-063 isolates successive pivot direction on the original sample.
