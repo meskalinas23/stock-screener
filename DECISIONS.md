@@ -297,3 +297,9 @@ The joint fraction exceeded 95% on this history. Alphabetical priority did not e
 [PR #61](https://github.com/meskalinas23/stock-screener/pull/61) head `b2021bb379c633a24d01ad46f7c119c429301b6d`, base `0926794ca85cb1e1e3d4a1db07fd46c7f336c026`. Original `21d99432958f836a54cce92f23eb98af24da1427`, R-013 `a5fb9f818bfdde91d6137008bd3b856b6383fc91`.
 
 Retain as an unproven comparator only. Removing one spring 2025 cohort can reverse the sign. Do not exclude dates or interpret window frequencies as win probabilities. Long-side resilience did not persist in reused validation. R-061 isolates side eligibility under the same finite capacity in both arms, distinct from uncapped R-004.
+
+## R-061 — REJECT promotion of capped long-only (2026-12-31)
+
+[PR #62](https://github.com/meskalinas23/stock-screener/pull/62) head `95a27bcd4c904eaf5435f931858925335fe0518a`, base `46524ac377681d58632fe5a9325f99fee34bc116`. Original `21d99432958f836a54cce92f23eb98af24da1427`, R-013 `a5fb9f818bfdde91d6137008bd3b856b6383fc91`, R-050 `9fd9c71b7c7fc13d182d73e592147e2e1281eb0b`.
+
+Historical net improvement survives rolling omissions in the sense that long-only net remains positive, but both full booked drawdowns breached the 10% relative guard. Validation missed the two-point target gain and profitable fraction slipped. Keep original benchmark unchanged. R-062 isolates a stock-specific structural eligibility rule on the original uncapped sample.
