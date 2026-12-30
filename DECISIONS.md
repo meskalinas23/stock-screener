@@ -255,3 +255,9 @@ Task ID; evidence PR/commit; previous candidate ref; decision (ACCEPT_RESEARCH /
 [PR #54](https://github.com/meskalinas23/stock-screener/pull/54) head `15293516dd39c6cf788362b7c73f42810c0102dc`, base `a8f78894ecbeb7fd06dbf9bf63daf0709a25cd8c`. Original `21d99432958f836a54cce92f23eb98af24da1427`, R-013 next-open arm `a5fb9f818bfdde91d6137008bd3b856b6383fc91`.
 
 More hits and lower booked drawdowns warrant recording, but smaller winners cut mean net per fill and per original opportunity both overall and in reused validation. Neither net interval establishes improvement. Keep original baseline and future holdout intact. R-054 will isolate whether repeated prior support/resistance touches identify better entries. No combined stop or target changes.
+
+## R-054 — INCONCLUSIVE horizontal retest filter (2026-12-30)
+
+[PR #55](https://github.com/meskalinas23/stock-screener/pull/55) head `614a3b9ec6b66b3d8f538e7e9c3684b955ee6b91`, base `ccc3f930c0c49d542d313204f7f27190fdfb4fcf`. Original `21d99432958f836a54cce92f23eb98af24da1427`, R-013 next-open arm `a5fb9f818bfdde91d6137008bd3b856b6383fc91`.
+
+Do not promote. Point hit rates rose but the validation sample missed both minimums (8 vs 100 fills, four vs six active months), intervals allow deterioration and full net per original opportunity fell. Preserve baseline and holdout. No threshold search. R-055 tests a bounded signal-candle stop on all original fills to address R-021 extreme planned risk and R-037 drawdown.
