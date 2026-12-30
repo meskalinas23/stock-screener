@@ -261,3 +261,9 @@ More hits and lower booked drawdowns warrant recording, but smaller winners cut 
 [PR #55](https://github.com/meskalinas23/stock-screener/pull/55) head `614a3b9ec6b66b3d8f538e7e9c3684b955ee6b91`, base `ccc3f930c0c49d542d313204f7f27190fdfb4fcf`. Original `21d99432958f836a54cce92f23eb98af24da1427`, R-013 next-open arm `a5fb9f818bfdde91d6137008bd3b856b6383fc91`.
 
 Do not promote. Point hit rates rose but the validation sample missed both minimums (8 vs 100 fills, four vs six active months), intervals allow deterioration and full net per original opportunity fell. Preserve baseline and holdout. No threshold search. R-055 tests a bounded signal-candle stop on all original fills to address R-021 extreme planned risk and R-037 drawdown.
+
+## R-055 — REJECT bounded signal-candle stop (2026-12-30)
+
+[PR #56](https://github.com/meskalinas23/stock-screener/pull/56) head `14846502d2b91d49cd1545a46d26660ee7f1ec17`, base `83942d69d19017ec345f33ebcdb33e3d725ca994`. Original `21d99432958f836a54cce92f23eb98af24da1427`, R-013 next-open arm `a5fb9f818bfdde91d6137008bd3b856b6383fc91`.
+
+Both target gains below 1 pp, validation expectancy declined and p95 losses worsened over 10% in both panels. Keep the 5% comparison baseline. No demonstrated independent edge. [Claude review](https://github.com/meskalinas23/stock-screener/blob/claude-review-r049/CLAUDE_REVIEW.md) blob `ee07702727a194ed36ae18992a5b3a886b9eb144` highlights concentration confirmed in R-049 and repeated testing. Treat it as summary critique only. R-056 extends R-054 to earlier years with a fixed concentration diagnostic and no stop change.
