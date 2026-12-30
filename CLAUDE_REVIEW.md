@@ -43,3 +43,23 @@ A. Survivorship: the universe is today's index members. Buying beaten-down stock
 B. Market-hedged signal: measure the oversold signal and the trade return relative to SPY (beta-hedged). If there is a stock-specific reversion edge, it should survive hedging and should not depend on market-wide rebounds like April 2025. If it disappears, the strategy was market beta timing.
 
 Uncertainty: with about one dominant episode, no interval from this sample can separate luck from edge. More repeated tests on the same history raise the false-positive risk; keep a running count of variants tested and treat it as a multiple-comparison budget.
+
+
+## Claude review of active task R-053 and queue (2026-12-30)
+Scope: RESEARCH_QUEUE.md active assignment R-053 and AGENTS.md. Based on reported summaries only; no code re-run.
+1. R-053 (SMA10 target) is expected to raise target/fill by construction, because a nearer target is hit more often and pays less. It is also at least the 6th target variant on the same history (R-018, R-023, R-027, R-030, R-044, R-046). Recommend parking it; if run, state in advance that a hit-rate gain alone is expected and not evidence.
+2. The frozen baseline is not shown to have an edge: its positive expectancy comes from April 2025, and the rest is negative (-568 pp). Label it "no demonstrated edge" instead of "retain original", so "better than baseline" is not read as progress.
+3. Missing control: a random-trade benchmark with the same signal dates and the same long/short mix but randomly chosen stocks (many draws). If the oversold signal does not beat it, the result is market direction, not a stock-selection edge.
+4. Judge variants on net expectancy per eligible trade with uncertainty clustered by market episode, not calendar month. Hit rate alone should not decide promotion.
+5. 2026 is reused data and not independent. Use forward paper trading from a fixed date with frozen rules as the true holdout.
+Suggested order: (a) random-trade benchmark, (b) leave-one-episode-out with mechanically defined episodes, (c) random-order admission for the capacity cap, then new variants.
+
+## Tracking (updated by Claude on each check)
+Last commit reviewed: a8f7889 (2026-12-30, "Assign fixed SMA10 take-profit experiment R-053").
+Recommendations to follow up on the next check:
+- [ ] R-053 parked or labelled hit-rate-by-construction
+- [ ] Baseline relabelled as no demonstrated edge
+- [ ] Random-trade benchmark queued
+- [ ] Episode-level leave-one-out queued
+- [ ] Random-order cap check queued
+- [ ] Forward paper-trading log started
