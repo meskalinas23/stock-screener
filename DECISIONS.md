@@ -279,3 +279,9 @@ Retain the original comparison baseline with no demonstrated independent edge. J
 [PR #58](https://github.com/meskalinas23/stock-screener/pull/58) head `5f6952677b9675e3596b4d01ebabcf0f27679d4c`, base `191ff06cd0f679e1e857d4e8dc0b1c281679f975`. R-056 [PR #57](https://github.com/meskalinas23/stock-screener/pull/57) `0c86c01a1919835a6367c23f82408aec96b11171`. Original `21d99432958f836a54cce92f23eb98af24da1427`, R-013 `a5fb9f818bfdde91d6137008bd3b856b6383fc91`, R-054 `614a3b9ec6b66b3d8f538e7e9c3684b955ee6b91`.
 
 The sole correction did not resolve the transport blocker. No repeat retrieval or acquisition. Keep original baseline unproven and unchanged. R-058 isolates R-054 stock selection against random eligible screener picks within date and side on verified evidence. Some dates have no choice, and this comparison cannot establish an edge over the entire stock universe.
+
+## R-058 — INCONCLUSIVE matched selection diagnostic (2026-12-31)
+
+[PR #59](https://github.com/meskalinas23/stock-screener/pull/59) head `06fbdc5ed79cc277e238c8acc8676bc2d2e1358f`, base `3842e5ac1fdf871541dc30cd9cd6da17341f683f`. Original `21d99432958f836a54cce92f23eb98af24da1427`, R-013 `a5fb9f818bfdde91d6137008bd3b856b6383fc91`, R-054 `614a3b9ec6b66b3d8f538e7e9c3684b955ee6b91`.
+
+No promotion. Full net advantage warrants recording but reused validation missed the two-point target improvement and the 100-fill, six-month minimum. Draws do not generate independent observations. Keep original comparator unproven. R-059 checks whether alphabetical priority drove the earlier capacity result.
