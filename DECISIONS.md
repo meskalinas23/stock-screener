@@ -399,3 +399,9 @@ The hypothetical 3% charge erased validation profitability. Only one win changed
 [PR #78](https://github.com/meskalinas23/stock-screener/pull/78) head adc603623ce6e05676ac5cf1c9932bc8019a9832, base f30fde38f25d18dc0d5919a2584adb9bdc7e182f. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 No validation win-rate improvement, fewer targets reached and uncertain expectancy lift. Retain original baseline. R-078 returns to the 20-session R-076 cost comparison and tests one short-entry condition to address persistent full-period short losses.
+
+## R-078 — Reject short wick filter (2026-12-31)
+
+[PR #79](https://github.com/meskalinas23/stock-screener/pull/79) head e4beba357848064ee3e267490c0cd0184bf72c54, base a3af4ad406814cda46bd66ebe081b450d791bba5. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+Short win rates fell in both samples, validation expectancy worsened and pooled target rates fell. Higher full pooled profit reflected less short exposure. Keep the original baseline. R-079 tests whether avoiding short entries on closes above recent resistance helps under the same R-076 costs.
