@@ -369,3 +369,9 @@ All point thresholds passed. Keep original baseline. Shorts still lost in both w
 [PR #73](https://github.com/meskalinas23/stock-screener/pull/73) head b791360f992a7e2f5c03835866e5f395072bfeec, base fc51944b33f3e449dd7effb7a63f08d170118fc1. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-071 1205a85e4b1362a773830c9fb0070ecf71413037.
 
 Keep original baseline. The short partial reduced losses consistently relative to control, yet validation usually remained negative and its intact net difference is inconclusive. R-073 tests sensitivity to delayed partial execution on the same frozen trades.
+
+## R-073 — Retain baseline (2026-12-31)
+
+[PR #74](https://github.com/meskalinas23/stock-screener/pull/74) head 4211c12eb50f64956ce8ba230cadd47f60d33fd3, base 8488d7ffa0e49b42f0c0cb1d41153d2f49af62dd. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-071 1205a85e4b1362a773830c9fb0070ecf71413037.
+
+The delayed cover passed comparative point thresholds against original exits but reduced profitable share versus immediate covers in both periods. Validation expectancy remained negative, with uncertain improvement over original and no independent validation. No promotion. R-074 tests immediate covers on the same constrained admissions as R-050 to check whether the gain survives limited capacity. Keep final holdout sealed.
