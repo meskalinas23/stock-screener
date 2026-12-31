@@ -387,3 +387,9 @@ Comparative point thresholds passed. The cap never bound in validation and remov
 [PR #76](https://github.com/meskalinas23/stock-screener/pull/76) head 1cd6d9c42bcd1e2b386f5cfa6c87ade5c6193767, base e0edfe36ea5a9dfdb6202599649c7538397373c6. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-071 1205a85e4b1362a773830c9fb0070ecf71413037.
 
 Comparative point estimates passed. Only three extra validation wins versus R-071, uncertain net improvement and fewer original target executions leave no independent evidence for promotion. R-076 tests the sensitivity of the small positive mean to short borrow charges on the same trades. No holdout access.
+
+## R-076 — Keep original baseline (2026-12-31)
+
+[PR #77](https://github.com/meskalinas23/stock-screener/pull/77) head 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7, base 2e3c256d276a8b45f817782b06f668235ec1a073. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-075 1cd6d9c42bcd1e2b386f5cfa6c87ade5c6193767.
+
+The hypothetical 3% charge erased validation profitability. Only one win changed sign but the cost accumulated across 331 overnight shorts. No promotion. R-077 tests whether a five-session time limit for shorts saves enough carry and avoids enough late losses to offset forgone gains.
