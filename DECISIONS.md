@@ -423,3 +423,9 @@ Short target and win rates declined in both periods and pooled validation losses
 [PR #82](https://github.com/meskalinas23/stock-screener/pull/82) head 5f6c861476302990696ebde1f6f88e8c453e2301, base 68c50d19b736ad704cd93a8167013ca6f1733c10. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 The filter removed 746 validation longs, missed the sample minimum and reduced both long success measures and profitability. The pooled win-rate increase reflects a shift to shorts. Retain the original baseline. R-082 tests whether the signal close holds the previous session’s low without requiring a prior uptrend.
+
+## R-082 — Reject prior-low filter (2027-01-01)
+
+[PR #83](https://github.com/meskalinas23/stock-screener/pull/83) head 1e6f2affcf620e902a0147ddb1bdf3e02829b849, base 70be671813163c6e272f7f08dae874cdd5cb7054. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+Long target and profitable rates fell in both periods. The small validation mean gain is uncertain and full pooled expectancy deteriorated materially. Keep the original baseline. R-083 tests whether a long signal’s intraday range exceeding the planned stop distance identifies excessive volatility.
