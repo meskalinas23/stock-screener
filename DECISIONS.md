@@ -315,3 +315,9 @@ Keep original baseline. The 2026 target gain came from only 67 fills against a 1
 [PR #64](https://github.com/meskalinas23/stock-screener/pull/64) head c51aea44621ab2f10aedc307436b56141ab6f9c3, base 4ce5791fb53dc28f470e8e0e1a9edf52cf0cd48d. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
 
 Keep original baseline. Sample and risk limits passed, but target lift missed +2 pp in both windows. Profitable fraction and net/fill declined in both. The short subgroup reversed sign across samples and cannot justify selection. R-064 tests a structural take-profit cap alone on unchanged entries.
+
+## R-064 — REJECT opposing swing cap (2026-12-31)
+
+[PR #65](https://github.com/meskalinas23/stock-screener/pull/65) head 37391dc61afc06e01279d2af55f714968c8bb125, base 94e5266c24f2529e5918da90f1c849bb66f63270. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
+
+Retain original baseline. Sample and risk gates passed, but target gains of 0.972 pp full and 1.286 pp in reused validation missed 2 pp. Smaller winners outweighed saved losses and net expectancy declined in both. R-065 tests entry eligibility via short-term RSI divergence with original exits.
