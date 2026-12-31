@@ -429,3 +429,9 @@ The filter removed 746 validation longs, missed the sample minimum and reduced b
 [PR #83](https://github.com/meskalinas23/stock-screener/pull/83) head 1e6f2affcf620e902a0147ddb1bdf3e02829b849, base 70be671813163c6e272f7f08dae874cdd5cb7054. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 Long target and profitable rates fell in both periods. The small validation mean gain is uncertain and full pooled expectancy deteriorated materially. Keep the original baseline. R-083 tests whether a long signal’s intraday range exceeding the planned stop distance identifies excessive volatility.
+
+## R-083 — Reject 5% long range filter (2027-01-01)
+
+[PR #84](https://github.com/meskalinas23/stock-screener/pull/84) head f24d15bc30d19c034cc2a4879665ae2700eb94b7, base 2d6654b902d606bb8051df9e960446afbd70c3b7. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+Long target gains missed the two-point minimum in both samples. Full long win rate fell and pooled profitability deteriorated materially. Validation expectancy gains remain uncertain. Keep the original baseline. R-084 isolates whether the filter selected better stocks among signals on the same dates while holding trade counts fixed.
