@@ -339,3 +339,9 @@ Keep original baseline. Only 31 of 100 required validation fills qualified. Prof
 [PR #68](https://github.com/meskalinas23/stock-screener/pull/68) head 284c348dc065454055b1fc4d4049135c5d117be6, base 3e430ed6b0a8f7bd48ea4f9f654200bf2ddc1485. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
 
 Retain original baseline. Sample and risk limits passed, but neither target gain reached +2 pp. Full profitable share and both expectancy measures declined. Reused validation remained negative with uncertain improvement. R-068 tests whether a sudden move accounts for most of the distance from the mean.
+
+## R-068 — REJECT abrupt displacement filter (2026-12-31)
+
+[PR #69](https://github.com/meskalinas23/stock-screener/pull/69) head 8bc1c63ba90b33b448862a0d26bc2ee6f075d70a, base 4c308f2143006ad5219cce89144d1bd524a1e85e. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
+
+Keep original baseline. Sample and risk limits passed, but target probability and net/fill declined in both periods. The higher full profitable share did not persist in validation. R-069 tests whether a stock already tended to reverse daily moves before the signal.
