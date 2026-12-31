@@ -363,3 +363,9 @@ Retain original baseline. The increase in profitable trades passed the numerical
 [PR #72](https://github.com/meskalinas23/stock-screener/pull/72) head 1205a85e4b1362a773830c9fb0070ecf71413037, base c1efeae9f0b321eb7b909ef2ebc09cc474c996c5. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
 
 All point thresholds passed. Keep original baseline. Shorts still lost in both windows, pooled validation remained negative and its net improvement interval includes zero. Selecting shorts after R-070 makes these observations dependent on the selection. R-072 will measure sensitivity to time concentration without tuning the rule or accessing the final holdout.
+
+## R-072 — Relative robustness passed, no promotion (2026-12-31)
+
+[PR #73](https://github.com/meskalinas23/stock-screener/pull/73) head b791360f992a7e2f5c03835866e5f395072bfeec, base fc51944b33f3e449dd7effb7a63f08d170118fc1. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-071 1205a85e4b1362a773830c9fb0070ecf71413037.
+
+Keep original baseline. The short partial reduced losses consistently relative to control, yet validation usually remained negative and its intact net difference is inconclusive. R-073 tests sensitivity to delayed partial execution on the same frozen trades.
