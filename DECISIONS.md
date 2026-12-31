@@ -351,3 +351,9 @@ Keep original baseline. Sample and risk limits passed, but target probability an
 [PR #70](https://github.com/meskalinas23/stock-screener/pull/70) head 38e44714a8b867a3ce01ba6c557be3b4f6f328bb, base f79679eeeeb25ba70c48579b05a9fd2500bf15ef. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
 
 Retain original baseline. Sample and risk limits passed, but neither target lift reached +2 pp. Full net per opportunity declined and reused validation showed no improvement in profitable fraction or net/fill. R-070 tests partial profit taking on original entries. Count wins on the combined net position.
+
+## R-070 — REJECT universal partial exit (2026-12-31)
+
+[PR #71](https://github.com/meskalinas23/stock-screener/pull/71) head 8a2c9d47ed581d49ee0541514065ad5b9d9acf6f, base 0b9069d8d781f703e117d8f0aa408a1d63ce707a. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
+
+Retain original baseline. The increase in profitable trades passed the numerical threshold and booked risk improved, but full expectancy roughly halved and validation remained negative. R-071 isolates the short-side partial because long winners lost substantial upside. This post hoc hypothesis requires independent evidence. Reduced losses on shorts alone cannot establish a profitable strategy.
