@@ -375,3 +375,9 @@ Keep original baseline. The short partial reduced losses consistently relative t
 [PR #74](https://github.com/meskalinas23/stock-screener/pull/74) head 4211c12eb50f64956ce8ba230cadd47f60d33fd3, base 8488d7ffa0e49b42f0c0cb1d41153d2f49af62dd. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-071 1205a85e4b1362a773830c9fb0070ecf71413037.
 
 The delayed cover passed comparative point thresholds against original exits but reduced profitable share versus immediate covers in both periods. Validation expectancy remained negative, with uncertain improvement over original and no independent validation. No promotion. R-074 tests immediate covers on the same constrained admissions as R-050 to check whether the gain survives limited capacity. Keep final holdout sealed.
+
+## R-074 — Retain baseline (2026-12-31)
+
+[PR #75](https://github.com/meskalinas23/stock-screener/pull/75) head dd133434f971a1989b8235202572d5cee89d68a8, base 8879d470f20500b0b0fd63b39d10c13ecd92617b. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-050 9fd9c71b7c7fc13d182d73e592147e2e1281eb0b, R-071 1205a85e4b1362a773830c9fb0070ecf71413037.
+
+Comparative point thresholds passed. The cap never bound in validation and removed no short trades anywhere, so this repeats the R-071 short evidence. Target probability stayed flat, validation remained unprofitable and expectancy lift was uncertain. No promotion. R-075 will isolate the contribution of keeping the last 40% of qualifying shorts open on the original uncapped R-071 schedule.
