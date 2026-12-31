@@ -393,3 +393,9 @@ Comparative point estimates passed. Only three extra validation wins versus R-07
 [PR #77](https://github.com/meskalinas23/stock-screener/pull/77) head 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7, base 2e3c256d276a8b45f817782b06f668235ec1a073. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-075 1cd6d9c42bcd1e2b386f5cfa6c87ade5c6193767.
 
 The hypothetical 3% charge erased validation profitability. Only one win changed sign but the cost accumulated across 331 overnight shorts. No promotion. R-077 tests whether a five-session time limit for shorts saves enough carry and avoids enough late losses to offset forgone gains.
+
+## R-077 — Reject five-session expiry (2026-12-31)
+
+[PR #78](https://github.com/meskalinas23/stock-screener/pull/78) head adc603623ce6e05676ac5cf1c9932bc8019a9832, base f30fde38f25d18dc0d5919a2584adb9bdc7e182f. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+No validation win-rate improvement, fewer targets reached and uncertain expectancy lift. Retain original baseline. R-078 returns to the 20-session R-076 cost comparison and tests one short-entry condition to address persistent full-period short losses.
