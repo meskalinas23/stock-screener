@@ -345,3 +345,9 @@ Retain original baseline. Sample and risk limits passed, but neither target gain
 [PR #69](https://github.com/meskalinas23/stock-screener/pull/69) head 8bc1c63ba90b33b448862a0d26bc2ee6f075d70a, base 4c308f2143006ad5219cce89144d1bd524a1e85e. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
 
 Keep original baseline. Sample and risk limits passed, but target probability and net/fill declined in both periods. The higher full profitable share did not persist in validation. R-069 tests whether a stock already tended to reverse daily moves before the signal.
+
+## R-069 — REJECT prior correlation filter (2026-12-31)
+
+[PR #70](https://github.com/meskalinas23/stock-screener/pull/70) head 38e44714a8b867a3ce01ba6c557be3b4f6f328bb, base f79679eeeeb25ba70c48579b05a9fd2500bf15ef. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
+
+Retain original baseline. Sample and risk limits passed, but neither target lift reached +2 pp. Full net per opportunity declined and reused validation showed no improvement in profitable fraction or net/fill. R-070 tests partial profit taking on original entries. Count wins on the combined net position.
