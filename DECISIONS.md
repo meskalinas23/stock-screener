@@ -381,3 +381,9 @@ The delayed cover passed comparative point thresholds against original exits but
 [PR #75](https://github.com/meskalinas23/stock-screener/pull/75) head dd133434f971a1989b8235202572d5cee89d68a8, base 8879d470f20500b0b0fd63b39d10c13ecd92617b. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-050 9fd9c71b7c7fc13d182d73e592147e2e1281eb0b, R-071 1205a85e4b1362a773830c9fb0070ecf71413037.
 
 Comparative point thresholds passed. The cap never bound in validation and removed no short trades anywhere, so this repeats the R-071 short evidence. Target probability stayed flat, validation remained unprofitable and expectancy lift was uncertain. No promotion. R-075 will isolate the contribution of keeping the last 40% of qualifying shorts open on the original uncapped R-071 schedule.
+
+## R-075 — Retain baseline (2026-12-31)
+
+[PR #76](https://github.com/meskalinas23/stock-screener/pull/76) head 1cd6d9c42bcd1e2b386f5cfa6c87ade5c6193767, base e0edfe36ea5a9dfdb6202599649c7538397373c6. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-071 1205a85e4b1362a773830c9fb0070ecf71413037.
+
+Comparative point estimates passed. Only three extra validation wins versus R-071, uncertain net improvement and fewer original target executions leave no independent evidence for promotion. R-076 tests the sensitivity of the small positive mean to short borrow charges on the same trades. No holdout access.
