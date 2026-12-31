@@ -327,3 +327,9 @@ Retain original baseline. Sample and risk gates passed, but target gains of 0.97
 [PR #66](https://github.com/meskalinas23/stock-screener/pull/66) head 0b9c76b03fa38d6a5270402466fd65c7a703f5d8, base 18db3d69862ca2bd5365d0b4d1274963a97f79ed. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
 
 Keep original baseline. Sample and risk limits passed. Full target lift missed +2 pp and almost all aggregate net came from one month. Validation target hits, profitable fraction and net/fill deteriorated. R-066 isolates a return from an RSI extreme on baseline signals.
+
+## R-066 — REJECT RSI crossing rule (2026-12-31)
+
+[PR #67](https://github.com/meskalinas23/stock-screener/pull/67) head 323b4780d7e6c5061ef2e784d12d862fae492030, base 79dcaddb86800ad3d9cd94fce34f13ae475018aa. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
+
+Keep original baseline. Only 31 of 100 required validation fills qualified. Profitable share declined in both periods, full target lift missed +2 pp and full p95 loss breached tolerance. Validation profit is inconclusive. R-067 tests whether excluding adverse gaps that remain open through the signal session improves selection.
