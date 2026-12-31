@@ -405,3 +405,9 @@ No validation win-rate improvement, fewer targets reached and uncertain expectan
 [PR #79](https://github.com/meskalinas23/stock-screener/pull/79) head e4beba357848064ee3e267490c0cd0184bf72c54, base a3af4ad406814cda46bd66ebe081b450d791bba5. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 Short win rates fell in both samples, validation expectancy worsened and pooled target rates fell. Higher full pooled profit reflected less short exposure. Keep the original baseline. R-079 tests whether avoiding short entries on closes above recent resistance helps under the same R-076 costs.
+
+## R-079 — Reject breakout exclusion (2026-12-31)
+
+[PR #80](https://github.com/meskalinas23/stock-screener/pull/80) head af7e774f8ea926b12e5ab21d00b77fcb518c2717, base 7bd207244a786cde8053fac71032161ee5caa370. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+Short target and profitable rates declined in both periods. The filter also failed minimum sample size and validation profitability. Retain original baseline. R-080 tests whether avoiding signal-day opening gaps above the previous high improves selection under R-076 costs.
