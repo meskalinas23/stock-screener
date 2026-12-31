@@ -357,3 +357,9 @@ Retain original baseline. Sample and risk limits passed, but neither target lift
 [PR #71](https://github.com/meskalinas23/stock-screener/pull/71) head 8a2c9d47ed581d49ee0541514065ad5b9d9acf6f, base 0b9069d8d781f703e117d8f0aa408a1d63ce707a. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
 
 Retain original baseline. The increase in profitable trades passed the numerical threshold and booked risk improved, but full expectancy roughly halved and validation remained negative. R-071 isolates the short-side partial because long winners lost substantial upside. This post hoc hypothesis requires independent evidence. Reduced losses on shorts alone cannot establish a profitable strategy.
+
+## R-071 — Exploratory candidate only, no promotion (2026-12-31)
+
+[PR #72](https://github.com/meskalinas23/stock-screener/pull/72) head 1205a85e4b1362a773830c9fb0070ecf71413037, base c1efeae9f0b321eb7b909ef2ebc09cc474c996c5. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91.
+
+All point thresholds passed. Keep original baseline. Shorts still lost in both windows, pooled validation remained negative and its net improvement interval includes zero. Selecting shorts after R-070 makes these observations dependent on the selection. R-072 will measure sensitivity to time concentration without tuning the rule or accessing the final holdout.
