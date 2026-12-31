@@ -417,3 +417,9 @@ Short target and profitable rates declined in both periods. The filter also fail
 [PR #81](https://github.com/meskalinas23/stock-screener/pull/81) head 16f2b41636f656c56bc872521e6b2857785cb950, base b01ecdf7c7fd85d2f2f1ac1d38f5b6dcba8859a2. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 Short target and win rates declined in both periods and pooled validation losses increased. Keep the original baseline. R-081 turns to the near-flat validation long book and tests whether buying dips after positive stock-specific momentum improves selection.
+
+## R-081 — Reject prior momentum requirement (2027-01-01)
+
+[PR #82](https://github.com/meskalinas23/stock-screener/pull/82) head 5f6c861476302990696ebde1f6f88e8c453e2301, base 68c50d19b736ad704cd93a8167013ca6f1733c10. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+The filter removed 746 validation longs, missed the sample minimum and reduced both long success measures and profitability. The pooled win-rate increase reflects a shift to shorts. Retain the original baseline. R-082 tests whether the signal close holds the previous session’s low without requiring a prior uptrend.
