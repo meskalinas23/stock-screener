@@ -447,3 +447,9 @@ The 5% filter showed a validation win-rate advantage over random picks on identi
 [PR #86](https://github.com/meskalinas23/stock-screener/pull/86) head 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, base 60ebc4e5097749c796788cfceaa58f103a4c113c. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 Target gains missed two points in both samples. Full pooled profitability declined materially and validation return uplift remains uncertain. Retain original baseline. R-086 isolates whether ranking a stock’s range relative to its own history improves selection at the same daily quota.
+
+## R-086 — Reject normalized range ranking (2027-01-01)
+
+[PR #87](https://github.com/meskalinas23/stock-screener/pull/87) head c53b379290f9c66a63788ae0cb71f927bb32d5be, base 6613a05b7a0db173e2703d0d970695b61f67a46a. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+Retain the original baseline. Long win rates declined in both panels versus R-085. Target gains missed the two-point requirement, only 83 of 100 required validation substitutions occurred, and pooled validation exit drawdown worsened 28% relative to the 10% limit. Return gains remain uncertain. R-087 tests proximity to a previous price low at the same daily quota.
