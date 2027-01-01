@@ -519,3 +519,9 @@ Keep the original baseline. Only 69 of 75 required new validation shorts, a 1.67
 [PR #98](https://github.com/meskalinas23/stock-screener/pull/98) head 67739f26cd59dcb83ad380d1c5e25f357906d9d7, base e3a482ca851bda584b547d6aa28d3667dfa52534. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-096 0e3004d6d85e9793f494c2b1d80a82fa58ebb1ef, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 Keep the original baseline. Validation gained no target hits and only 0.837 pp in profitable share. Intervals include zero, 48 replacements fell short of 75, short exit drawdown worsened 15.25% against a 10% limit and full shorts still lost money. R-098 isolates daily long target updates on the R-085 sample. Count net wins separately because exits at entry lose fees. Preserve the holdout.
+
+## R-098 — Reject immediate daily target updates (2027-01-01)
+
+[PR #99](https://github.com/meskalinas23/stock-screener/pull/99) head b7ec4d04c811d14d5c2a8d1cdd1edb6833f84fb0, base 025b33824b28d67ec19ee4d8eb03e59a3ef8da05. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7, R-023 a9fe02bae99f1f2f66401f3604f975a5018d4336.
+
+Retain the original baseline. Rate, sample and risk gates passed, but smaller wins reduced full expectancy and validation turned negative on longs and overall. The net difference is uncertain. R-099 tests one delayed start at the midpoint of the existing 20-session horizon to preserve early winners while allowing late exits. No holdout use or timing search.
