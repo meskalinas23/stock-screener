@@ -531,3 +531,9 @@ Retain the original baseline. Rate, sample and risk gates passed, but smaller wi
 [PR #100](https://github.com/meskalinas23/stock-screener/pull/100) head 68d3d2165e3163e6bc3899acbed179cfb4b8c38d, base 4579c8534dd3a552dbdca380bdd0d31c460c2a64. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-098 b7ec4d04c811d14d5c2a8d1cdd1edb6833f84fb0, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 Retain the original baseline. Higher hit and profitable rates passed the sample and rate tests but smaller winners reduced expectancy. Validation long and pooled returns turned negative and pooled exit drawdown worsened 17.34% against a 10% limit. Stop varying the update date. R-100 keeps fixed targets and tests whether selecting longs nearer their signal SMA20 improves hits without sacrificing net returns.
+
+## R-100 — Reject closer-target ranking (2027-01-01)
+
+[PR #101](https://github.com/meskalinas23/stock-screener/pull/101) head f786670df3ecdb87cf7ab9bd70297512c5aaab32, base c002e092db257b5ceebde22ffadbf7bf415abcfc. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+Keep the original baseline. Target gains missed 2 pp in both windows. Profitable rates fell, validation expectancy turned negative and validation long p95 loss worsened 16.79% against a 10% limit. Net changes remain uncertain. R-101 tests whether lower recent overnight downside improves selection at the same daily quotas. No holdout use.
