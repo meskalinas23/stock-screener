@@ -483,3 +483,9 @@ Retain the original baseline. More profitable trades and smaller booked drawdown
 [PR #92](https://github.com/meskalinas23/stock-screener/pull/92) head 1050d2f8e3c6e03001cea7523da97331bc2c871a, base 52b477746c9d5889da8b174e3d75af368af1971b. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 Keep the original baseline. The sample cleared the minimum but both long rates fell in both periods and validation expectancy turned negative. Replacements produced 15 extra stops. R-092 tests whether ranking by smaller recent downside moves reduces stop-outs while preserving upside.
+
+## R-092 — Reject downside semivariance ranking (2027-01-01)
+
+[PR #93](https://github.com/meskalinas23/stock-screener/pull/93) head 38d2f74f3c0ebf680d242c72d9d4695a42c1c0ba, base 7acf1b52ee43be99e86158a08e844a14e6a65fb9. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+Retain the original baseline. The sample cleared the minimum but neither rate gained two points in both periods. Six extra validation targets produced no extra profitable trades, and four-year expectancy declined. R-093 tests whether scaling downside by total squared moves preserves more upside at the same quota.
