@@ -465,3 +465,9 @@ Retain original baseline. Sample met the minimum but long win and target rates d
 [PR #89](https://github.com/meskalinas23/stock-screener/pull/89) head 4563faf309376bdb60df9a1a0e780ec772e32c03, base 691e8ac65d863f5a8f6161912dcb476f1c338c3b. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-087 ddc12e6a9dc71a26fcff9fcd6b0d6a6182309b1b, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 Retain original baseline. Two more validation target hits accompanied three fewer profitable longs. Only 58 of 100 required substitutions, negative validation expectancy and excess drawdown rule out promotion. R-089 tests earlier long profit taking on fixed R-085 entries, separating increased target hits from actual net wins.
+
+## R-089 — Reject full 5% long profit cap (2027-01-01)
+
+[PR #90](https://github.com/meskalinas23/stock-screener/pull/90) head 177ab8f55aa67f118e3fa284b5e4e184571414ac, base 0505975b685459e20db1ff4f170e7e76b8027a84. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+Keep the original baseline. The higher win rate and lower drawdown came at a material cost to expectancy. Both pooled periods turned negative. R-090 tests whether selling only after a failed 5% advance preserves more large winners on the same entries.
