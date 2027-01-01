@@ -477,3 +477,9 @@ Keep the original baseline. The higher win rate and lower drawdown came at a mat
 [PR #91](https://github.com/meskalinas23/stock-screener/pull/91) head 6288af9d40ffb26866907220eb25780fc4a15d41, base 2007e83240ec28296885c9208315caf582969dca. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 Retain the original baseline. More profitable trades and smaller booked drawdowns came with materially fewer SMA20 hits and lower expectancy in both periods. R-091 keeps R-085 exits intact and tests whether stronger signal-day closes improve long selection at the same daily quota.
+
+## R-091 — Reject close-location ranking (2027-01-01)
+
+[PR #92](https://github.com/meskalinas23/stock-screener/pull/92) head 1050d2f8e3c6e03001cea7523da97331bc2c871a, base 52b477746c9d5889da8b174e3d75af368af1971b. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+Keep the original baseline. The sample cleared the minimum but both long rates fell in both periods and validation expectancy turned negative. Replacements produced 15 extra stops. R-092 tests whether ranking by smaller recent downside moves reduces stop-outs while preserving upside.
