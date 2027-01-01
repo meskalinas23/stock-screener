@@ -453,3 +453,9 @@ Target gains missed two points in both samples. Full pooled profitability declin
 [PR #87](https://github.com/meskalinas23/stock-screener/pull/87) head c53b379290f9c66a63788ae0cb71f927bb32d5be, base 6613a05b7a0db173e2703d0d970695b61f67a46a. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 Retain the original baseline. Long win rates declined in both panels versus R-085. Target gains missed the two-point requirement, only 83 of 100 required validation substitutions occurred, and pooled validation exit drawdown worsened 28% relative to the 10% limit. Return gains remain uncertain. R-087 tests proximity to a previous price low at the same daily quota.
+
+## R-087 — Reject absolute proximity ranking (2027-01-01)
+
+[PR #88](https://github.com/meskalinas23/stock-screener/pull/88) head ddc12e6a9dc71a26fcff9fcd6b0d6a6182309b1b, base 1244d9770e612062dbdf5f91f84e7a9c93c8def0. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+Retain original baseline. Sample met the minimum but long win and target rates declined in both periods. Validation net turned negative and exit drawdown exceeded the relative limit. R-088 isolates whether prioritizing closes that hold the prior low improves selection at unchanged daily counts.
