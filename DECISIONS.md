@@ -501,3 +501,9 @@ Retain original baseline. Both periods lost profitable share, validation expecta
 [PR #95](https://github.com/meskalinas23/stock-screener/pull/95) head 2ee709f9ea89c5a37b3fe3bd522402f3d0c02d6d, base f185503ebc94d18972f95354eb4a4f755997e0c3. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 Keep the original baseline. Sample requirements passed but both validation rates fell, retained shorts lost money in both periods and validation loss severity exceeded the limit. R-095 holds the daily quota constant to test whether narrower ranges reduce losses without sacrificing covers.
+
+## R-095 — Reject narrow range shorts (2027-01-01)
+
+[PR #96](https://github.com/meskalinas23/stock-screener/pull/96) head 41c4f83b5c491e3f88cfe4453b2752239c1d0aac, base 6807f10b60a66f9533760e70c0f3bb6bb19b8697. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-094 2ee709f9ea89c5a37b3fe3bd522402f3d0c02d6d, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+Keep the original baseline. Full short hit rates and expectancy deteriorated. Validation target gain was only 1.255 pp, both rate intervals crossed zero and only 73 of 75 required new fills appeared. Short expectancy remained negative and pooled booked drawdown and short p99 loss exceeded the 10% deterioration limit. Preserve the holdout. R-096 will test whether avoiding the strongest ten-session rallies reduces short stops at fixed daily quotas.
