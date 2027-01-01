@@ -489,3 +489,9 @@ Keep the original baseline. The sample cleared the minimum but both long rates f
 [PR #93](https://github.com/meskalinas23/stock-screener/pull/93) head 38d2f74f3c0ebf680d242c72d9d4695a42c1c0ba, base 7acf1b52ee43be99e86158a08e844a14e6a65fb9. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 Retain the original baseline. The sample cleared the minimum but neither rate gained two points in both periods. Six extra validation targets produced no extra profitable trades, and four-year expectancy declined. R-093 tests whether scaling downside by total squared moves preserves more upside at the same quota.
+
+## R-093 — Reject downside share ranking (2027-01-01)
+
+[PR #94](https://github.com/meskalinas23/stock-screener/pull/94) head 7c806e05a695665a03da5c50e9e51e0bfe92a4a3, base fa0fb79f531c3778073469ff97ef939565874630. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-092 38d2f74f3c0ebf680d242c72d9d4695a42c1c0ba, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+Retain original baseline. Both periods lost profitable share, validation expectancy declined and signal-date drawdown breached the 10% relative limit. The full gain depended on one month. R-094 isolates selection on the persistently costly short side while freezing R-085 longs.
