@@ -495,3 +495,9 @@ Retain the original baseline. The sample cleared the minimum but neither rate ga
 [PR #94](https://github.com/meskalinas23/stock-screener/pull/94) head 7c806e05a695665a03da5c50e9e51e0bfe92a4a3, base fa0fb79f531c3778073469ff97ef939565874630. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-092 38d2f74f3c0ebf680d242c72d9d4695a42c1c0ba, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 Retain original baseline. Both periods lost profitable share, validation expectancy declined and signal-date drawdown breached the 10% relative limit. The full gain depended on one month. R-094 isolates selection on the persistently costly short side while freezing R-085 longs.
+
+## R-094 — Reject short closing-location ranking (2027-01-01)
+
+[PR #95](https://github.com/meskalinas23/stock-screener/pull/95) head 2ee709f9ea89c5a37b3fe3bd522402f3d0c02d6d, base f185503ebc94d18972f95354eb4a4f755997e0c3. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+Keep the original baseline. Sample requirements passed but both validation rates fell, retained shorts lost money in both periods and validation loss severity exceeded the limit. R-095 holds the daily quota constant to test whether narrower ranges reduce losses without sacrificing covers.
