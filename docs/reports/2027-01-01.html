@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mean-Reversion Screener</title>
+    <style>
+        body { font-family: -apple-system, Arial, sans-serif; max-width: 1100px; margin: 20px auto; padding: 0 15px; }
+        table { border-collapse: collapse; width: 100%; margin-top: 15px; font-size: 0.9em; }
+        th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; }
+        th { background: #f5f5f5; }
+        .long { color: #0a7d2c; font-weight: bold; }
+        .short { color: #c0392b; font-weight: bold; }
+        .updated { color: #666; font-size: 0.9em; }
+        .warning { background: #fff8e1; border: 1px solid #f0d060; padding: 10px 15px; border-radius: 4px; margin: 15px 0; }
+        .track-record { background: #eef7ee; border: 1px solid #b7d9b7; padding: 10px 15px; border-radius: 4px; }
+        .notes { color: #555; font-size: 0.85em; margin-top: 15px; }
+        .archive { columns: 3; column-gap: 20px; list-style: none; padding: 0; }
+        .archive li { margin-bottom: 4px; }
+        .flags { color: #a05a00; font-size: 0.9em; margin: 4px 0; }
+        .flags.ok { color: #0a7d2c; }
+        .chip { background: #f0f0f0; border-radius: 10px; padding: 2px 8px; font-size: 0.85em; }
+    </style>
+</head>
+<body>
+    <h1>Mean-Reversion Screener</h1>
+    <p class="updated">Last updated: 2027-01-01</p>
+    <div class='warning'><em>No high-impact USD events found this week.</em></div>
+    
+        <p class="track-record"><strong>Live track record:</strong>
+        1342 closed picks, 34% win rate.
+        Average predicted probability 42% vs actual 40%
+        (111 decided). 100 still open.
+        <a href="../track.html">Full track record &rarr;</a></p>
+        
+    
+    <h2>Setups (2)</h2>
+    
+        <table>
+            <thead>
+                <tr>
+                    <th>Ticker</th><th>Sector</th><th>Dir</th><th>Price</th><th>RSI(7)</th>
+                    <th>% vs 20D</th><th>Volume</th><th>Entry</th><th>Stop</th><th>Target</th>
+                    <th>R:R</th><th>Avg Hold</th><th>Probability</th><th>Hist. win rate</th><th>Sample</th><th>Earnings</th>
+                </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>LEN</td>
+                <td>Consumer Discretionary</td>
+                <td class="long">LONG</td>
+                <td>$60.54</td>
+                <td>15.6</td>
+                <td>-12.9%</td>
+                <td>0.66x</td>
+                <td>$60.54</td>
+                <td>$57.51</td>
+                <td>$69.47</td>
+                <td>2.95:1</td>
+                <td>5.4</td>
+                <td title="broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>23%</b></td>
+                <td>53%</td>
+                <td>19</td>
+                <td>69d</td>
+            </tr>
+            
+            <tr>
+                <td>CDNS</td>
+                <td>Information Technology</td>
+                <td class="long">LONG</td>
+                <td>$268.19</td>
+                <td>24.9</td>
+                <td>-9.4%</td>
+                <td>0.64x</td>
+                <td>$268.19</td>
+                <td>$254.78</td>
+                <td>$296.17</td>
+                <td>2.09:1</td>
+                <td>9.1</td>
+                <td title="broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)"><b>28%</b></td>
+                <td>58%</td>
+                <td>12</td>
+                <td>48d</td>
+            </tr>
+            </tbody>
+        </table>
+        
+    <p class="notes">
+        LONG = oversold, expected to bounce back up toward the 20-day average.
+        SHORT = overbought, expected to pull back down toward the 20-day average.
+        Stop-loss = 5% against the position. Probability = this ticker's historical win rate minus penalties when the chart structure is broken (hover for reasons). &#128293; means volume was 1.5x+ the 20-day average.
+        Tickers with earnings due within 3 days are excluded.
+        Macro events pulled live from a public economic calendar feed (high-impact USD events only).
+        Mechanical screen only &mdash; check news before acting. Not financial advice.
+    </p>
+    <h2>Charts &amp; news</h2><h3>LEN <span class='long'>LONG</span> &mdash; 23%</h3><p class='flags'>Probability 53% &rarr; <b>23%</b>: broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on LEN: <span class='chip'>2026-12-31: &#9203; still open</span> <span class='chip'>2026-12-18: &#10060; hit stop -5.8%</span> <span class='chip'>2026-12-17: &#10060; hit stop -5.0%</span> </p><img src='../charts/LEN_2027-01-01.png' alt='LEN chart' style='max-width:100%;'><ul><li><a href='https://finance.yahoo.com/real-estate/articles/lennar-vs-d-r-horton-151700879.html'>Lennar vs. D.R. Horton: Which Homebuilder Stock Has More Upside?</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/billionaires-quietly-loaded-5-stocks-204205872.html'>Billionaires Quietly Loaded Up on These 5 Stocks Before the Sell-Off</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/lennar-len-spent-nearly-twice-193343222.html'>Lennar (LEN) Spent Nearly Twice as Much on Buybacks as on Dividends in Fiscal 2026</a></li></ul><h3>CDNS <span class='long'>LONG</span> &mdash; 28%</h3><p class='flags'>Probability 58% &rarr; <b>28%</b>: broke below 60d swing low (-15); below 200-day avg, downtrend (-8); lower highs and lower lows (-7)</p><p>Earlier signals on CDNS: <span class='chip'>2026-12-23: &#9203; still open</span> <span class='chip'>2026-11-20: &#9989; hit target +15.5%</span> <span class='chip'>2026-09-16: &#9989; hit target +12.9%</span> </p><img src='../charts/CDNS_2027-01-01.png' alt='CDNS chart' style='max-width:100%;'><ul><li><a href='https://finance.yahoo.com/technology/articles/cadences-strong-hardware-demand-pipeline-120000633.html'>Can Cadence&#x27;s Strong Hardware Demand and Pipeline Extend Into 2027?</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/cadence-design-systems-cdns-falls-220004975.html'>Cadence Design Systems (CDNS) Falls More Steeply Than Broader Market: What Investors Need to Know</a></li><li><a href='https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133003207.html'>Wall Street Bulls Look Optimistic About Cadence (CDNS): Should You Buy?</a></li></ul>
+</body>
+</html>
