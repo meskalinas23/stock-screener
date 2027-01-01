@@ -1,0 +1,29 @@
+# R-000 | Frozen baseline audit
+
+Source and comparison baseline `21d99432958f836a54cce92f23eb98af24da1427` on main. Outputs from backfill run 4, result commit `accad743b01cbebf051d24e8b3b7690a8af86147`. No downloads, new indicators or parameter search. From this PR checkout run `python research/R-000/audit.py` with Python 3.11+ and compare stdout with [metrics.md](metrics.md). Uses reports/backtest_{lab,record,stops}.csv. This reproduces the aggregation from committed trades. Historical raw OHLCV snapshots are absent, so original market fills cannot be independently reproduced from this repository.
+
+## Evidence
+
+The baseline averaged +0.169% net in validation, with a month-resampled interval of -0.62% to +0.94%. Of 1,173 trades, 251 hit target, 720 hit stop and 202 expired. The 25.85% decided win rate is 21.40% when all fills count. The lab's displayed 25.8% uses the unrounded fraction. Its quoted ±0.47 percentage point margin assumes independent trade returns.
+
+The original 2 ATR stop on signal-close entries increased decided wins to 40.78% and net mean to +0.909%, but losses averaged -9.77%, the drawdown proxy rose from 4.107% to 7.507%, and the mean interval includes losses. Long expectancy +1.476%, short -0.232%. All delayed-entry rules had negative validation means, even though the 3-day stop earned +1.790% in development. No reliable standalone advantage established. No promotion or changes to operations.
+
+## Matched data
+
+- Existing backfill.py and screener.py use five years of adjusted Yahoo Finance data, the current S&P 500 list, last 504 bars for signals, at least 260 prior bars, and no historical earnings blackout. Missing histories may drop out. Survivorship and revised prices can bias results.
+- docs/lab.html uses 2,510 baseline signals (2024-12-20 through 2026-12-18), with 2,429 eligible in the 23-session confirmation comparison. Those earlier tables are gross. Section 6 requires 25 further bars before the split or data end. We intersect all rules on these 2,400 signals, including skips in the denominator. Development spans 2024-12-20 through 2025-11-24 (1,227), validation 2026-01-05 through 2026-11-18 (1,173). Cutoff 2026-01-01. Only full windows enter. This removes end censoring and crossing labels from the matched comparison. The repeatedly examined 2026 sample is validation. No untouched final evidence exists here. Reserve future unseen data.
+- Section 6 P/L already deducts 0.10 percentage points per round trip. Deduct once from older gross rows, which are rounded to 0.01%. The audit checks unique ticker/date keys, baseline consistency, no baseline overlap, split boundaries and reconstructed Section 6 net P/L from entry and exit prices.
+
+## Rule key and execution
+
+- Long if RSI(7) <30, below the 20-day lower 2 SD band or at least 6% below SMA20. Mirror for shorts (>70). Require 20-session mean volume >=300,000, positive reward at least twice 5% risk, and >=50% historical win rate. That gate uses up to 345 bars, fresh RSI crossings, closing-only outcomes and excludes expiries. It differs from the actual signal and exit rules. Structure penalties affect displayed scores only.
+- base enters signal close with 5% stop and signal SMA20. atr replaces stop distance with twice 14-session mean true range. conf waits up to three bars for close beyond prior high, confatr adds the ATR stop. Both keep signal SMA20 and use signal ATR where applicable.
+- turn takes the first qualifying higher-low close in three bars with stop at its low and entry-day SMA20. Suffix break requires close above prior high, rsi requires rising RSI, market requires SPY up and same-direction raw signal share below the prior 20-day mean, all combines them. Require positive risk and reward.
+- Section 6 takes the first higher-low close within three bars and entry SMA20. fixed uses 5%, signal uses signal low minus $0.01, three uses the three-session minimum including entry minus $0.01, atr15 uses 1.5 times entry ATR. Invalid stop or reward skips. retest bids signal low for five sessions with signal SMA20 and $0.01 buffer. A better open fills at open. Gapping through both orders enters and exits at open. On intraday fills only the close can prove a same-day target after entry. A one-cent stop on adjusted daily bars is especially sensitive to spread, price rounding and queue position.
+- Mirror all directional rules for shorts. Stops take priority if both levels touched, even where open ordering could matter. Stop gaps exit at open. Target fills at target. Expiry uses twentieth subsequent close. Same-close fills assume information available only at that close, including full-day breadth, so execution is optimistic. No borrow, portfolio limits, liquidity or separate slippage model.
+
+## Reading the tables
+
+W/L/E are targets, stops and expirations. Decided win rate excludes expiries. Targets/fills includes them. Net expectancy is the arithmetic mean over every fill including expiry. Brackets show descriptive 95% percentile intervals from 2,000 shared resamples of whole signal months within each panel (seed 712). There are just 11–12 active months. Correlation across months, rare events, selection and multiple testing limit inference. Zero observed wins can give a degenerate interval. Fills/month includes partial active months.
+
+DD proxy is peak-to-trough cumulative return with each trade sized at 1% of starting equity and all outcomes booked by signal date together. It measures clustering of losing signals, not executable portfolio or mark-to-market drawdown. Missing exit paths preclude that comparison. Baseline waits until after exit to signal again. Variant positions may outlast the baseline. Overlap counts same-ticker entry on or before the latest earlier exit (including ambiguous same-day cases). Legacy exit dates are unavailable. In validation fixed has 117 overlap flags and three has 106. Observations are not independent or a one-position portfolio.
