@@ -513,3 +513,9 @@ Keep the original baseline. Full short hit rates and expectancy deteriorated. Va
 [PR #97](https://github.com/meskalinas23/stock-screener/pull/97) head 0e3004d6d85e9793f494c2b1d80a82fa58ebb1ef, base c62003d2b2c6c341077f20c9f4f6211bab33e9b4. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-095 41c4f83b5c491e3f88cfe4453b2752239c1d0aac, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
 
 Keep the original baseline. Only 69 of 75 required new validation shorts, a 1.674 pp profitable-rate gain below 2 pp, intervals spanning zero, two risk breaches and negative full short expectancy outweigh a validation gain concentrated in November. R-097 tests whether large positive daily moves hidden by offsetting declines predict short stop-outs. Preserve the holdout.
+
+## R-097 — Reject short upside semivariance (2027-01-01)
+
+[PR #98](https://github.com/meskalinas23/stock-screener/pull/98) head 67739f26cd59dcb83ad380d1c5e25f357906d9d7, base e3a482ca851bda584b547d6aa28d3667dfa52534. Original 21d99432958f836a54cce92f23eb98af24da1427, R-013 a5fb9f818bfdde91d6137008bd3b856b6383fc91, R-096 0e3004d6d85e9793f494c2b1d80a82fa58ebb1ef, R-085 353d9f8e241c702c6c231c1e2b12a5faed7e04c4, R-076 6ffa4a55181f3654f4bed2d48f6bc1b2be2c37a7.
+
+Keep the original baseline. Validation gained no target hits and only 0.837 pp in profitable share. Intervals include zero, 48 replacements fell short of 75, short exit drawdown worsened 15.25% against a 10% limit and full shorts still lost money. R-098 isolates daily long target updates on the R-085 sample. Count net wins separately because exits at entry lose fees. Preserve the holdout.
