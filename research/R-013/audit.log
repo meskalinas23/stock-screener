@@ -1,0 +1,24 @@
+Changed input hashes 403 coverage changes 0
+schedule, shared, lost, new 0 2446 0 1
+close_change nonzero/max/over .01 700 0.00018310546875 0
+open_change nonzero/max/over .01 690 0.0001245006717454089 0
+target_change nonzero/max/over .01 1231 3.3569335982974735e-05 0
+close_status_changed nonzero/max/over .01 0 0 0
+close_exit_changed nonzero/max/over .01 0 0 0
+close_net_change nonzero/max/over .01 704 5.774172526784582e-05 0
+open_status_changed nonzero/max/over .01 0 0 0
+open_exit_changed nonzero/max/over .01 1 1 1
+open_net_change nonzero/max/over .01 667 0.22221211785419293 1
+schedule, shared, lost, new 1 3703 0 1
+close_change nonzero/max/over .01 1260 0.00018310546875 0
+open_change nonzero/max/over .01 1252 0.0001797380967900608 0
+target_change nonzero/max/over .01 1963 4.57763671875e-05 0
+close_status_changed nonzero/max/over .01 0 0 0
+close_exit_changed nonzero/max/over .01 0 0 0
+close_net_change nonzero/max/over .01 1192 7.349606273443499e-05 0
+open_status_changed nonzero/max/over .01 0 0 0
+open_exit_changed nonzero/max/over .01 2 1 2
+open_net_change nonzero/max/over .01 1161 1.5704885874821661 2
+One ULP close discrepancy DOC 2023-10-04 13.887585612423536 14.179444313049315 14.179444313049316
+One ULP close discrepancy IP 2023-01-20 30.90510787777193 31.77722358703613 31.777223587036133
+Stocks, distinct OHLC bars 454 88512
