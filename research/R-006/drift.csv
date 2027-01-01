@@ -1,0 +1,4 @@
+schedule,ticker,date,side,reason
+0,VTRS,2025-03-13,LONG,open_change
+1,BX,2023-01-26,SHORT,open_change
+1,VTRS,2025-03-13,LONG,open_change
